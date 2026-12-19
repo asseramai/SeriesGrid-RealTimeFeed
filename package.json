@@ -1,0 +1,1 @@
+{"dependencies":{"cheerio":"^1.0.0"},"description":"SeriesGrid public series feed collector (no API keys). Fetches Bangumi + Kitsu + BOOK WALKER schedule + PR TIMES and writes public/data/public_series.json.","name":"seriesgrid-realtime-feed","private":true,"scripts":{"fetch":"node scripts/fetch-series.mjs"},"type":"module","version":"1.0.0"}

@@ -1,0 +1,47 @@
+name: Update SeriesGrid series
+
+on:
+  schedule:
+    # UTC 表記。JST 08:00 / 12:00 / 20:00 に相当
+    - cron: '0 23 * * *'
+    - cron: '0 3 * * *'
+    - cron: '0 11 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-series
+  cancel-in-progress: false
+
+jobs:
+  update-series:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch series (no API keys / no secrets)
+        run: node scripts/fetch-series.mjs
+
+      - name: Commit & push if changed
+        run: |
+          if [ -n "$(git status --porcelain -- public/data/public_series.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add public/data/public_series.json
+            git commit -m "chore: update public_series.json [skip ci]"
+            git push
+          else
+            echo "public_series.json unchanged; nothing to commit."
+          fi
