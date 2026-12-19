@@ -18,6 +18,19 @@
 * 電子配信日であり、紙の発売日と数日ずれる場合がある。
 * 配信予定は未来分のみで過去の既刊は取れないため、過去分は既存JSONとの
 * 蓄積マージで保持する（Kitsu / PR TIMES の過去分も同様）。
+* E: 国立国会図書館サーチ OpenSearch (ndlsearch.ndl.go.jp/api/opensearch)
+* NDC 726.1（漫画）で完了月分の既刊を月単位でバックフィルする。
+* BOOK☆WALKER 配信予定は未来分のみのため、収集開始前の既刊
+* （例: 2026年11月発売分）はこのソースで埋める。発売日は月精度
+* （dcterms:issued が YYYY.MM）のため date は月末日 + datePrecision:'month'。
+* レート制限が厳しい（実測: 短間隔で HTTP 429）ため、リクエスト開始間隔
+* 20秒以上・直列取得。取得済みの月は既存JSONの蓄積で保持し再取得しない
+* （月末から21日以内だけ登録遅れ対策で再取得する）。
+* B2: Kitsu シーズン指定（filter[season]/seasonYear）
+* Bangumi カレンダーは今期放送中のみのため、前シーズン終了作品
+* （例: 2026年夏 BLACK TORCH、最終話2026-09-19）はカレンダーから外れて
+* 欠落する。直近3シーズンの終了作品について最終話（episodeCount +
+* endDate）を保持し、保持期限 retainUntil（終了日から210日）まで残す。
 * D: PR TIMES キーワードページ（アニメ / マンガ）
 * 続編・第N期・放送決定・発売決定などのニュース見出しから、
 * 未来の日付または時期（2027年春など）が読み取れるものだけを news として保持。
@@ -156,7 +169,7 @@ return numberFromEpisodeOrVolume(item.episodeOrVolume)
 ?? numberFromTitle(item.displayTitle, item.mediaType);
 }
 function finalizeItem(it) {
-return {
+const out = {
 externalId: it.externalId,
 mediaType: it.mediaType,
 seriesTitle: it.seriesTitle,
@@ -169,6 +182,10 @@ platformOrPublisher: it.platformOrPublisher ?? null,
 seasonTag: it.seasonTag ?? null,
 sourceUrl: it.sourceUrl,
 };
+// 月精度の日付（NDL既刊）と保持期限付き最終話マーカー（Kitsu終了作品）
+if (it.datePrecision) out.datePrecision = it.datePrecision;
+if (it.retainUntil) out.retainUntil = it.retainUntil;
+return out;
 }
 
 // ---------------------------------------------------------------------------
@@ -190,7 +207,7 @@ return await fetch(url, {
 ...opts,
 headers: { 'User-Agent': UA, Accept: '*/*',...(opts.headers || {})},
 redirect: 'follow',
-signal: AbortSignal.timeout(30000),
+signal: AbortSignal.timeout(opts.timeoutMs ?? 30000),
 });
 } finally {
 st.running--;
@@ -290,7 +307,7 @@ return data;
 // ---------------------------------------------------------------------------
 // B: Kitsu upcoming（続編・新作の開始予定）+ current nextRelease 補完
 // ---------------------------------------------------------------------------
-const KITSU_FIELDS = 'titles,canonicalTitle,status,subtype,startDate,nextRelease,tba,slug';
+const KITSU_FIELDS = 'titles,canonicalTitle,status,subtype,startDate,endDate,episodeCount,nextRelease,tba,slug';
 async function kitsuPage(params) {
 const qs = new URLSearchParams(params).toString();
 return fetchJson(`https://kitsu.io/api/edge/anime?${qs}`, {
@@ -379,7 +396,69 @@ sourceUrl: `https://kitsu.io/anime/${a.slug || x.id}`,
 }
 }
 log(`kitsu current nextRelease: ${currentCount} items`);
+// 終了作品の最終話マーカー: Bangumiカレンダー（今期のみ）から外れた
+// 前シーズン終了作品が欠落しないよう、直近3シーズン分を補完する。
+// 最終話の日付は endDate、話数は episodeCount（Kitsuのエピソード一覧は
+// 403のため個別話の日付・サブタイトルは取れない）。
+let latestCount = 0;
+const latestCutoff = addDaysYmd(today, -210);
+for (const { season, year } of recentSeasons(today, 3)) {
+for (const subtype of ['TV', 'ONA']) {
+let offset = 0;
+for (;;) {
+let d;
+try {
+d = await kitsuPage({
+'filter[season]': season, 'filter[seasonYear]': String(year),
+'filter[subtype]': subtype, 'filter[status]': 'finished',
+'page[limit]': '20', 'page[offset]': String(offset),
+'fields[anime]': KITSU_FIELDS,
+});
+} catch (e) {
+log(`kitsu season ${season} ${year} ${subtype} failed: ${e.message}`);
+break;
+}
+for (const x of d.data || []) {
+const a = x.attributes;
+if (!a.endDate || a.endDate < latestCutoff || a.endDate > today) continue;
+if (!a.episodeCount || a.episodeCount < 1) continue;
+const title = kitsuTitle(a);
+if (!title) continue;
+latestCount++;
+items.push({
+externalId: `kitsu_${x.id}_latest`,
+mediaType: 'anime',
+seriesTitle: title,
+displayTitle: `${title} 第${a.episodeCount}話`,
+episodeOrVolume: `第${a.episodeCount}話`,
+date: a.endDate,
+time: null,
+platformOrPublisher: subtype === 'ONA' ? '配信' : 'TV',
+seasonTag: seasonTagOf(a.startDate),
+sourceUrl: `https://kitsu.io/anime/${a.slug || x.id}`,
+retainUntil: addDaysYmd(a.endDate, 210),
+});
+}
+offset += (d.data || []).length;
+if (!(d.data || []).length || offset >= (d.meta?.count ?? 0)) break;
+}
+}
+}
+log(`kitsu finished latest-episode markers: ${latestCount} items`);
 return items;
+}
+// 実行日を含むシーズンから遡って n シーズン分（Kitsuの season 名）
+function recentSeasons(today, n) {
+const names = ['winter', 'spring', 'summer', 'fall'];
+let idx = Math.floor((+today.slice(5, 7) - 1) / 3);
+let year = +today.slice(0, 4);
+const out = [];
+for (let i = 0; i < n; i++) {
+out.push({ season: names[idx], year });
+idx--;
+if (idx < 0) { idx = 3; year--; }
+}
+return out;
 }
 function normalizeSeasonTag(tba) {
 const s = String(tba).trim();
@@ -486,6 +565,152 @@ return { seriesTitle: t, volume: null};
 }
 
 // ---------------------------------------------------------------------------
+// E: 国立国会図書館サーチ OpenSearch（漫画の既刊バックフィル）
+// NDC 726.1 + 発売月範囲で完了月分を全件取得する。発売日は月精度のため
+// date は月末日、datePrecision:'month' を付ける（アプリは年月表示）。
+// 巻数が数値化できるものだけ保持（キャッチアップ判定に必要なため）。
+// レート制限対策: 直列・開始間隔20秒以上・429時は35秒待って1回だけ再試行。
+// 取得済みの月は既存JSON蓄積で保持し、月末から21日以内だけ再取得する。
+// ---------------------------------------------------------------------------
+const NDL_MIN_INTERVAL_MS = 25000;
+// OpenSearch は1クエリ最大500件しか返さない（実測: idx=401&cnt=200 で100件、
+// 月間総数1,255件でも先頭500件まで）。そのため全体クエリ（タイトル順の先頭
+// 500件）に加え、主要出版社別クエリで残りを補う。
+const NDL_PUBLISHERS = [
+'KADOKAWA', '講談社', '集英社', '小学館',
+'秋田書店', 'スクウェア・エニックス', '双葉社', '一迅社',
+];
+let ndlLastStart = 0;
+async function fetchNdlPage(url) {
+for (let attempt = 0; attempt < 5; attempt++) {
+const wait = ndlLastStart + NDL_MIN_INTERVAL_MS - Date.now();
+if (wait > 0) await sleep(wait);
+ndlLastStart = Date.now();
+try {
+return await fetchText(url, {
+headers: { 'User-Agent': BGM_UA, Accept: 'application/xml' },
+timeoutMs: 90000,
+});
+} catch (e) {
+if (attempt < 4 && /HTTP 429/.test(e.message)) {
+log(`ndl 429: wait 45s and retry (${attempt + 1}/4)`);
+await sleep(45000);
+continue;
+}
+throw e;
+}
+}
+throw new Error('ndl unreachable');
+}
+function xmlTag(block, tag) {
+const m = block.match(new RegExp(`<${tag}(?:\\s[^>]*)?>([^<]*)</${tag}>`));
+return m ? decodeXml(m[1].trim()) : null;
+}
+function decodeXml(s) {
+return s.replaceAll('&lt;', '<').replaceAll('&gt;', '>')
+.replaceAll('&quot;', '"').replaceAll('&apos;', "'")
+.replaceAll('&amp;', '&');
+}
+function ndlVolumeNumber(v) {
+if (!v) return null;
+const t = zenToHan(String(v).trim());
+const m = t.match(/^第?\s*([0-9]{1,3})\s*巻?$/) || t.match(/^vol\.?\s*([0-9]{1,3})$/i);
+return m ? validNumber(+m[1]) : null;
+}
+async function fetchNdl(today, cutoff, existing) {
+// 対象月: cutoff を含む月から先月まで（完了月のみ。当月はBOOK☆WALKER担当）
+const months = [];
+let y = +cutoff.slice(0, 4);
+let m = +cutoff.slice(5, 7);
+const curY = +today.slice(0, 4);
+const curM = +today.slice(5, 7);
+while (y < curY || (y === curY && m < curM)) {
+const monthStart = toYmd(y, m, 1);
+const monthEnd = addDaysYmd(toYmd(m === 12 ? y + 1 : y, m === 12 ? 1 : m + 1, 1), -1);
+if (monthEnd >= cutoff) months.push({ y, m, monthStart, monthEnd });
+m++;
+if (m > 12) { m = 1; y++; }
+}
+const existingByMonth = new Map();
+for (const it of existing) {
+if (!it.externalId?.startsWith('ndl_') || !it.date) continue;
+const key = it.date.slice(0, 7);
+existingByMonth.set(key, (existingByMonth.get(key) || 0) + 1);
+}
+const items = [];
+for (const mo of months) {
+const key = mo.monthStart.slice(0, 7);
+const have = existingByMonth.get(key) || 0;
+const refetchWindow = today <= addDaysYmd(mo.monthEnd, 21);
+if ((have >= 700 || (have >= 550 && !refetchWindow))) {
+log(`ndl ${key}: skip (existing ${have} items)`);
+continue;
+}
+let total = null;
+let got = 0;
+// 全体クエリ取得済み（約400件）の月は再取得しない。出版社別は直近2か月分のみ
+const queries = [
+...(have >= 350 ? [] : [null]),
+...(mo.monthEnd >= addDaysYmd(today, -75) ? NDL_PUBLISHERS : []),
+];
+for (const publisher of queries) {
+let qTotal = null;
+for (let idx = 1; idx <= 501; idx += 200) {
+const params = {
+ndc: '726.1', from: mo.monthStart, until: mo.monthEnd,
+cnt: '200', idx: String(idx),
+};
+if (publisher) params.publisher = publisher;
+const qs = new URLSearchParams(params).toString();
+let xml;
+try {
+xml = await fetchNdlPage(`https://ndlsearch.ndl.go.jp/api/opensearch?${qs}`);
+} catch (e) {
+log(`ndl ${key} ${publisher ?? 'all'} idx=${idx} failed: ${e.message}`);
+if (qTotal === null) break; // 先頭ページ失敗時はこのクエリを諦める（次回再取得）
+continue; // 途中ページは欠けても残りを取りに行く
+}
+if (qTotal === null) {
+const tm = xml.match(/totalResults>(\d+)</);
+qTotal = tm ? +tm[1] : 0;
+if (!publisher) total = qTotal;
+}
+const blocks = xml.match(/<item>[\s\S]*?<\/item>/g) || [];
+for (const block of blocks) {
+if (xmlTag(block, 'dcndl:genre') !== '漫画') continue;
+const vol = ndlVolumeNumber(xmlTag(block, 'dcndl:volume'));
+if (vol === null) continue;
+let title = cleanTitle(xmlTag(block, 'dc:title') || '');
+title = title.split(/\s+[:=]\s+/)[0].trim();
+if (!title) continue;
+const bibId = (block.match(/NDLBibID">([^<]+)</) || [])[1];
+const isbn = (block.match(/dcndl:ISBN">([^<]+)</) || [])[1];
+const link = xmlTag(block, 'link');
+got++;
+items.push({
+externalId: `ndl_${bibId || (isbn || '').replaceAll('-', '') || `${key}_${normalize(title)}_${vol}`}`,
+mediaType: 'manga',
+seriesTitle: title,
+displayTitle: `${title} ${vol}巻`,
+episodeOrVolume: `${vol}巻`,
+date: mo.monthEnd,
+datePrecision: 'month',
+time: null,
+platformOrPublisher: cleanTitle(xmlTag(block, 'dc:publisher') || '') || null,
+seasonTag: null,
+sourceUrl: link || 'https://ndlsearch.ndl.go.jp/',
+});
+}
+if (!blocks.length || idx + 199 >= Math.min(qTotal ?? 0, 500)) break;
+}
+}
+log(`ndl ${key}: total=${total} kept=${got} (existing ${have})`);
+}
+log(`ndl backfill: ${items.length} items`);
+return items;
+}
+
+// ---------------------------------------------------------------------------
 // D: PR TIMES キーワード（続編・決定ニュース）
 // ---------------------------------------------------------------------------
 const NEWS_KEYWORDS = ['アニメ', 'マンガ', 'アニメ化', '続編'];
@@ -575,20 +800,23 @@ return { date: null, seasonTag: null};
 // ---------------------------------------------------------------------------
 // 統合
 // ---------------------------------------------------------------------------
-async function loadExisting(cutoff) {
+async function loadExisting(cutoff, today) {
 if (!existsSync(OUT_PATH)) return [];
 try {
 const d = JSON.parse(await readFile(OUT_PATH, 'utf8'));
-// 過去90日分も含め保持範囲内をマージ対象にする（蓄積で過去分が残る）
-return (d.items || []).filter((i) =>!i.date || i.date >= cutoff);
+// 過去90日分も含め保持範囲内をマージ対象にする（蓄積で過去分が残る）。
+// retainUntil 付き（終了アニメ最終話マーカー）は期限まで保持する。
+return (d.items || []).filter(
+(i) => !i.date || i.date >= cutoff || (i.retainUntil && i.retainUntil >= today)
+);
 } catch {
 return [];
 }
 }
-function dedupe(items, cutoff) {
+function dedupe(items, cutoff, today) {
 const byId = new Map();
 for (const it of items) {
-if (it.date && it.date < cutoff) continue;
+if (it.date && it.date < cutoff && !(it.retainUntil && it.retainUntil >= today)) continue;
 byId.set(it.externalId, it); // 後勝ち（新規取得を後に渡す）
 }
 const byKey = new Map();
@@ -602,6 +830,25 @@ const score = (x) => (x.episodeOrVolume? 2: 0) + (x.time? 1: 0) + (x.platformOrP
 if (!prev || score(it) > score(prev)) byKey.set(key, it);
 }
 let out = [...byKey.values()];
+// 月精度（NDL既刊）と日精度（BOOK☆WALKER）が同じ巻で重なる場合は日精度を残す。
+// Kitsu最終話マーカーと Bangumi の同話が重なる場合は Bangumi を残す。
+const exactMangaKeys = new Set(
+out.filter((i) => i.mediaType === 'manga' && i.datePrecision !== 'month')
+.map((i) => `${normalize(i.seriesTitle)}|${extractNumericNumber(i)}`)
+);
+const bangumiAnimeKeys = new Set(
+out.filter((i) => i.mediaType === 'anime' && !i.externalId.endsWith('_latest'))
+.map((i) => `${normalize(i.seriesTitle)}|${extractNumericNumber(i)}`)
+);
+out = out.filter((i) => {
+if (i.mediaType === 'manga' && i.datePrecision === 'month') {
+return !exactMangaKeys.has(`${normalize(i.seriesTitle)}|${extractNumericNumber(i)}`);
+}
+if (i.mediaType === 'anime' && i.externalId.endsWith('_latest')) {
+return !bangumiAnimeKeys.has(`${normalize(i.seriesTitle)}|${extractNumericNumber(i)}`);
+}
+return true;
+});
 // date:null ニュースの無制限蓄積を防ぐ（externalId 降順で最大200件）
 const nullNews = out.filter((i) =>!i.date && i.mediaType === 'news')
 .sort((a, b) => b.externalId.localeCompare(a.externalId));
@@ -624,7 +871,7 @@ const started = Date.now();
 const today = todayJst();
 const cutoff = addDaysYmd(today, -RETAIN_DAYS);
 log(`start today(JST)=${today} retain from ${cutoff} (${RETAIN_DAYS}d)`);
-const existing = await loadExisting(cutoff);
+const existing = await loadExisting(cutoff, today);
 log(`existing retained items: ${existing.length}`);
 
 const results = await Promise.allSettled([
@@ -632,8 +879,9 @@ fetchBangumi(today, cutoff),
 fetchKitsu(today, cutoff),
 fetchBookWalker(today, cutoff),
 fetchPrTimes(today),
+fetchNdl(today, cutoff, existing),
 ]);
-const names = ['bangumi', 'kitsu', 'bookwalker', 'prtimes'];
+const names = ['bangumi', 'kitsu', 'bookwalker', 'prtimes', 'ndl'];
 const fresh = [];
 results.forEach((r, i) => {
 if (r.status === 'fulfilled') {
@@ -646,7 +894,7 @@ log(`source ${names[i]} FAILED: ${r.reason?.message || r.reason}`);
 if (fresh.length === 0 && existing.length === 0) {
 throw new Error('all sources failed and no existing data');
 }
-const items = dedupe([...existing,...fresh], cutoff);
+const items = dedupe([...existing,...fresh], cutoff, today);
 const counts = {};
 for (const i of items) counts[i.mediaType] = (counts[i.mediaType] || 0) + 1;
 await mkdir(path.dirname(OUT_PATH), { recursive: true});
