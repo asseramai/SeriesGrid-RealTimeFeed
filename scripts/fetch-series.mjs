@@ -7,7 +7,8 @@
 *
 * A: Bangumi (api.bgm.tv) カレンダー + エピソードAPI
 * 今期放送中のアニメ約114作品について、次回話数・サブタイトル（日本語）・
-* 放送日を構造化取得できる。放送局・放送時刻は取れない（time/platform は null）。
+* 放送日を構造化取得できる。既放送話も過去90日分まで遡って取得する。
+* 放送局・放送時刻は取れない（time/platform は null）。
 * B: Kitsu (kitsu.io/api/edge) upcoming / current
 * 続編・新作アニメの開始予定日（日本語タイトル ja_jp あり）と、
 * 一部長期放送作品の nextRelease 日時。開始日が月末プレースホルダで
@@ -15,28 +16,36 @@
 * C: BOOK☆WALKER 配信予定 (bookwalker.jp/schedule/?qcat=2)
 * マンガ単行本の配信予定を全件（実測1,494件・25ページ）取得。
 * 電子配信日であり、紙の発売日と数日ずれる場合がある。
+* 配信予定は未来分のみで過去の既刊は取れないため、過去分は既存JSONとの
+* 蓄積マージで保持する（Kitsu / PR TIMES の過去分も同様）。
 * D: PR TIMES キーワードページ（アニメ / マンガ）
 * 続編・第N期・放送決定・発売決定などのニュース見出しから、
 * 未来の日付または時期（2027年春など）が読み取れるものだけを news として保持。
 *
 * 出力: public/data/public_series.json
 * { updatedAt, items: [{ externalId, mediaType, seriesTitle, displayTitle,
-* episodeOrVolume, date, time, platformOrPublisher, seasonTag, sourceUrl}]}
+* episodeOrVolume, numericNumber, date, time, platformOrPublisher, seasonTag,
+* sourceUrl}]}
+* numericNumber は巻数・話数の数値（episodeOrVolume 優先、取れない場合のみ
+* displayTitle の巻/話パターンから補助抽出。news は原則 null）。
 *
 * ルール:
-* - 実行日 (JST) より過去の日付は除外（date:null の時期のみ判明分は保持）
+* - 過去90日保持: date が実行日 (JST) - 90日以降のアイテムを保持し、
+* それより古いものだけ除外（date:null の時期のみ判明分は保持、上限あり）
 * - date 昇順（null は末尾）、重複は externalId と「種別+正規化タイトル+日付」で統合
-* - 一部ソースが失敗しても全体は止めない。既存JSONの未来分とマージして保存
+* - 一部ソースが失敗しても全体は止めない。既存JSONの保持範囲分とマージして保存
+* （未来分のみ取れるソースの過去分は、この蓄積マージで残る）
 * - リクエストはドメイン別スロットル（同ドメイン最大3並列・開始間隔180ms）
 */
 import * as cheerio from 'cheerio';
 import { readFile, writeFile, mkdir} from 'node:fs/promises';
 import { existsSync} from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath} from 'node:url';
+import { fileURLToPath, pathToFileURL} from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT_PATH = path.join(ROOT, 'public', 'data', 'public_series.json');
+const RETAIN_DAYS = 90; // 過去保持期間（日）: date >= 実行日 - RETAIN_DAYS を保持
 
 const UA =
 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36 SeriesGridFeedBot/1.0';
@@ -89,6 +98,80 @@ return String(str).replace(/[０-９]/g, (c) => String.fromCharCode(c.charCodeAt
 }
 
 // ---------------------------------------------------------------------------
+// numericNumber: 巻数・話数の数値抽出
+// episodeOrVolume を優先し、取れない場合のみ displayTitle の巻/話パターンで
+// 補助抽出する。年号・第N期・seasonTag・日付の数字は拾わない。
+// news は原則 null（単行本N巻発売のような明確な表記のみ例外）。
+// ---------------------------------------------------------------------------
+function validNumber(n, { bare = false} = {}) {
+if (!Number.isInteger(n) || n < 1 || n > 9999) return null;
+// 素の数字・括弧数字の年号（2027等）を巻数・話数と誤認しない
+if (bare && n >= 1900 && n <= 2099) return null;
+return n;
+}
+function numberFromEpisodeOrVolume(ev) {
+if (!ev) return null;
+const t = zenToHan(String(ev));
+const patterns = [
+{ re: /第\s*([0-9]{1,4})\s*話/},
+{ re: /第\s*([0-9]{1,3})\s*巻/},
+{ re: /([0-9]{1,3})\s*巻/},
+{ re: /#\s*([0-9]{1,4})/},
+{ re: /vol\.?\s*([0-9]{1,4})/i},
+{ re: /[（(]\s*([0-9]{1,4})\s*[）)]/, bare: true},
+{ re: /^\s*([0-9]{1,4})\s*$/, bare: true},
+];
+for (const { re, bare} of patterns) {
+const m = t.match(re);
+if (m) return validNumber(+m[1], { bare: !!bare});
+}
+return null;
+}
+function numberFromTitle(title, mediaType) {
+const t = zenToHan(String(title ?? ''));
+if (mediaType === 'news') {
+const m = t.match(/(?:単行本|コミックス?)[^0-9]{0,12}?第?\s*([0-9]{1,3})\s*巻/)
+|| t.match(/(?:第|最終)\s*([0-9]{1,3})\s*巻.{0,20}?(?:発売|配信)/);
+return m ? validNumber(+m[1]) : null;
+}
+// 範囲表記（1巻〜3巻等）は単一の巻数を特定できないため拾わない
+if (/(?:第\s*)?[0-9]{1,3}\s*巻\s*[〜~～\-]\s*(?:第\s*)?[0-9]{1,3}\s*巻/.test(t)) return null;
+const epRe = /第\s*([0-9]{1,4})\s*話/g;
+const volRe = /(?:第\s*)?([0-9]{1,3})\s*巻/g;
+const order = mediaType === 'manga' ? [volRe, epRe] : [epRe, volRe];
+for (const re of order) {
+for (const m of t.matchAll(re)) {
+const before = t.slice(Math.max(0, m.index - 2), m.index);
+if (before.includes('全')) continue; // 全3巻 / 全12話 は総数であり巻数・話数ではない
+const after = t.slice(m.index + m[0].length, m.index + m[0].length + 3);
+if (after.startsWith('セット')) continue; // 3巻セットも総数
+const n = validNumber(+m[1]);
+if (n != null) return n;
+}
+}
+return null;
+}
+export function extractNumericNumber(item) {
+return numberFromEpisodeOrVolume(item.episodeOrVolume)
+?? numberFromTitle(item.displayTitle, item.mediaType);
+}
+function finalizeItem(it) {
+return {
+externalId: it.externalId,
+mediaType: it.mediaType,
+seriesTitle: it.seriesTitle,
+displayTitle: it.displayTitle,
+episodeOrVolume: it.episodeOrVolume ?? null,
+numericNumber: extractNumericNumber(it),
+date: it.date ?? null,
+time: it.time ?? null,
+platformOrPublisher: it.platformOrPublisher ?? null,
+seasonTag: it.seasonTag ?? null,
+sourceUrl: it.sourceUrl,
+};
+}
+
+// ---------------------------------------------------------------------------
 // ドメイン別スロットル付き fetch（LiveGrid 踏襲: 同ドメイン最大3並列・間隔180ms）
 // ---------------------------------------------------------------------------
 const DOMAIN_MAX_CONCURRENT = 3;
@@ -134,7 +217,7 @@ return await r.json();
 // ---------------------------------------------------------------------------
 // A: Bangumi カレンダー + 次回エピソード
 // ---------------------------------------------------------------------------
-async function fetchBangumi(today) {
+async function fetchBangumi(today, cutoff) {
 const cal = await fetchJson('https://api.bgm.tv/calendar', {
 headers: { 'User-Agent': BGM_UA, Accept: 'application/json'},
 });
@@ -150,34 +233,42 @@ subjects.push(it);
 log(`bangumi calendar: ${subjects.length} subjects`);
 const items = [];
 let withNext = 0;
+let pastCount = 0;
 await Promise.all(subjects.map(async (s) => {
 try {
 const eps = await bangumiEpisodes(s.id);
-const next = eps
-.filter((e) => e.type === 0 && /^\d{4}-\d{2}-\d{2}$/.test(e.airdate || '') && e.airdate >= today && e.airdate <= addDaysYmd(today, 370))
-.sort((a, b) => a.airdate.localeCompare(b.airdate) || (a.ep || 0) - (b.ep || 0))[0];
-if (!next) return;
-withNext++;
+const dated = eps
+.filter((e) => e.type === 0 && /^\d{4}-\d{2}-\d{2}$/.test(e.airdate || ''))
+.sort((a, b) => a.airdate.localeCompare(b.airdate) || (a.ep || 0) - (b.ep || 0));
+// 過去90日分の既放送話は全話、未来分は従来どおり次回話のみ
+const past = dated.filter((e) => e.airdate >= cutoff && e.airdate < today);
+const next = dated.find((e) => e.airdate >= today && e.airdate <= addDaysYmd(today, 370));
+const chosen = next ? [...past, next] : past;
+if (!chosen.length) return;
+if (next) withNext++;
+pastCount += past.length;
 const title = cleanTitle(s.name);
-const epLabel = next.ep? `第${next.ep}話`: null;
-const sub = cleanTitle(next.name || '');
+for (const e of chosen) {
+const epLabel = e.ep? `第${e.ep}話`: null;
+const sub = cleanTitle(e.name || '');
 items.push({
-externalId: `bgm_${s.id}_ep${next.ep?? next.airdate}`,
+externalId: `bgm_${s.id}_ep${e.ep?? e.airdate}`,
 mediaType: 'anime',
 seriesTitle: title,
 displayTitle: sub? `${title} ${epLabel?? ''}「${sub}」`.replace(/\s+/g, ' ').trim(): title,
 episodeOrVolume: epLabel,
-date: next.airdate,
+date: e.airdate,
 time: null,
 platformOrPublisher: null,
 seasonTag: seasonTagOf(s.air_date),
 sourceUrl: `https://bgm.tv/subject/${s.id}`,
 });
+}
 } catch (e) {
 log(`bangumi subject ${s.id} failed: ${e.message}`);
 }
 }));
-log(`bangumi: next episode found for ${withNext}/${subjects.length}`);
+log(`bangumi: next episode found for ${withNext}/${subjects.length}, past episodes in ${RETAIN_DAYS}d: ${pastCount}`);
 return items;
 }
 async function bangumiEpisodes(subjectId) {
@@ -209,7 +300,7 @@ headers: { Accept: 'application/vnd.api+json'},
 function kitsuTitle(a) {
 return cleanTitle(a.titles?.ja_jp || a.canonicalTitle || a.titles?.en_jp || '');
 }
-async function fetchKitsu(today) {
+async function fetchKitsu(today, cutoff) {
 const items = [];
 // upcoming: TV / ONA / movie を人気順に全件
 for (const subtype of ['TV', 'ONA', 'movie']) {
@@ -226,11 +317,13 @@ const title = kitsuTitle(a);
 if (!title) continue;
 // tba 付きの月末日はプレースホルダなので日付確定として扱わない
 const placeholder = a.tba && a.startDate && /-(01-31|02-28|02-29|03-31|04-30|05-31|06-30|07-31|08-31|09-30|10-31|11-30|12-31)$/.test(a.startDate);
-const date =!placeholder && a.startDate && a.startDate >= today? a.startDate: null;
+const date =!placeholder && a.startDate && a.startDate >= cutoff? a.startDate: null;
 const seasonTag = a.tba
 ? normalizeSeasonTag(a.tba) || seasonTagOf(a.startDate)
 : seasonTagOf(a.startDate);
 if (!date &&!seasonTag) continue;
+// 開始日が保持範囲より古く時期情報も無いものは陳腐化として落とす
+if (a.startDate && a.startDate < cutoff && !a.tba) continue;
 items.push({
 externalId: `kitsu_${x.id}_start`,
 mediaType: 'anime',
@@ -303,18 +396,18 @@ return null;
 // C: BOOK☆WALKER 配信予定（マンガ）
 // ---------------------------------------------------------------------------
 const BW_MAX_PAGES = 40;
-async function fetchBookWalker(today) {
+async function fetchBookWalker(today, cutoff) {
 const firstHtml = await fetchText('https://bookwalker.jp/schedule/?qcat=2&qnot_bnst=2');
 const total = parseBwTotal(firstHtml);
 const pages = Math.min(BW_MAX_PAGES, Math.max(1, Math.ceil((total || 60) / 60)));
 log(`bookwalker manga schedule: total=${total} pages=${pages}`);
-const items = parseBwPage(firstHtml, today);
+const items = parseBwPage(firstHtml, today, cutoff);
 const rest = [];
 for (let p = 2; p <= pages; p++) rest.push(p);
 await Promise.all(rest.map(async (p) => {
 try {
 const html = await fetchText(`https://bookwalker.jp/schedule/?qcat=2&qnot_bnst=2&page=${p}`);
-items.push(...parseBwPage(html, today));
+items.push(...parseBwPage(html, today, cutoff));
 } catch (e) {
 log(`bookwalker page ${p} failed: ${e.message}`);
 }
@@ -326,7 +419,7 @@ function parseBwTotal(html) {
 const m = html.match(/全\s*([\d,]+)\s*件/);
 return m? +m[1].replaceAll(',', ''): null;
 }
-function parseBwPage(html, today) {
+function parseBwPage(html, today, cutoff) {
 const $ = cheerio.load(html);
 const items = [];
 // カード単位: タイトルリンクを持つ h3 から近傍のレーベル・日付を拾う
@@ -343,7 +436,7 @@ const dateText = scope.find('.t-c-card-action-parts-date').first().text();
 const dm = zenToHan(dateText).match(/(\d{1,2})\/(\d{1,2})/);
 if (!dm) return;
 const date = inferYearDate(+dm[1], +dm[2], today);
-if (!date || date < today) return;
+if (!date || date < cutoff) return;
 const label = cleanTitle(scope.find('.t-c-tile-card__info.--label').first().text());
 const { seriesTitle, volume} = splitVolume(title);
 items.push({
@@ -369,8 +462,12 @@ if (!date) return null;
 if (date < addDaysYmd(today, -60)) date = toYmd(y + 1, month, day);
 return date;
 }
-function splitVolume(title) {
-let t = title.replace(/（[^）]*）\s*$/g, '').trim();
+export function splitVolume(title) {
+let t = title.trim();
+// 末尾の注記括弧（電子特典等）を剥がす。ただし（13）のような数字括弧は巻数なので残す
+while (/（[^）]*）\s*$/.test(t) && !/（[0-9０-９]+）\s*$/.test(t)) {
+t = t.replace(/（[^）]*）\s*$/, '').trim();
+}
 const patterns = [
 /^(.*?)[\s　]*第\s*([0-9０-９]+)\s*巻\s*$/,
 /^(.*?)[\s　]*[（(]\s*([0-9０-９]+)\s*[）)]\s*$/,
@@ -478,19 +575,20 @@ return { date: null, seasonTag: null};
 // ---------------------------------------------------------------------------
 // 統合
 // ---------------------------------------------------------------------------
-async function loadExisting(today) {
+async function loadExisting(cutoff) {
 if (!existsSync(OUT_PATH)) return [];
 try {
 const d = JSON.parse(await readFile(OUT_PATH, 'utf8'));
-return (d.items || []).filter((i) =>!i.date || i.date >= today);
+// 過去90日分も含め保持範囲内をマージ対象にする（蓄積で過去分が残る）
+return (d.items || []).filter((i) =>!i.date || i.date >= cutoff);
 } catch {
 return [];
 }
 }
-function dedupe(items, today) {
+function dedupe(items, cutoff) {
 const byId = new Map();
 for (const it of items) {
-if (it.date && it.date < today) continue;
+if (it.date && it.date < cutoff) continue;
 byId.set(it.externalId, it); // 後勝ち（新規取得を後に渡す）
 }
 const byKey = new Map();
@@ -517,20 +615,22 @@ if (a.date) return -1;
 if (b.date) return 1;
 return (a.seasonTag || '').localeCompare(b.seasonTag || '') || a.seriesTitle.localeCompare(b.seriesTitle, 'ja');
 });
-return out;
+// 既存JSON由来のアイテムにも numericNumber を付与し、フィールド順を揃える
+return out.map(finalizeItem);
 }
 
 async function main() {
 const started = Date.now();
 const today = todayJst();
-log(`start today(JST)=${today}`);
-const existing = await loadExisting(today);
-log(`existing future items: ${existing.length}`);
+const cutoff = addDaysYmd(today, -RETAIN_DAYS);
+log(`start today(JST)=${today} retain from ${cutoff} (${RETAIN_DAYS}d)`);
+const existing = await loadExisting(cutoff);
+log(`existing retained items: ${existing.length}`);
 
 const results = await Promise.allSettled([
-fetchBangumi(today),
-fetchKitsu(today),
-fetchBookWalker(today),
+fetchBangumi(today, cutoff),
+fetchKitsu(today, cutoff),
+fetchBookWalker(today, cutoff),
 fetchPrTimes(today),
 ]);
 const names = ['bangumi', 'kitsu', 'bookwalker', 'prtimes'];
@@ -546,15 +646,20 @@ log(`source ${names[i]} FAILED: ${r.reason?.message || r.reason}`);
 if (fresh.length === 0 && existing.length === 0) {
 throw new Error('all sources failed and no existing data');
 }
-const items = dedupe([...existing,...fresh], today);
+const items = dedupe([...existing,...fresh], cutoff);
 const counts = {};
 for (const i of items) counts[i.mediaType] = (counts[i.mediaType] || 0) + 1;
 await mkdir(path.dirname(OUT_PATH), { recursive: true});
 await writeFile(OUT_PATH, JSON.stringify({ updatedAt: nowJstIso(), items}, null, 1) + '\n', 'utf8');
+const pastItems = items.filter((i) => i.date && i.date < today);
+const numericCount = items.filter((i) => i.numericNumber != null).length;
+log(`past items retained: ${pastItems.length} (oldest ${pastItems[0]?.date ?? 'none'}), numericNumber: ${numericCount}/${items.length}`);
 log(`saved ${items.length} items ${JSON.stringify(counts)} in ${((Date.now() - started) / 1000).toFixed(1)}s -> ${OUT_PATH}`);
 }
 
+if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
 main().catch((e) => {
 console.error('[fetch-series] fatal:', e);
 process.exit(1);
 });
+}
