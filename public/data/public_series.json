@@ -1,20 +1,6 @@
 {
- "updatedAt": "2026-12-19T22:54:45+09:00",
+ "updatedAt": "2026-12-20T08:19:11+09:00",
  "items": [
-  {
-   "externalId": "kitsu_50691_latest",
-   "mediaType": "anime",
-   "seriesTitle": "Shiguang Xiao Juchang",
-   "displayTitle": "Shiguang Xiao Juchang 第8話",
-   "episodeOrVolume": "第8話",
-   "numericNumber": 8,
-   "date": "2026-05-23",
-   "time": null,
-   "platformOrPublisher": "配信",
-   "seasonTag": "2026年春",
-   "sourceUrl": "https://kitsu.io/anime/shiguang-xiao-juchang",
-   "retainUntil": "2026-12-19"
-  },
   {
    "externalId": "kitsu_48410_latest",
    "mediaType": "anime",
@@ -50622,7 +50608,7 @@
    "externalId": "bgm_694622_ep12",
    "mediaType": "anime",
    "seriesTitle": "ねずみくんのチョッキ 第2期",
-   "displayTitle": "ねずみくんのチョッキ 第2期",
+   "displayTitle": "ねずみくんのチョッキ 第2期 第12話「ねずみくんのクリスマス」",
    "episodeOrVolume": "第12話",
    "numericNumber": 12,
    "date": "2026-12-19",
@@ -50710,17 +50696,18 @@
    "sourceUrl": "https://bookwalker.jp/dea8c1ab90-d8ab-4fbc-8c16-76488aa3866e/"
   },
   {
-   "externalId": "bgm_637802_ep12",
+   "externalId": "kitsu_50626_latest",
    "mediaType": "anime",
    "seriesTitle": "らんま1/2 第3期",
-   "displayTitle": "らんま1/2 第3期 第12話「抱きしめてTONIGHT」",
+   "displayTitle": "らんま1/2 第3期 第12話",
    "episodeOrVolume": "第12話",
    "numericNumber": 12,
    "date": "2026-12-19",
    "time": null,
-   "platformOrPublisher": null,
+   "platformOrPublisher": "TV",
    "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/637802"
+   "sourceUrl": "https://kitsu.io/anime/Ranma-12-2024-3",
+   "retainUntil": "2027-07-17"
   },
   {
    "externalId": "bgm_613256_ep11",
@@ -59056,6 +59043,19 @@
    "sourceUrl": "https://bookwalker.jp/de9de633ed-904e-4d67-9679-62cca2ed30f8/"
   },
   {
+   "externalId": "bw_debf1aa64a-0248-40ca-aca4-5df03df21272",
+   "mediaType": "manga",
+   "seriesTitle": "隣に美女が引っ越してきた！アンソロジーコミックVol.",
+   "displayTitle": "隣に美女が引っ越してきた！アンソロジーコミックVol.１",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2026-12-25",
+   "time": null,
+   "platformOrPublisher": "ノヴァコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/debf1aa64a-0248-40ca-aca4-5df03df21272/"
+  },
+  {
    "externalId": "bw_ded173cfbe-9979-4c21-a10b-f80b4cc351a8",
    "mediaType": "manga",
    "seriesTitle": "隣の元カレくん 単行本版",
@@ -59147,6 +59147,19 @@
    "sourceUrl": "https://bookwalker.jp/ded40e9387-9467-4d3a-b918-a5e9a4cd9f52/"
   },
   {
+   "externalId": "bgm_586255_ep12",
+   "mediaType": "anime",
+   "seriesTitle": "#ゾンビさがしてます",
+   "displayTitle": "#ゾンビさがしてます",
+   "episodeOrVolume": "第12話",
+   "numericNumber": 12,
+   "date": "2026-12-26",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/586255"
+  },
+  {
    "externalId": "bw_de9ab55bed-7b32-45ab-adae-20d00be79410",
    "mediaType": "manga",
    "seriesTitle": "おっさん騎士が田舎でまったりスローライフを送ろうとしたら婚約破棄された公爵令嬢が転がり込んできた件",
@@ -59199,6 +59212,45 @@
    "sourceUrl": "https://bookwalker.jp/deec23af81-fa98-4a76-a6cc-2a0d93262050/"
   },
   {
+   "externalId": "bgm_567896_ep13",
+   "mediaType": "anime",
+   "seriesTitle": "ブラッククローバー 2nd Season",
+   "displayTitle": "ブラッククローバー 2nd Season",
+   "episodeOrVolume": "第13話",
+   "numericNumber": 13,
+   "date": "2026-12-26",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/567896"
+  },
+  {
+   "externalId": "bgm_456078_ep13",
+   "mediaType": "anime",
+   "seriesTitle": "マジカル★エクスプローラー",
+   "displayTitle": "マジカル★エクスプローラー 第13話「最強になる男」",
+   "episodeOrVolume": "第13話",
+   "numericNumber": 13,
+   "date": "2026-12-26",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/456078"
+  },
+  {
+   "externalId": "bgm_657084_ep12",
+   "mediaType": "anime",
+   "seriesTitle": "マロニエ王国の七人の騎士",
+   "displayTitle": "マロニエ王国の七人の騎士 第12話「女の子と俺」",
+   "episodeOrVolume": "第12話",
+   "numericNumber": 12,
+   "date": "2026-12-26",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/657084"
+  },
+  {
    "externalId": "bw_de708f7b82-f8b6-4561-b9df-1766b9a31854",
    "mediaType": "manga",
    "seriesTitle": "或る契約夫婦の結婚カルテ（単行本版）（電子限定おまけ付き）",
@@ -59238,6 +59290,19 @@
    "sourceUrl": "https://bookwalker.jp/de8dfc0fd0-ee79-4116-ba21-73207113f244/"
   },
   {
+   "externalId": "bgm_613256_ep12",
+   "mediaType": "anime",
+   "seriesTitle": "恐怖コレクター",
+   "displayTitle": "恐怖コレクター 第12話「闇ニ消エル」",
+   "episodeOrVolume": "第12話",
+   "numericNumber": 12,
+   "date": "2026-12-26",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/613256"
+  },
+  {
    "externalId": "bw_de02e770c0-76fd-4ff0-a7d7-091a2d078991",
    "mediaType": "manga",
    "seriesTitle": "金髪の姫将軍は元敵国の好敵手に嫁ぐ",
@@ -59251,6 +59316,45 @@
    "sourceUrl": "https://bookwalker.jp/de02e770c0-76fd-4ff0-a7d7-091a2d078991/"
   },
   {
+   "externalId": "bgm_568525_ep12",
+   "mediaType": "anime",
+   "seriesTitle": "朱色の仮面",
+   "displayTitle": "朱色の仮面 第12話「秤聯隊（しょうれんたい）」",
+   "episodeOrVolume": "第12話",
+   "numericNumber": 12,
+   "date": "2026-12-26",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/568525"
+  },
+  {
+   "externalId": "bgm_554779_ep12",
+   "mediaType": "anime",
+   "seriesTitle": "生徒会にも穴はある！",
+   "displayTitle": "生徒会にも穴はある！ 第12話「おかえり！」",
+   "episodeOrVolume": "第12話",
+   "numericNumber": 12,
+   "date": "2026-12-26",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/554779"
+  },
+  {
+   "externalId": "bgm_507820_ep15",
+   "mediaType": "anime",
+   "seriesTitle": "大王饶命 第三季",
+   "displayTitle": "大王饶命 第三季",
+   "episodeOrVolume": "第15話",
+   "numericNumber": 15,
+   "date": "2026-12-26",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/507820"
+  },
+  {
    "externalId": "bw_deb1c16a83-42be-46b2-a0e1-c731b897f781",
    "mediaType": "manga",
    "seriesTitle": "地味子なら簡単にヤレんじゃね？～僕の推しの陰キャ美女達が性欲バカに寝取られた～（ソフト版）（フルカラー）（タテヨミ）",
@@ -59262,6 +59366,19 @@
    "platformOrPublisher": "GIGATOON",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/deb1c16a83-42be-46b2-a0e1-c731b897f781/"
+  },
+  {
+   "externalId": "bgm_542007_ep13",
+   "mediaType": "anime",
+   "seriesTitle": "転生した大聖女は、聖女であることをひた隠す",
+   "displayTitle": "転生した大聖女は、聖女であることをひた隠す 第13話「暁の大聖女」",
+   "episodeOrVolume": "第13話",
+   "numericNumber": 13,
+   "date": "2026-12-26",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/542007"
   },
   {
    "externalId": "bw_de74f3d16a-d463-4650-91e9-6c966e128ca0",
@@ -59303,6 +59420,19 @@
    "sourceUrl": "https://kitsu.io/anime/detective-conan"
   },
   {
+   "externalId": "bgm_899_ep1225",
+   "mediaType": "anime",
+   "seriesTitle": "名探偵コナン",
+   "displayTitle": "名探偵コナン 第1225話「三十一島（ミソヒトジマ）の殺人（解決）」",
+   "episodeOrVolume": "第1225話",
+   "numericNumber": 1225,
+   "date": "2026-12-26",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "1996年冬",
+   "sourceUrl": "https://bgm.tv/subject/899"
+  },
+  {
    "externalId": "bw_de4492d679-4bc4-4719-9daf-5c643390f575",
    "mediaType": "manga",
    "seriesTitle": "Dr.コトー診療所（極！分冊シリーズ）KARTE.",
@@ -59314,6 +59444,19 @@
    "platformOrPublisher": "極！Studio",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de4492d679-4bc4-4719-9daf-5c643390f575/"
+  },
+  {
+   "externalId": "bw_dedd21ed38-51ef-4f5d-8e7a-893d0f2a2742",
+   "mediaType": "manga",
+   "seriesTitle": "シード・オブ・ライフ",
+   "displayTitle": "シード・オブ・ライフ 5",
+   "episodeOrVolume": "5巻",
+   "numericNumber": 5,
+   "date": "2026-12-27",
+   "time": null,
+   "platformOrPublisher": "女性自身COMICS",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dedd21ed38-51ef-4f5d-8e7a-893d0f2a2742/"
   },
   {
    "externalId": "kitsu_51168_start",
@@ -59379,6 +59522,19 @@
    "platformOrPublisher": "マンガBANGコミックス",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de8eba2057-b5f0-48a9-a673-86315086d581/"
+  },
+  {
+   "externalId": "bw_de7845356b-c30a-48a7-ab5b-bc109ce091e6",
+   "mediaType": "manga",
+   "seriesTitle": "犯罪都市 3～THE OUTLAWS～",
+   "displayTitle": "犯罪都市 3～THE OUTLAWS～",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2026-12-27",
+   "time": null,
+   "platformOrPublisher": "熱帯COMICS",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de7845356b-c30a-48a7-ab5b-bc109ce091e6/"
   },
   {
    "externalId": "bw_de82f18908-8258-4c2f-b0f2-e404d165eb7e",
@@ -60239,6 +60395,19 @@
    "sourceUrl": "https://bookwalker.jp/de728df0f6-a250-4758-9cb5-90016300c0e6/"
   },
   {
+   "externalId": "bw_ded95298cf-447f-40e8-af70-46742930dbee",
+   "mediaType": "manga",
+   "seriesTitle": "カモ女とサギ男（電子単行本版）",
+   "displayTitle": "カモ女とサギ男（電子単行本版）3",
+   "episodeOrVolume": "3巻",
+   "numericNumber": 3,
+   "date": "2026-12-30",
+   "time": null,
+   "platformOrPublisher": "素敵なロマンス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/ded95298cf-447f-40e8-af70-46742930dbee/"
+  },
+  {
    "externalId": "bw_de7b565bcd-9a6a-4e29-9d7b-616553cc0d72",
    "mediaType": "manga",
    "seriesTitle": "サザエさん",
@@ -60302,6 +60471,19 @@
    "platformOrPublisher": "ポラリスCOMICS",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de752bd377-7439-47a2-8cb8-1558bcddbe34/"
+  },
+  {
+   "externalId": "bw_dedcb310b8-1988-4ae3-bd91-dd671ac2e60f",
+   "mediaType": "manga",
+   "seriesTitle": "殺人鬼×転生～殺人鬼の転生先はシンママでした～",
+   "displayTitle": "殺人鬼×転生～殺人鬼の転生先はシンママでした～72",
+   "episodeOrVolume": "72巻",
+   "numericNumber": 72,
+   "date": "2026-12-30",
+   "time": null,
+   "platformOrPublisher": "素敵なロマンス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dedcb310b8-1988-4ae3-bd91-dd671ac2e60f/"
   },
   {
    "externalId": "bw_ded2ab0227-e616-468d-a047-aed79d103fb9",
@@ -65725,6 +65907,19 @@
    "sourceUrl": "https://kitsu.io/anime/cardfight-vanguard-veil-lift"
   },
   {
+   "externalId": "bgm_617273_ep13",
+   "mediaType": "anime",
+   "seriesTitle": "ケロロ軍曹☆",
+   "displayTitle": "ケロロ軍曹☆ 第13話「ドキッ？！宇宙忍者対決／禁断計画？！最最最大大作戦」",
+   "episodeOrVolume": "第13話",
+   "numericNumber": 13,
+   "date": "2027-01-09",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/617273"
+  },
+  {
    "externalId": "kitsu_50050_start",
    "mediaType": "anime",
    "seriesTitle": "ひらやすみ",
@@ -67831,6 +68026,19 @@
    "sourceUrl": "https://bookwalker.jp/de411b4331-179b-427c-a5b3-9d8decd8a03a/"
   },
   {
+   "externalId": "bw_de70f142a7-f6c9-497f-88f3-218ebb826487",
+   "mediaType": "manga",
+   "seriesTitle": "不倫探偵～夫追放だけで本当に満足ですか？～",
+   "displayTitle": "不倫探偵～夫追放だけで本当に満足ですか？～(1)",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2027-01-17",
+   "time": null,
+   "platformOrPublisher": "コミックMELO",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de70f142a7-f6c9-497f-88f3-218ebb826487/"
+  },
+  {
    "externalId": "kitsu_50401_start",
    "mediaType": "anime",
    "seriesTitle": "SAKAMOTO DAYS 第2期",
@@ -68377,6 +68585,32 @@
    "sourceUrl": "https://bookwalker.jp/de031a9f97-a79f-4dae-8631-761b80c22d59/"
   },
   {
+   "externalId": "bw_de89a65e7c-bdb7-4023-8bf9-54d87c5444bd",
+   "mediaType": "manga",
+   "seriesTitle": "ある日突然、夫が愛人を連れてくるものですから…",
+   "displayTitle": "ある日突然、夫が愛人を連れてくるものですから… 18",
+   "episodeOrVolume": "18巻",
+   "numericNumber": 18,
+   "date": "2027-01-20",
+   "time": null,
+   "platformOrPublisher": "――",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de89a65e7c-bdb7-4023-8bf9-54d87c5444bd/"
+  },
+  {
+   "externalId": "bw_de7ce76b83-1e6c-4ddf-a8a8-9fefb42c7b7f",
+   "mediaType": "manga",
+   "seriesTitle": "ある日突然、夫が愛人を連れてくるものですから… （完全版）",
+   "displayTitle": "ある日突然、夫が愛人を連れてくるものですから… （完全版）2",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2027-01-20",
+   "time": null,
+   "platformOrPublisher": "――",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de7ce76b83-1e6c-4ddf-a8a8-9fefb42c7b7f/"
+  },
+  {
    "externalId": "bw_dedaf7f3a9-1d57-4417-9f63-8e033d3bfc21",
    "mediaType": "manga",
    "seriesTitle": "オーロラビジョンにご注目",
@@ -68507,6 +68741,19 @@
    "sourceUrl": "https://bookwalker.jp/deb1e617e8-a663-43ca-b988-e52b60899b92/"
   },
   {
+   "externalId": "bw_de6887deaf-c089-4060-b88e-dfdd4416d731",
+   "mediaType": "manga",
+   "seriesTitle": "王弟殿下の婚約者になりました～獅子と狼に挟まれて大変です～",
+   "displayTitle": "王弟殿下の婚約者になりました～獅子と狼に挟まれて大変です～ 8",
+   "episodeOrVolume": "8巻",
+   "numericNumber": 8,
+   "date": "2027-01-20",
+   "time": null,
+   "platformOrPublisher": "――",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de6887deaf-c089-4060-b88e-dfdd4416d731/"
+  },
+  {
    "externalId": "bw_de4e507a1f-f01c-422d-8fc6-22ca9d805275",
    "mediaType": "manga",
    "seriesTitle": "教生カンケイ",
@@ -68557,6 +68804,19 @@
    "platformOrPublisher": "ヤングチャンピオン・コミックス",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/dec96a9b79-1cad-4b60-a705-5cd03452c50a/"
+  },
+  {
+   "externalId": "bw_deec77f536-339c-437b-97c2-45890b5429a6",
+   "mediaType": "manga",
+   "seriesTitle": "姉に恋人を奪われ使用人と結婚させられたけど、幸せを手に入れたのは私でした",
+   "displayTitle": "姉に恋人を奪われ使用人と結婚させられたけど、幸せを手に入れたのは私でした 10",
+   "episodeOrVolume": "10巻",
+   "numericNumber": 10,
+   "date": "2027-01-20",
+   "time": null,
+   "platformOrPublisher": "――",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/deec77f536-339c-437b-97c2-45890b5429a6/"
   },
   {
    "externalId": "bw_de1aa2b471-8858-4615-83eb-22267efb13e9",
