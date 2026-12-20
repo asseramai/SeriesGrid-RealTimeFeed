@@ -23,9 +23,15 @@
 * BOOK☆WALKER 配信予定は未来分のみのため、収集開始前の既刊
 * （例: 2026年11月発売分）はこのソースで埋める。発売日は月精度
 * （dcterms:issued が YYYY.MM）のため date は月末日 + datePrecision:'month'。
+* 対象は過去12か月分。90日より古い分は全件保持せず、シリーズごとの
+* 最新巻1件だけを最新刊マーカー（latestMarker）として保持する
+* （発売間隔の長い作品、例: HUNTER×HUNTER 39巻 2026年7月発売が
+* 保持期間外で永久にヒットしない問題への対策）。
 * レート制限が厳しい（実測: 短間隔で HTTP 429）ため、リクエスト開始間隔
-* 20秒以上・直列取得。取得済みの月は既存JSONの蓄積で保持し再取得しない
-* （月末から21日以内だけ登録遅れ対策で再取得する）。
+* 60秒・直列取得。取得済みの月は出力JSONの meta.ndlFetchedMonths に記録し
+* 再取得しない（月末から21日以内だけ登録遅れ対策で再取得する）。
+* 1回の実行で使うNDLリクエスト数には上限（既定12件 ≒ 12分）を設け、
+* 未取得の古い月は新しい月から順に複数回実行で埋める。
 * B2: Kitsu シーズン指定（filter[season]/seasonYear）
 * Bangumi カレンダーは今期放送中のみのため、前シーズン終了作品
 * （例: 2026年夏 BLACK TORCH、最終話2026-09-19）はカレンダーから外れて
@@ -43,8 +49,9 @@
 * displayTitle の巻/話パターンから補助抽出。news は原則 null）。
 *
 * ルール:
-* - 過去90日保持: date が実行日 (JST) - 90日以降のアイテムを保持し、
-* それより古いものだけ除外（date:null の時期のみ判明分は保持、上限あり）
+* - 過去90日保持: date が実行日 (JST) - 90日以降のアイテムを保持する。
+* 例外として漫画は過去365日まで、シリーズごとの最新巻1件だけを
+* 最新刊マーカーとして保持する（date:null の時期のみ判明分は保持、上限あり）
 * - date 昇順（null は末尾）、重複は externalId と「種別+正規化タイトル+日付」で統合
 * - 一部ソースが失敗しても全体は止めない。既存JSONの保持範囲分とマージして保存
 * （未来分のみ取れるソースの過去分は、この蓄積マージで残る）
@@ -59,6 +66,7 @@ import { fileURLToPath, pathToFileURL} from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT_PATH = path.join(ROOT, 'public', 'data', 'public_series.json');
 const RETAIN_DAYS = 90; // 過去保持期間（日）: date >= 実行日 - RETAIN_DAYS を保持
+const MARKER_RETAIN_DAYS = 365; // 漫画の最新刊マーカー保持期間（日）: 90日より古い分はシリーズ最新巻のみ
 
 const UA =
 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36 SeriesGridFeedBot/1.0';
@@ -185,6 +193,7 @@ sourceUrl: it.sourceUrl,
 // 月精度の日付（NDL既刊）と保持期限付き最終話マーカー（Kitsu終了作品）
 if (it.datePrecision) out.datePrecision = it.datePrecision;
 if (it.retainUntil) out.retainUntil = it.retainUntil;
+if (it.latestMarker) out.latestMarker = true;
 return out;
 }
 
@@ -572,17 +581,18 @@ return { seriesTitle: t, volume: null};
 // レート制限対策: 直列・開始間隔20秒以上・429時は35秒待って1回だけ再試行。
 // 取得済みの月は既存JSON蓄積で保持し、月末から21日以内だけ再取得する。
 // ---------------------------------------------------------------------------
-const NDL_MIN_INTERVAL_MS = 25000;
-// OpenSearch は1クエリ最大500件しか返さない（実測: idx=401&cnt=200 で100件、
-// 月間総数1,255件でも先頭500件まで）。そのため全体クエリ（タイトル順の先頭
-// 500件）に加え、主要出版社別クエリで残りを補う。
+const NDL_MIN_INTERVAL_MS = 60000;
+// OpenSearch は1クエリ最大500件しか返さない（月間総数1,255件でも先頭
+// 500件まで。cnt=500 は2026-12-20実測で429が続いたため cnt=200 で
+// ページングする）。全体クエリ（タイトル順の先頭500件）に加え、
+// 主要出版社別クエリで残りを補う（1か月あたり約12件）。
 const NDL_PUBLISHERS = [
 'KADOKAWA', '講談社', '集英社', '小学館',
 '秋田書店', 'スクウェア・エニックス', '双葉社', '一迅社',
 ];
 let ndlLastStart = 0;
 async function fetchNdlPage(url) {
-for (let attempt = 0; attempt < 5; attempt++) {
+for (let attempt = 0; attempt < 3; attempt++) {
 const wait = ndlLastStart + NDL_MIN_INTERVAL_MS - Date.now();
 if (wait > 0) await sleep(wait);
 ndlLastStart = Date.now();
@@ -592,9 +602,9 @@ headers: { 'User-Agent': BGM_UA, Accept: 'application/xml' },
 timeoutMs: 90000,
 });
 } catch (e) {
-if (attempt < 4 && /HTTP 429/.test(e.message)) {
-log(`ndl 429: wait 45s and retry (${attempt + 1}/4)`);
-await sleep(45000);
+if (attempt < 2 && /HTTP 429/.test(e.message)) {
+log(`ndl 429: wait 75s and retry (${attempt + 1}/2)`);
+await sleep(75000);
 continue;
 }
 throw e;
@@ -614,20 +624,30 @@ return s.replaceAll('&lt;', '<').replaceAll('&gt;', '>')
 function ndlVolumeNumber(v) {
 if (!v) return null;
 const t = zenToHan(String(v).trim());
-const m = t.match(/^第?\s*([0-9]{1,3})\s*巻?$/) || t.match(/^vol\.?\s*([0-9]{1,3})$/i);
+// NDLの巻表示は出版社により表記が異なる（実測: 39 / 第39巻 / 巻115 / NO.39）
+const m = t.match(/^第?\s*([0-9]{1,3})\s*巻?$/)
+|| t.match(/^巻\s*([0-9]{1,3})$/)
+|| t.match(/^NO\.?\s*([0-9]{1,3})$/i)
+|| t.match(/^vol\.?\s*([0-9]{1,3})$/i);
 return m ? validNumber(+m[1]) : null;
 }
-async function fetchNdl(today, cutoff, existing) {
-// 対象月: cutoff を含む月から先月まで（完了月のみ。当月はBOOK☆WALKER担当）
+// NDLの題名表記が一般的な表記（BOOK☆WALKER等）と異なる作品の名寄せ。
+// アプリの照合は正規化部分一致のため、表記が違うとヒットしない。
+const NDL_TITLE_ALIASES = {
+'ハンター×ハンター': 'HUNTER×HUNTER',
+};
+async function fetchNdl(today, cutoff, existing, fetchedMonths) {
+const markerCutoff = addDaysYmd(today, -MARKER_RETAIN_DAYS);
+// 対象月: markerCutoff を含む月から先月まで（完了月のみ。当月はBOOK☆WALKER担当）
 const months = [];
-let y = +cutoff.slice(0, 4);
-let m = +cutoff.slice(5, 7);
+let y = +markerCutoff.slice(0, 4);
+let m = +markerCutoff.slice(5, 7);
 const curY = +today.slice(0, 4);
 const curM = +today.slice(5, 7);
 while (y < curY || (y === curY && m < curM)) {
 const monthStart = toYmd(y, m, 1);
 const monthEnd = addDaysYmd(toYmd(m === 12 ? y + 1 : y, m === 12 ? 1 : m + 1, 1), -1);
-if (monthEnd >= cutoff) months.push({ y, m, monthStart, monthEnd });
+if (monthEnd >= markerCutoff) months.push({ y, m, monthStart, monthEnd });
 m++;
 if (m > 12) { m = 1; y++; }
 }
@@ -637,23 +657,48 @@ if (!it.externalId?.startsWith('ndl_') || !it.date) continue;
 const key = it.date.slice(0, 7);
 existingByMonth.set(key, (existingByMonth.get(key) || 0) + 1);
 }
+// 処理順: 直近（90日以内）の月を先に、古い月は新しい順に埋める
+const recent = months.filter((mo) => mo.monthEnd >= cutoff);
+const old = months.filter((mo) => mo.monthEnd < cutoff).reverse();
+const ordered = [...recent, ...old];
+// 1実行あたりのNDLリクエスト上限（開始間隔60秒のため12件で約12分。
+// 2026-12-20実測: このIPでは25秒間隔だと429が頻発し、60秒前後でも
+// 時々429になるため、間隔と上限を保守的に設定）。
+// ローカルで一括シードする場合は環境変数で引き上げる（0でNDL取得を省略）。
+const requestBudget = process.env.NDL_REQUEST_BUDGET === undefined
+? 12 : Math.max(0, Number(process.env.NDL_REQUEST_BUDGET) || 0);
+let requestsUsed = 0;
 const items = [];
-for (const mo of months) {
+const fetched = new Set(fetchedMonths);
+for (const mo of ordered) {
 const key = mo.monthStart.slice(0, 7);
 const have = existingByMonth.get(key) || 0;
 const refetchWindow = today <= addDaysYmd(mo.monthEnd, 21);
-if ((have >= 700 || (have >= 550 && !refetchWindow))) {
-log(`ndl ${key}: skip (existing ${have} items)`);
+if (fetched.has(key) && !(mo.monthEnd >= cutoff && refetchWindow && have < 700)) {
+log(`ndl ${key}: skip (already fetched, existing ${have})`);
+continue;
+}
+if (!fetched.has(key) && (have >= 700 || (have >= 350 && !refetchWindow))) {
+// meta導入前の既存データから取得済みとみなす
+fetched.add(key);
+log(`ndl ${key}: skip (existing ${have} items, marked fetched)`);
+continue;
+}
+if (requestsUsed >= requestBudget) {
+log(`ndl ${key}: deferred (request budget ${requestBudget} reached)`);
 continue;
 }
 let total = null;
 let got = 0;
-// 全体クエリ取得済み（約400件）の月は再取得しない。出版社別は直近2か月分のみ
+let monthFailed = false;
+// 全体クエリ取得済みの月は再取得しない（マーカー集約後の件数で判定）。出版社別は全対象月で補う
+// （全体クエリはタイトル順先頭500件までしか返らないため）。
 const queries = [
-...(have >= 350 ? [] : [null]),
-...(mo.monthEnd >= addDaysYmd(today, -75) ? NDL_PUBLISHERS : []),
+...(have >= 200 ? [] : [null]),
+...NDL_PUBLISHERS,
 ];
 for (const publisher of queries) {
+if (requestsUsed >= requestBudget) { monthFailed = true; break; }
 let qTotal = null;
 for (let idx = 1; idx <= 501; idx += 200) {
 const params = {
@@ -663,10 +708,12 @@ cnt: '200', idx: String(idx),
 if (publisher) params.publisher = publisher;
 const qs = new URLSearchParams(params).toString();
 let xml;
+requestsUsed++;
 try {
 xml = await fetchNdlPage(`https://ndlsearch.ndl.go.jp/api/opensearch?${qs}`);
 } catch (e) {
 log(`ndl ${key} ${publisher ?? 'all'} idx=${idx} failed: ${e.message}`);
+monthFailed = true;
 if (qTotal === null) break; // 先頭ページ失敗時はこのクエリを諦める（次回再取得）
 continue; // 途中ページは欠けても残りを取りに行く
 }
@@ -682,6 +729,7 @@ const vol = ndlVolumeNumber(xmlTag(block, 'dcndl:volume'));
 if (vol === null) continue;
 let title = cleanTitle(xmlTag(block, 'dc:title') || '');
 title = title.split(/\s+[:=]\s+/)[0].trim();
+title = NDL_TITLE_ALIASES[title] || title;
 if (!title) continue;
 const bibId = (block.match(/NDLBibID">([^<]+)</) || [])[1];
 const isbn = (block.match(/dcndl:ISBN">([^<]+)</) || [])[1];
@@ -704,10 +752,14 @@ sourceUrl: link || 'https://ndlsearch.ndl.go.jp/',
 if (!blocks.length || idx + 199 >= Math.min(qTotal ?? 0, 500)) break;
 }
 }
-log(`ndl ${key}: total=${total} kept=${got} (existing ${have})`);
+if (!monthFailed) fetched.add(key);
+log(`ndl ${key}: total=${total} kept=${got} (existing ${have}${monthFailed ? ', FAILED - retry next run' : ''})`);
 }
-log(`ndl backfill: ${items.length} items`);
-return items;
+// 対象範囲外になった古い月の記録は落とす
+const validKeys = new Set(months.map((mo) => mo.monthStart.slice(0, 7)));
+const fetchedMonthsOut = [...fetched].filter((k) => validKeys.has(k)).sort();
+log(`ndl backfill: ${items.length} items, requests=${requestsUsed}, fetchedMonths=${fetchedMonthsOut.join(',')}`);
+return { items, fetchedMonths: fetchedMonthsOut };
 }
 
 // ---------------------------------------------------------------------------
@@ -800,23 +852,29 @@ return { date: null, seasonTag: null};
 // ---------------------------------------------------------------------------
 // 統合
 // ---------------------------------------------------------------------------
-async function loadExisting(cutoff, today) {
-if (!existsSync(OUT_PATH)) return [];
+async function loadExisting(cutoff, today, markerCutoff) {
+if (!existsSync(OUT_PATH)) return { items: [], fetchedMonths: [] };
 try {
 const d = JSON.parse(await readFile(OUT_PATH, 'utf8'));
 // 過去90日分も含め保持範囲内をマージ対象にする（蓄積で過去分が残る）。
 // retainUntil 付き（終了アニメ最終話マーカー）は期限まで保持する。
-return (d.items || []).filter(
+// 漫画は最新刊マーカー候補として過去365日分まで保持し、統合時に
+// シリーズごとの最新巻1件へ集約する。
+const items = (d.items || []).filter(
 (i) => !i.date || i.date >= cutoff || (i.retainUntil && i.retainUntil >= today)
+|| (i.mediaType === 'manga' && i.date >= markerCutoff && extractNumericNumber(i) != null)
 );
+const fetchedMonths = Array.isArray(d.meta?.ndlFetchedMonths) ? d.meta.ndlFetchedMonths : [];
+return { items, fetchedMonths };
 } catch {
-return [];
+return { items: [], fetchedMonths: [] };
 }
 }
-function dedupe(items, cutoff, today) {
+export function dedupe(items, cutoff, today, markerCutoff) {
 const byId = new Map();
 for (const it of items) {
-if (it.date && it.date < cutoff && !(it.retainUntil && it.retainUntil >= today)) continue;
+if (it.date && it.date < cutoff && !(it.retainUntil && it.retainUntil >= today)
+&& !(it.mediaType === 'manga' && it.date >= markerCutoff && extractNumericNumber(it) != null)) continue;
 byId.set(it.externalId, it); // 後勝ち（新規取得を後に渡す）
 }
 const byKey = new Map();
@@ -849,6 +907,40 @@ return !bangumiAnimeKeys.has(`${normalize(i.seriesTitle)}|${extractNumericNumber
 }
 return true;
 });
+// 90日より古い漫画はシリーズごとの最新巻1件だけを最新刊マーカーとして残す。
+// 保持範囲内（90日以内・未来）に同等以上の巻があるシリーズはマーカー不要。
+const newerMangaMax = new Map();
+for (const i of out) {
+if (i.mediaType !== 'manga' || !i.date || i.date < cutoff) continue;
+const n = extractNumericNumber(i);
+if (n == null) continue;
+const k = normalize(i.seriesTitle);
+if (n > (newerMangaMax.get(k) ?? 0)) newerMangaMax.set(k, n);
+}
+const markerBySeries = new Map();
+for (const i of out) {
+if (i.mediaType !== 'manga' || !i.date || i.date >= cutoff) continue;
+const n = extractNumericNumber(i);
+if (n == null) continue;
+const k = normalize(i.seriesTitle);
+const prev = markerBySeries.get(k);
+if (!prev || n > extractNumericNumber(prev)
+|| (n === extractNumericNumber(prev) && i.date > prev.date)) {
+markerBySeries.set(k, i);
+}
+}
+out = out.filter((i) => {
+if (i.mediaType !== 'manga' || !i.date || i.date >= cutoff) return true;
+const k = normalize(i.seriesTitle);
+if (markerBySeries.get(k) !== i) return false;
+return extractNumericNumber(i) > (newerMangaMax.get(k) ?? 0);
+});
+for (const i of out) {
+if (i.mediaType === 'manga' && i.date && i.date < cutoff) {
+i.latestMarker = true;
+i.retainUntil = addDaysYmd(i.date, MARKER_RETAIN_DAYS);
+}
+}
 // date:null ニュースの無制限蓄積を防ぐ（externalId 降順で最大200件）
 const nullNews = out.filter((i) =>!i.date && i.mediaType === 'news')
 .sort((a, b) => b.externalId.localeCompare(a.externalId));
@@ -870,23 +962,31 @@ async function main() {
 const started = Date.now();
 const today = todayJst();
 const cutoff = addDaysYmd(today, -RETAIN_DAYS);
-log(`start today(JST)=${today} retain from ${cutoff} (${RETAIN_DAYS}d)`);
-const existing = await loadExisting(cutoff, today);
-log(`existing retained items: ${existing.length}`);
+const markerCutoff = addDaysYmd(today, -MARKER_RETAIN_DAYS);
+log(`start today(JST)=${today} retain from ${cutoff} (${RETAIN_DAYS}d), manga markers from ${markerCutoff}`);
+const { items: existing, fetchedMonths } = await loadExisting(cutoff, today, markerCutoff);
+log(`existing retained items: ${existing.length}, ndl fetched months: ${fetchedMonths.join(',') || 'none'}`);
 
 const results = await Promise.allSettled([
 fetchBangumi(today, cutoff),
 fetchKitsu(today, cutoff),
 fetchBookWalker(today, cutoff),
 fetchPrTimes(today),
-fetchNdl(today, cutoff, existing),
+fetchNdl(today, cutoff, existing, fetchedMonths),
 ]);
 const names = ['bangumi', 'kitsu', 'bookwalker', 'prtimes', 'ndl'];
 const fresh = [];
+let ndlFetchedMonths = fetchedMonths;
 results.forEach((r, i) => {
 if (r.status === 'fulfilled') {
+if (names[i] === 'ndl') {
+log(`source ndl: ${r.value.items.length} items`);
+fresh.push(...r.value.items);
+ndlFetchedMonths = r.value.fetchedMonths;
+} else {
 log(`source ${names[i]}: ${r.value.length} items`);
 fresh.push(...r.value);
+}
 } else {
 log(`source ${names[i]} FAILED: ${r.reason?.message || r.reason}`);
 }
@@ -894,14 +994,16 @@ log(`source ${names[i]} FAILED: ${r.reason?.message || r.reason}`);
 if (fresh.length === 0 && existing.length === 0) {
 throw new Error('all sources failed and no existing data');
 }
-const items = dedupe([...existing,...fresh], cutoff, today);
+const items = dedupe([...existing,...fresh], cutoff, today, markerCutoff);
 const counts = {};
 for (const i of items) counts[i.mediaType] = (counts[i.mediaType] || 0) + 1;
 await mkdir(path.dirname(OUT_PATH), { recursive: true});
-await writeFile(OUT_PATH, JSON.stringify({ updatedAt: nowJstIso(), items}, null, 1) + '\n', 'utf8');
+await writeFile(OUT_PATH, JSON.stringify(
+{ updatedAt: nowJstIso(), meta: { ndlFetchedMonths }, items }, null, 1) + '\n', 'utf8');
 const pastItems = items.filter((i) => i.date && i.date < today);
 const numericCount = items.filter((i) => i.numericNumber != null).length;
-log(`past items retained: ${pastItems.length} (oldest ${pastItems[0]?.date ?? 'none'}), numericNumber: ${numericCount}/${items.length}`);
+const markerCount = items.filter((i) => i.latestMarker).length;
+log(`past items retained: ${pastItems.length} (oldest ${pastItems[0]?.date ?? 'none'}), manga latest markers: ${markerCount}, numericNumber: ${numericCount}/${items.length}`);
 log(`saved ${items.length} items ${JSON.stringify(counts)} in ${((Date.now() - started) / 1000).toFixed(1)}s -> ${OUT_PATH}`);
 }
 
