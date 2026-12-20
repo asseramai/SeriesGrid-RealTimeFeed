@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T08:19:11+09:00",
+ "updatedAt": "2026-12-20T12:28:25+09:00",
  "items": [
   {
    "externalId": "kitsu_48410_latest",
@@ -51139,6 +51139,20 @@
    "sourceUrl": "https://bgm.tv/subject/589775"
   },
   {
+   "externalId": "kitsu_47985_latest",
+   "mediaType": "anime",
+   "seriesTitle": "マジカル★エクスプローラー エロゲの友人キャラに転生したけど、ゲーム知識使って自由に生きる",
+   "displayTitle": "マジカル★エクスプローラー エロゲの友人キャラに転生したけど、ゲーム知識使って自由に生きる 第13話",
+   "episodeOrVolume": "第13話",
+   "numericNumber": 13,
+   "date": "2026-12-20",
+   "time": null,
+   "platformOrPublisher": "TV",
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://kitsu.io/anime/magical-explorer-eroge-no-yuujin-chara-ni-tensei-shitakedo-game-chishiki-tsukatte-jiyuu-ni-ikiru",
+   "retainUntil": "2027-07-18"
+  },
+  {
    "externalId": "bw_dee06b0d66-bcf4-400a-8bb5-63e4848cab31",
    "mediaType": "manga",
    "seriesTitle": "マリッジ＆ソード～令嬢剣士の政略結婚～",
@@ -51412,17 +51426,18 @@
    "sourceUrl": "https://bookwalker.jp/de6fd441f7-125a-4773-be2e-b2b92c79f80d/"
   },
   {
-   "externalId": "bgm_596771_ep12",
+   "externalId": "kitsu_51020_latest",
    "mediaType": "anime",
    "seriesTitle": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
-   "displayTitle": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった 第12話「乙女ゲーではないハッピーエンド」",
+   "displayTitle": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった 第12話",
    "episodeOrVolume": "第12話",
    "numericNumber": 12,
    "date": "2026-12-20",
    "time": null,
-   "platformOrPublisher": null,
+   "platformOrPublisher": "TV",
    "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/596771"
+   "sourceUrl": "https://kitsu.io/anime/yowaki-max-reijou-nano-ni-ratsuwan-konyakusha-sama-no-kake-ni-notte-shimatta",
+   "retainUntil": "2027-07-18"
   },
   {
    "externalId": "bw_de1f665d1e-39ba-4a84-b164-bde02615e2ef",
@@ -51584,7 +51599,7 @@
    "externalId": "bgm_688797_ep12",
    "mediaType": "anime",
    "seriesTitle": "僕らが選んだベストアドベンチャー",
-   "displayTitle": "僕らが選んだベストアドベンチャー",
+   "displayTitle": "僕らが選んだベストアドベンチャー 第12話「デジモンアドベンチャー 第54話 新たな世界」",
    "episodeOrVolume": "第12話",
    "numericNumber": 12,
    "date": "2026-12-20",
@@ -59444,6 +59459,19 @@
    "platformOrPublisher": "極！Studio",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de4492d679-4bc4-4719-9daf-5c643390f575/"
+  },
+  {
+   "externalId": "kitsu_12_next_2026-12-27",
+   "mediaType": "anime",
+   "seriesTitle": "ONE PIECE",
+   "displayTitle": "ONE PIECE",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2026-12-27",
+   "time": "09:30",
+   "platformOrPublisher": "TV",
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://kitsu.io/anime/one-piece"
   },
   {
    "externalId": "bw_dedd21ed38-51ef-4f5d-8e7a-893d0f2a2742",
