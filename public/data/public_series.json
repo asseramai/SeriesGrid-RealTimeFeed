@@ -1,7 +1,8 @@
 {
- "updatedAt": "2026-12-23T20:57:18+09:00",
+ "updatedAt": "2026-12-24T08:38:23+09:00",
  "meta": {
   "ndlFetchedMonths": [
+   "2025-12",
    "2026-01",
    "2026-02",
    "2026-03",
@@ -9388,22 +9389,6 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034546016",
-   "datePrecision": "month",
-   "retainUntil": "2027-02-28",
-   "latestMarker": true
-  },
-  {
-   "externalId": "ndl_034529205",
-   "mediaType": "manga",
-   "seriesTitle": "さいごの魔女のお祝い",
-   "displayTitle": "さいごの魔女のお祝い 1巻",
-   "episodeOrVolume": "1巻",
-   "numericNumber": 1,
-   "date": "2026-02-28",
-   "time": null,
-   "platformOrPublisher": "一迅社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034529205",
    "datePrecision": "month",
    "retainUntil": "2027-02-28",
    "latestMarker": true
@@ -24353,22 +24338,6 @@
    "latestMarker": true
   },
   {
-   "externalId": "ndl_034627103",
-   "mediaType": "manga",
-   "seriesTitle": "虫かぶり姫",
-   "displayTitle": "虫かぶり姫 11巻",
-   "episodeOrVolume": "11巻",
-   "numericNumber": 11,
-   "date": "2026-04-30",
-   "time": null,
-   "platformOrPublisher": "一迅社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034627103",
-   "datePrecision": "month",
-   "retainUntil": "2027-04-30",
-   "latestMarker": true
-  },
-  {
    "externalId": "ndl_034641822",
    "mediaType": "manga",
    "seriesTitle": "超難関ダンジョンで10万年修行した結果、世界最強に",
@@ -25471,34 +25440,6 @@
    "datePrecision": "month",
    "retainUntil": "2027-04-30",
    "latestMarker": true
-  },
-  {
-   "externalId": "kitsu_48410_latest",
-   "mediaType": "anime",
-   "seriesTitle": "ドロヘドロ Season 2",
-   "displayTitle": "ドロヘドロ Season 2 第11話",
-   "episodeOrVolume": "第11話",
-   "numericNumber": 11,
-   "date": "2026-05-27",
-   "time": null,
-   "platformOrPublisher": "TV",
-   "seasonTag": "2026年春",
-   "sourceUrl": "https://kitsu.io/anime/Dorohedoro-2",
-   "retainUntil": "2026-12-23"
-  },
-  {
-   "externalId": "kitsu_50791_latest",
-   "mediaType": "anime",
-   "seriesTitle": "餓狼伝説 CotW｜Mr.KARATE｜ロングアニメーショントレーラー",
-   "displayTitle": "餓狼伝説 CotW｜Mr.KARATE｜ロングアニメーショントレーラー 第1話",
-   "episodeOrVolume": "第1話",
-   "numericNumber": 1,
-   "date": "2026-05-27",
-   "time": null,
-   "platformOrPublisher": "配信",
-   "seasonTag": "2026年春",
-   "sourceUrl": "https://kitsu.io/anime/garou-densetsu-cotw-mr-karate",
-   "retainUntil": "2026-12-23"
   },
   {
    "externalId": "ndl_034705998",
@@ -43579,22 +43520,6 @@
    "latestMarker": true
   },
   {
-   "externalId": "ndl_034786037",
-   "mediaType": "manga",
-   "seriesTitle": "ルーチェと白の契約",
-   "displayTitle": "ルーチェと白の契約 8巻",
-   "episodeOrVolume": "8巻",
-   "numericNumber": 8,
-   "date": "2026-07-31",
-   "time": null,
-   "platformOrPublisher": "一迅社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034786037",
-   "datePrecision": "month",
-   "retainUntil": "2027-07-31",
-   "latestMarker": true
-  },
-  {
    "externalId": "ndl_034804830",
    "mediaType": "manga",
    "seriesTitle": "ルドルフとイッパイアッテナ",
@@ -55088,22 +55013,6 @@
    "platformOrPublisher": "白泉社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034841060",
-   "datePrecision": "month",
-   "retainUntil": "2027-08-31",
-   "latestMarker": true
-  },
-  {
-   "externalId": "ndl_034848602",
-   "mediaType": "manga",
-   "seriesTitle": "君はいつしか毒になる",
-   "displayTitle": "君はいつしか毒になる 2巻",
-   "episodeOrVolume": "2巻",
-   "numericNumber": 2,
-   "date": "2026-08-31",
-   "time": null,
-   "platformOrPublisher": "一迅社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034848602",
    "datePrecision": "month",
    "retainUntil": "2027-08-31",
    "latestMarker": true
@@ -67021,7 +66930,7 @@
    "externalId": "bgm_698032_ep1",
    "mediaType": "anime",
    "seriesTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
-   "displayTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
+   "displayTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす 第1話「不思議なマウスカーソル」",
    "episodeOrVolume": "第1話",
    "numericNumber": 1,
    "date": "2026-10-04",
@@ -68426,7 +68335,7 @@
    "externalId": "bgm_698032_ep2",
    "mediaType": "anime",
    "seriesTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
-   "displayTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
+   "displayTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす 第2話「エラー：クリックポイントが足りません。」",
    "episodeOrVolume": "第2話",
    "numericNumber": 2,
    "date": "2026-10-11",
@@ -69833,7 +69742,7 @@
    "externalId": "bgm_698032_ep3",
    "mediaType": "anime",
    "seriesTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
-   "displayTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
+   "displayTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす 第3話「カットとペースト」",
    "episodeOrVolume": "第3話",
    "numericNumber": 3,
    "date": "2026-10-18",
@@ -71378,19 +71287,6 @@
    "platformOrPublisher": null,
    "seasonTag": "2026年秋",
    "sourceUrl": "https://bgm.tv/subject/589775"
-  },
-  {
-   "externalId": "bgm_698032_ep4",
-   "mediaType": "anime",
-   "seriesTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
-   "displayTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
-   "episodeOrVolume": "第4話",
-   "numericNumber": 4,
-   "date": "2026-10-25",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/698032"
   },
   {
    "externalId": "kitsu_49838_latest",
@@ -84353,12 +84249,12 @@
    "sourceUrl": "https://bgm.tv/subject/589775"
   },
   {
-   "externalId": "bgm_698032_ep5",
+   "externalId": "bgm_698032_ep4",
    "mediaType": "anime",
    "seriesTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
-   "displayTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
-   "episodeOrVolume": "第5話",
-   "numericNumber": 5,
+   "displayTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす 第4話「＊＊ブラシをアンロック」",
+   "episodeOrVolume": "第4話",
+   "numericNumber": 4,
    "date": "2026-11-01",
    "time": null,
    "platformOrPublisher": null,
@@ -85524,12 +85420,12 @@
    "sourceUrl": "https://bgm.tv/subject/589775"
   },
   {
-   "externalId": "bgm_698032_ep6",
+   "externalId": "bgm_698032_ep5",
    "mediaType": "anime",
    "seriesTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
-   "displayTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
-   "episodeOrVolume": "第6話",
-   "numericNumber": 6,
+   "displayTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす 第5話「恋のアクセラレーター♡」",
+   "episodeOrVolume": "第5話",
+   "numericNumber": 5,
    "date": "2026-11-08",
    "time": null,
    "platformOrPublisher": null,
@@ -86708,12 +86604,12 @@
    "sourceUrl": "https://bgm.tv/subject/589775"
   },
   {
-   "externalId": "bgm_698032_ep7",
+   "externalId": "bgm_698032_ep6",
    "mediaType": "anime",
    "seriesTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
-   "displayTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
-   "episodeOrVolume": "第7話",
-   "numericNumber": 7,
+   "displayTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす 第6話「密着！シークレットモード」",
+   "episodeOrVolume": "第6話",
+   "numericNumber": 6,
    "date": "2026-11-15",
    "time": null,
    "platformOrPublisher": null,
@@ -87856,19 +87752,6 @@
    "sourceUrl": "https://bgm.tv/subject/589775"
   },
   {
-   "externalId": "bgm_698032_ep8",
-   "mediaType": "anime",
-   "seriesTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
-   "displayTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
-   "episodeOrVolume": "第8話",
-   "numericNumber": 8,
-   "date": "2026-11-22",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/698032"
-  },
-  {
    "externalId": "bgm_596771_ep8",
    "mediaType": "anime",
    "seriesTitle": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
@@ -88974,6 +88857,19 @@
    "platformOrPublisher": null,
    "seasonTag": "2026年秋",
    "sourceUrl": "https://bgm.tv/subject/589775"
+  },
+  {
+   "externalId": "bgm_698032_ep7",
+   "mediaType": "anime",
+   "seriesTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
+   "displayTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす 第7話「ダブル・コンフリクト」",
+   "episodeOrVolume": "第7話",
+   "numericNumber": 7,
+   "date": "2026-11-29",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/698032"
   },
   {
    "externalId": "bgm_596771_ep9",
@@ -101228,6 +101124,19 @@
    "sourceUrl": "https://bgm.tv/subject/589775"
   },
   {
+   "externalId": "bgm_698032_ep8",
+   "mediaType": "anime",
+   "seriesTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
+   "displayTitle": "マウスカーソルで 現実を操作できるようになったので、女の子をいっぱいクリックしまーす 第8話「メモリ・オブ・クローバー」",
+   "episodeOrVolume": "第8話",
+   "numericNumber": 8,
+   "date": "2026-12-06",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/698032"
+  },
+  {
    "externalId": "bgm_596771_ep10",
    "mediaType": "anime",
    "seriesTitle": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
@@ -111654,6 +111563,19 @@
    "sourceUrl": "https://bookwalker.jp/dea2281c44-c646-4851-8462-a275da950971/"
   },
   {
+   "externalId": "bgm_701779_ep12",
+   "mediaType": "anime",
+   "seriesTitle": "マゼンチュ",
+   "displayTitle": "マゼンチュ 第12話「ペアの相性」",
+   "episodeOrVolume": "第12話",
+   "numericNumber": 12,
+   "date": "2026-12-23",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/701779"
+  },
+  {
    "externalId": "bw_dece51acb4-44d0-4795-8433-60dcba3f6480",
    "mediaType": "manga",
    "seriesTitle": "まんがタイム ２０２７年１月号",
@@ -115684,6 +115606,19 @@
    "sourceUrl": "https://bookwalker.jp/de9ab1652f-4fa4-4c47-9c98-0f7ada1470a3/"
   },
   {
+   "externalId": "bw_de51a0d1e6-182f-4319-b17b-56ac63072974",
+   "mediaType": "manga",
+   "seriesTitle": "めしばな刑事タチバナ (61) [哀愁シュークリーム]",
+   "displayTitle": "めしばな刑事タチバナ (61) [哀愁シュークリーム]",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2026-12-25",
+   "time": null,
+   "platformOrPublisher": "TOKUMA COMICS",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de51a0d1e6-182f-4319-b17b-56ac63072974/"
+  },
+  {
    "externalId": "bw_dea1dca6ee-2d2e-4a1b-80fb-51d583615879",
    "mediaType": "manga",
    "seriesTitle": "モスクワ2160",
@@ -116971,6 +116906,19 @@
    "sourceUrl": "https://bookwalker.jp/de69e22724-2dbb-4e59-8f00-3c93d3167315/"
   },
   {
+   "externalId": "bw_defe40e4e3-cbcd-46e6-9096-86df9e80c6cc",
+   "mediaType": "manga",
+   "seriesTitle": "前世刑事～前世特殊能力特別捜査課～単話",
+   "displayTitle": "前世刑事～前世特殊能力特別捜査課～単話（２）",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2026-12-25",
+   "time": null,
+   "platformOrPublisher": "街灯出版ｃｏｍｉｃｓ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/defe40e4e3-cbcd-46e6-9096-86df9e80c6cc/"
+  },
+  {
    "externalId": "bw_de44b26723-2d92-4d5b-9e4c-a259e7418eb4",
    "mediaType": "manga",
    "seriesTitle": "祖母姫、ロンドンへ行く！",
@@ -117182,7 +117130,7 @@
    "externalId": "bgm_499474_ep13",
    "mediaType": "anime",
    "seriesTitle": "東京リベンジャーズ 三天戦争編",
-   "displayTitle": "東京リベンジャーズ 三天戦争編",
+   "displayTitle": "東京リベンジャーズ 三天戦争編 第13話「「The picaresque」 「Let you down」 「One foot in the grave」」",
    "episodeOrVolume": "第13話",
    "numericNumber": 13,
    "date": "2026-12-25",
@@ -118557,6 +118505,19 @@
    "sourceUrl": "https://bookwalker.jp/de0f3165f2-5f48-42b8-bf00-12fea5608c58/"
   },
   {
+   "externalId": "bw_ded8f5b673-f531-43cc-9d24-9d872c071b5e",
+   "mediaType": "manga",
+   "seriesTitle": "お飾り妻は冷酷旦那様と離縁したい！～実は溺愛されていたなんて知りません～ アンソロジーコミック:",
+   "displayTitle": "お飾り妻は冷酷旦那様と離縁したい！～実は溺愛されていたなんて知りません～ アンソロジーコミック: 5",
+   "episodeOrVolume": "5巻",
+   "numericNumber": 5,
+   "date": "2026-12-28",
+   "time": null,
+   "platformOrPublisher": "ZERO-SUMコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/ded8f5b673-f531-43cc-9d24-9d872c071b5e/"
+  },
+  {
    "externalId": "bw_de8267930c-2cc4-4591-9768-5889094774f6",
    "mediaType": "manga",
    "seriesTitle": "カグラバチ",
@@ -118648,6 +118609,19 @@
    "sourceUrl": "https://bookwalker.jp/decd53ddc1-7ee4-410e-84b4-7e97f446d7ce/"
   },
   {
+   "externalId": "bw_de7233b02b-fb89-49b1-8cd9-34e3c9ccf861",
+   "mediaType": "manga",
+   "seriesTitle": "さいごの魔女のお祝い:",
+   "displayTitle": "さいごの魔女のお祝い: 2（電子限定描き下ろし付き）",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2026-12-28",
+   "time": null,
+   "platformOrPublisher": "ZERO-SUMコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de7233b02b-fb89-49b1-8cd9-34e3c9ccf861/"
+  },
+  {
    "externalId": "bw_de52f77b3b-b47d-4855-a7ae-0ce17205d4c0",
    "mediaType": "manga",
    "seriesTitle": "サテンdeサザン",
@@ -118659,6 +118633,19 @@
    "platformOrPublisher": "ビッグコミックススペシャル",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de52f77b3b-b47d-4855-a7ae-0ce17205d4c0/"
+  },
+  {
+   "externalId": "bw_de08d00f5f-c5ec-466e-9085-8ac0cb446da4",
+   "mediaType": "manga",
+   "seriesTitle": "はにま通信",
+   "displayTitle": "はにま通信 (3)",
+   "episodeOrVolume": "3巻",
+   "numericNumber": 3,
+   "date": "2026-12-28",
+   "time": null,
+   "platformOrPublisher": "トーチコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de08d00f5f-c5ec-466e-9085-8ac0cb446da4/"
   },
   {
    "externalId": "bw_decd65e379-9bb5-4949-a98c-a61c1e3f7882",
@@ -118698,6 +118685,19 @@
    "platformOrPublisher": "アライブ＋",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/def6e1b2ed-3a47-49fb-8e92-d68fb6ed188d/"
+  },
+  {
+   "externalId": "bw_de6fdae495-8f85-4043-8e82-ff03d33c08cb",
+   "mediaType": "manga",
+   "seriesTitle": "ふつつかな悪女ではございますが おやすみ前の読み聞かせ:",
+   "displayTitle": "ふつつかな悪女ではございますが おやすみ前の読み聞かせ: 1（電子限定描き下ろし付き）",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2026-12-28",
+   "time": null,
+   "platformOrPublisher": "ZERO-SUMコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de6fdae495-8f85-4043-8e82-ff03d33c08cb/"
   },
   {
    "externalId": "bw_de9293b499-d825-4184-9c29-cf3c23b36c89",
@@ -118776,6 +118776,32 @@
    "platformOrPublisher": "りぼん",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de734b2502-dd47-45aa-8351-d02b00fc1e5e/"
+  },
+  {
+   "externalId": "bw_de19128442-a037-4552-a366-44646eddb444",
+   "mediaType": "manga",
+   "seriesTitle": "ルーチェと白の契約:",
+   "displayTitle": "ルーチェと白の契約: 9（電子限定描き下ろし付き）",
+   "episodeOrVolume": "9巻",
+   "numericNumber": 9,
+   "date": "2026-12-28",
+   "time": null,
+   "platformOrPublisher": "ZERO-SUMコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de19128442-a037-4552-a366-44646eddb444/"
+  },
+  {
+   "externalId": "bw_de8a2d39e5-d742-468c-8c52-1bec04054b0c",
+   "mediaType": "manga",
+   "seriesTitle": "悪魔家族－デモリア－:",
+   "displayTitle": "悪魔家族－デモリア－: 1（電子限定描き下ろし付き）",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2026-12-28",
+   "time": null,
+   "platformOrPublisher": "ZERO-SUMコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de8a2d39e5-d742-468c-8c52-1bec04054b0c/"
   },
   {
    "externalId": "bw_de37d4fd0b-2ddc-4c23-8214-c9a1f41e1ef5",
@@ -118947,6 +118973,19 @@
    "sourceUrl": "https://bookwalker.jp/de8ddf5039-d1d8-4980-bb66-f798e2a23561/"
   },
   {
+   "externalId": "bw_ded3f04292-7a5f-45c3-81f4-107ac9af5f50",
+   "mediaType": "manga",
+   "seriesTitle": "君はいつしか毒になる:",
+   "displayTitle": "君はいつしか毒になる: 3（特典ペーパー付）",
+   "episodeOrVolume": "3巻",
+   "numericNumber": 3,
+   "date": "2026-12-28",
+   "time": null,
+   "platformOrPublisher": "ZERO-SUMコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/ded3f04292-7a5f-45c3-81f4-107ac9af5f50/"
+  },
+  {
    "externalId": "bw_de65221434-f0c7-4402-9b62-cac7d31084e2",
    "mediaType": "manga",
    "seriesTitle": "結界師の一輪華",
@@ -119023,6 +119062,19 @@
    "platformOrPublisher": "異世界ヒロインファンタジー",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de2b39cfb2-666f-435b-811d-0bd658b59808/"
+  },
+  {
+   "externalId": "bw_de0e555340-945d-47d6-87e1-5ea86a73684d",
+   "mediaType": "manga",
+   "seriesTitle": "婚約破棄された令嬢は変人公爵に嫁がされる 王太子が迎えにきたけど、夫がかわゆすぎてそれどころじゃない:",
+   "displayTitle": "婚約破棄された令嬢は変人公爵に嫁がされる 王太子が迎えにきたけど、夫がかわゆすぎてそれどころじゃない: 1（電子限定描き下ろし付き）",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2026-12-28",
+   "time": null,
+   "platformOrPublisher": "ZERO-SUMコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de0e555340-945d-47d6-87e1-5ea86a73684d/"
   },
   {
    "externalId": "bw_de278e73a0-f96b-44d4-bec6-9a8f52137a32",
@@ -119142,6 +119194,19 @@
    "sourceUrl": "https://bookwalker.jp/de764e05a8-3cd6-497f-95b6-627734618c65/"
   },
   {
+   "externalId": "bw_de0cbb8475-74ff-49de-986f-b3df7befb74d",
+   "mediaType": "manga",
+   "seriesTitle": "晴明様のおっしゃることには 平安陰陽診療録:",
+   "displayTitle": "晴明様のおっしゃることには 平安陰陽診療録: 2（電子限定描き下ろし付き）",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2026-12-28",
+   "time": null,
+   "platformOrPublisher": "ZERO-SUMコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de0cbb8475-74ff-49de-986f-b3df7befb74d/"
+  },
+  {
    "externalId": "bw_de902dce02-b890-499e-8bbb-f916069b3b5d",
    "mediaType": "manga",
    "seriesTitle": "絶華の契り 仮初め呪術師夫婦は後宮を駆ける",
@@ -119192,6 +119257,19 @@
    "platformOrPublisher": "トーチコミックス",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de70518fd3-567e-41e4-b985-3234a1999c6e/"
+  },
+  {
+   "externalId": "bw_deb43677c3-96b5-4f56-8414-25e61dbb9819",
+   "mediaType": "manga",
+   "seriesTitle": "虫かぶり姫:",
+   "displayTitle": "虫かぶり姫: 12（電子限定描き下ろし付き）",
+   "episodeOrVolume": "12巻",
+   "numericNumber": 12,
+   "date": "2026-12-28",
+   "time": null,
+   "platformOrPublisher": "ZERO-SUMコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/deb43677c3-96b5-4f56-8414-25e61dbb9819/"
   },
   {
    "externalId": "bgm_634587_ep12",
@@ -119272,6 +119350,19 @@
    "sourceUrl": "https://bookwalker.jp/de8f57a2aa-6169-4b9c-8666-453abd484850/"
   },
   {
+   "externalId": "bw_dea75eb9d5-03dc-48fc-9c2c-7a1a5c826c1f",
+   "mediaType": "manga",
+   "seriesTitle": "悲劇の元凶となる最強外道ラスボス女王は民の為に尽くします。 The Savior's Pride:",
+   "displayTitle": "悲劇の元凶となる最強外道ラスボス女王は民の為に尽くします。 The Savior's Pride: 3（電子限定描き下ろし付き）",
+   "episodeOrVolume": "3巻",
+   "numericNumber": 3,
+   "date": "2026-12-28",
+   "time": null,
+   "platformOrPublisher": "ZERO-SUMコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dea75eb9d5-03dc-48fc-9c2c-7a1a5c826c1f/"
+  },
+  {
    "externalId": "bw_ded4676ef3-14f2-4cd7-86fc-5bc4c4c714d9",
    "mediaType": "manga",
    "seriesTitle": "本好き妄想令嬢がアラフォー作家侯爵に溺愛される方法",
@@ -119337,6 +119428,19 @@
    "sourceUrl": "https://bookwalker.jp/de800899fb-ac3b-4e05-ae38-295f8c96c911/"
   },
   {
+   "externalId": "bw_de8dfaafd0-5a29-445c-86c9-b7d7c4e75899",
+   "mediaType": "manga",
+   "seriesTitle": "令嬢ランキング～ランク圏外の落ちこぼれ令嬢、伝説の聖女と入れ替わる～:",
+   "displayTitle": "令嬢ランキング～ランク圏外の落ちこぼれ令嬢、伝説の聖女と入れ替わる～: 2（イラスト特典付）",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2026-12-28",
+   "time": null,
+   "platformOrPublisher": "ZERO-SUMコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de8dfaafd0-5a29-445c-86c9-b7d7c4e75899/"
+  },
+  {
    "externalId": "bw_decd4a557f-a24b-4278-b733-f7a6cdefc415",
    "mediaType": "manga",
    "seriesTitle": "胚培養士（はいばいようし）ミズイロ～不妊治療のスペシャリスト～",
@@ -119387,19 +119491,6 @@
    "platformOrPublisher": null,
    "seasonTag": "2026年秋",
    "sourceUrl": "https://bgm.tv/subject/505550"
-  },
-  {
-   "externalId": "bgm_541538_ep13",
-   "mediaType": "anime",
-   "seriesTitle": "幻想水滸伝",
-   "displayTitle": "幻想水滸伝 第13話「獣の紋章」",
-   "episodeOrVolume": "第13話",
-   "numericNumber": 13,
-   "date": "2026-12-29",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/541538"
   },
   {
    "externalId": "bw_deca623285-9ea6-4a51-ac1b-02c76e4d5e8e",
@@ -119530,6 +119621,19 @@
    "platformOrPublisher": "素敵なロマンス",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/dedcb310b8-1988-4ae3-bd91-dd671ac2e60f/"
+  },
+  {
+   "externalId": "bgm_393010_ep13",
+   "mediaType": "anime",
+   "seriesTitle": "探偵はもう、死んでいる。 Season 2",
+   "displayTitle": "探偵はもう、死んでいる。 Season 2 第13話「それが私の「生きる」」",
+   "episodeOrVolume": "第13話",
+   "numericNumber": 13,
+   "date": "2026-12-30",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/393010"
   },
   {
    "externalId": "bw_ded2ab0227-e616-468d-a047-aed79d103fb9",
@@ -122834,6 +122938,19 @@
    "sourceUrl": "https://bgm.tv/subject/624085"
   },
   {
+   "externalId": "bgm_541538_ep13",
+   "mediaType": "anime",
+   "seriesTitle": "幻想水滸伝",
+   "displayTitle": "幻想水滸伝 第13話「獣の紋章」",
+   "episodeOrVolume": "第13話",
+   "numericNumber": 13,
+   "date": "2027-01-05",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/541538"
+  },
+  {
    "externalId": "bw_deb55793fa-45fd-4cd2-9a13-39ebf86096a9",
    "mediaType": "manga",
    "seriesTitle": "皇女様は安らかに死にたい！",
@@ -123978,6 +124095,19 @@
    "sourceUrl": "https://bookwalker.jp/de08ca3918-aa19-42fd-ad87-ff84549400ca/"
   },
   {
+   "externalId": "bw_de2ff73a17-e1c0-4b39-b7a9-324dfa16edfc",
+   "mediaType": "manga",
+   "seriesTitle": "ヤングジャンプ 2027 No.6＆7合併号",
+   "displayTitle": "ヤングジャンプ 2027 No.6＆7合併号",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-01-07",
+   "time": null,
+   "platformOrPublisher": "週刊ヤングジャンプ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de2ff73a17-e1c0-4b39-b7a9-324dfa16edfc/"
+  },
+  {
    "externalId": "bw_dec6b4df6d-c9dc-4725-92f5-6a012a2a7968",
    "mediaType": "manga",
    "seriesTitle": "よくわからないけれど異世界に転生していたようです",
@@ -125068,6 +125198,19 @@
    "platformOrPublisher": "ザクロマニカ",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/debc5620d5-a7fa-435d-9cb6-363611e2220c/"
+  },
+  {
+   "externalId": "bw_de5703c862-f23d-4d6b-94b3-17338ac695aa",
+   "mediaType": "manga",
+   "seriesTitle": "そうは言っても！ 女のはしょり道",
+   "displayTitle": "そうは言っても！ 女のはしょり道",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-01-08",
+   "time": null,
+   "platformOrPublisher": "――",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de5703c862-f23d-4d6b-94b3-17338ac695aa/"
   },
   {
    "externalId": "bw_deaafec5b1-59b4-4616-b6c5-8ee881e19f45",
@@ -126784,6 +126927,19 @@
    "platformOrPublisher": "コロナ・コミックス",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de6dfa3c60-b542-486a-92a3-533a4bcbcb61/"
+  },
+  {
+   "externalId": "bw_de57f3fec7-dee0-425e-8ea3-41ba49b692e3",
+   "mediaType": "manga",
+   "seriesTitle": "旦那様はすべてを与える",
+   "displayTitle": "旦那様はすべてを与える（１３）",
+   "episodeOrVolume": "13巻",
+   "numericNumber": 13,
+   "date": "2027-01-10",
+   "time": null,
+   "platformOrPublisher": "フラワーコミックスα",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de57f3fec7-dee0-425e-8ea3-41ba49b692e3/"
   },
   {
    "externalId": "bw_de5a2e1f00-cd13-43f1-bb66-c8c6b53aa601",
