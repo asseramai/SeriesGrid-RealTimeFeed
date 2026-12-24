@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T20:41:30+09:00",
+ "updatedAt": "2026-12-25T08:29:53+09:00",
  "meta": {
   "ndlFetchedMonths": [
    "2025-12",
@@ -589,22 +589,6 @@
    "platformOrPublisher": "CLAPコミックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034435154",
-   "datePrecision": "month",
-   "retainUntil": "2026-12-31",
-   "latestMarker": true
-  },
-  {
-   "externalId": "ndl_034475337",
-   "mediaType": "manga",
-   "seriesTitle": "おとなの初恋",
-   "displayTitle": "おとなの初恋 7巻",
-   "episodeOrVolume": "7巻",
-   "numericNumber": 7,
-   "date": "2025-12-31",
-   "time": null,
-   "platformOrPublisher": "小学館",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034475337",
    "datePrecision": "month",
    "retainUntil": "2026-12-31",
    "latestMarker": true
@@ -14605,22 +14589,6 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034626888",
-   "datePrecision": "month",
-   "retainUntil": "2027-03-31",
-   "latestMarker": true
-  },
-  {
-   "externalId": "ndl_034589560",
-   "mediaType": "manga",
-   "seriesTitle": "さようなら、エデン。",
-   "displayTitle": "さようなら、エデン。 9巻",
-   "episodeOrVolume": "9巻",
-   "numericNumber": 9,
-   "date": "2026-03-31",
-   "time": null,
-   "platformOrPublisher": "小学館",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034589560",
    "datePrecision": "month",
    "retainUntil": "2027-03-31",
    "latestMarker": true
@@ -45216,22 +45184,6 @@
    "latestMarker": true
   },
   {
-   "externalId": "ndl_034807033",
-   "mediaType": "manga",
-   "seriesTitle": "君と花火と約束と@comic",
-   "displayTitle": "君と花火と約束と@comic 1巻",
-   "episodeOrVolume": "1巻",
-   "numericNumber": 1,
-   "date": "2026-07-31",
-   "time": null,
-   "platformOrPublisher": "小学館",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034807033",
-   "datePrecision": "month",
-   "retainUntil": "2027-07-31",
-   "latestMarker": true
-  },
-  {
    "externalId": "ndl_034822317",
    "mediaType": "manga",
    "seriesTitle": "君に愛されて痛かった",
@@ -45307,22 +45259,6 @@
    "platformOrPublisher": "小学館",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034786077",
-   "datePrecision": "month",
-   "retainUntil": "2027-07-31",
-   "latestMarker": true
-  },
-  {
-   "externalId": "ndl_034804883",
-   "mediaType": "manga",
-   "seriesTitle": "結婚しましょう、恋する前に",
-   "displayTitle": "結婚しましょう、恋する前に 10巻",
-   "episodeOrVolume": "10巻",
-   "numericNumber": 10,
-   "date": "2026-07-31",
-   "time": null,
-   "platformOrPublisher": "小学館",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034804883",
    "datePrecision": "month",
    "retainUntil": "2027-07-31",
    "latestMarker": true
@@ -113167,6 +113103,19 @@
    "sourceUrl": "https://bookwalker.jp/de2af3cfde-c1fa-426e-9dfd-149c9a9ae037/"
   },
   {
+   "externalId": "bgm_716967_ep6",
+   "mediaType": "anime",
+   "seriesTitle": "凶乱令嬢 ニア・リストンミニ",
+   "displayTitle": "凶乱令嬢 ニア・リストンミニ 第6話「シャロト――ク！」",
+   "episodeOrVolume": "第6話",
+   "numericNumber": 6,
+   "date": "2026-12-24",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/716967"
+  },
+  {
    "externalId": "bw_de64181636-b15b-42bb-8d18-14b4d1b44072",
    "mediaType": "manga",
    "seriesTitle": "教室が、ひとりになるまで",
@@ -118485,6 +118434,19 @@
    "sourceUrl": "https://bookwalker.jp/de0f3165f2-5f48-42b8-bf00-12fea5608c58/"
   },
   {
+   "externalId": "bw_ded64f58c1-84eb-4053-abb6-ab165a9f3e74",
+   "mediaType": "manga",
+   "seriesTitle": "あの子が壊した私の推し活（単行本版）",
+   "displayTitle": "あの子が壊した私の推し活（単行本版） 2巻",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2026-12-28",
+   "time": null,
+   "platformOrPublisher": "Be yourself",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/ded64f58c1-84eb-4053-abb6-ab165a9f3e74/"
+  },
+  {
    "externalId": "bw_de27b8bb2d-8d6a-4cc1-80c1-a2ec7390a985",
    "mediaType": "manga",
    "seriesTitle": "うさおとグニちゃんのすてきな暮らし",
@@ -120485,6 +120447,19 @@
    "platformOrPublisher": "クイーンズセレクション",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de2be57f96-9066-43d2-b70a-cda1940ce569/"
+  },
+  {
+   "externalId": "bw_de443ab959-2a25-4901-8431-7c8afcbeffe2",
+   "mediaType": "manga",
+   "seriesTitle": "UMAの断罪 1～愚かな人間どもに復讐を～",
+   "displayTitle": "UMAの断罪 1～愚かな人間どもに復讐を～",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-01-01",
+   "time": null,
+   "platformOrPublisher": "女性自身COMICS",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de443ab959-2a25-4901-8431-7c8afcbeffe2/"
   },
   {
    "externalId": "bw_de173ac90d-322a-4765-b1b8-9b71c2e21add",
@@ -125102,6 +125077,19 @@
    "sourceUrl": "https://bookwalker.jp/decbe6bf3e-ba95-42ba-aa03-e725729300f9/"
   },
   {
+   "externalId": "bw_de11ea72fb-b418-4aeb-982b-a88875ef9443",
+   "mediaType": "manga",
+   "seriesTitle": "「だいすき」って伝えたい～ママ、発達障害児と入れ替わる～",
+   "displayTitle": "「だいすき」って伝えたい～ママ、発達障害児と入れ替わる～（４）",
+   "episodeOrVolume": "4巻",
+   "numericNumber": 4,
+   "date": "2027-01-08",
+   "time": null,
+   "platformOrPublisher": "デジコレ LADIES",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de11ea72fb-b418-4aeb-982b-a88875ef9443/"
+  },
+  {
    "externalId": "bw_de29b08feb-f30a-42a2-bc00-f4ee00aecabe",
    "mediaType": "manga",
    "seriesTitle": "「剣士は時代遅れ」と左遷された人類最強のおっさん、魔術学院で教師になって無双する（コミック）",
@@ -125245,6 +125233,19 @@
    "sourceUrl": "https://bookwalker.jp/de4f4b370a-fceb-4f07-9a87-eee97084e70c/"
   },
   {
+   "externalId": "bw_de43eb5704-5a1b-4aad-8223-2b57427e2669",
+   "mediaType": "manga",
+   "seriesTitle": "おとなの初恋",
+   "displayTitle": "おとなの初恋（８）",
+   "episodeOrVolume": "8巻",
+   "numericNumber": 8,
+   "date": "2027-01-08",
+   "time": null,
+   "platformOrPublisher": "フラワーコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de43eb5704-5a1b-4aad-8223-2b57427e2669/"
+  },
+  {
    "externalId": "bw_de60bb1687-38f5-412b-9231-cb9d5b0cc8ca",
    "mediaType": "manga",
    "seriesTitle": "おとなりのダウナーさんは無理させない",
@@ -125386,6 +125387,19 @@
    "platformOrPublisher": "ブシロードコミックス",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/def1b386c7-935f-4497-8467-aa32a2617bfa/"
+  },
+  {
+   "externalId": "bw_de7b7ab036-b12a-46ea-a15e-53f45f5071e5",
+   "mediaType": "manga",
+   "seriesTitle": "さようなら、エデン。",
+   "displayTitle": "さようなら、エデン。（１１）",
+   "episodeOrVolume": "11巻",
+   "numericNumber": 11,
+   "date": "2027-01-08",
+   "time": null,
+   "platformOrPublisher": "フラワーコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de7b7ab036-b12a-46ea-a15e-53f45f5071e5/"
   },
   {
    "externalId": "bw_debc5620d5-a7fa-435d-9cb6-363611e2220c",
@@ -125765,6 +125779,32 @@
    "sourceUrl": "https://bookwalker.jp/de6667b6b6-451a-4c5d-9de3-2671a5b3ef30/"
   },
   {
+   "externalId": "bw_de6d8f5862-36ea-47b8-90b4-fca4952c5a7b",
+   "mediaType": "manga",
+   "seriesTitle": "綾巻さんのハダカを描きたい",
+   "displayTitle": "綾巻さんのハダカを描きたい（６）",
+   "episodeOrVolume": "6巻",
+   "numericNumber": 6,
+   "date": "2027-01-08",
+   "time": null,
+   "platformOrPublisher": "デジコレ LADIES",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de6d8f5862-36ea-47b8-90b4-fca4952c5a7b/"
+  },
+  {
+   "externalId": "bw_de29379bfd-f567-4ea7-92b3-299474f1b3ca",
+   "mediaType": "manga",
+   "seriesTitle": "異形の仕立て屋さん",
+   "displayTitle": "異形の仕立て屋さん（１）",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2027-01-08",
+   "time": null,
+   "platformOrPublisher": "フラワーコミックスα",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de29379bfd-f567-4ea7-92b3-299474f1b3ca/"
+  },
+  {
    "externalId": "bw_de97bc87fe-6d94-4365-b1c6-0d4bbb8d7683",
    "mediaType": "manga",
    "seriesTitle": "異世界ハーレムマッサージ 神の指圧で悩めるモンスター娘たちを揉みほぐす！",
@@ -125934,6 +125974,19 @@
    "sourceUrl": "https://bookwalker.jp/de9e8a881c-33e7-40b6-bec1-78c91240401d/"
   },
   {
+   "externalId": "bw_de54c9b281-d126-4b27-970d-90087e37c33b",
+   "mediaType": "manga",
+   "seriesTitle": "花城院家の嫁取り",
+   "displayTitle": "花城院家の嫁取り（２）",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2027-01-08",
+   "time": null,
+   "platformOrPublisher": "フラワーコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de54c9b281-d126-4b27-970d-90087e37c33b/"
+  },
+  {
    "externalId": "bw_de46666d26-c295-49e2-b227-35978a65099d",
    "mediaType": "manga",
    "seriesTitle": "我が焔炎にひれ伏せ世界",
@@ -126077,6 +126130,19 @@
    "sourceUrl": "https://bookwalker.jp/de492572fe-5c7c-4efa-abbb-cfe5b84a4f90/"
   },
   {
+   "externalId": "bw_de361a9ae8-0866-46b2-bd43-f1ff5666301c",
+   "mediaType": "manga",
+   "seriesTitle": "君と花火と約束と＠comic",
+   "displayTitle": "君と花火と約束と＠comic（２）",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2027-01-08",
+   "time": null,
+   "platformOrPublisher": "サンデーうぇぶりコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de361a9ae8-0866-46b2-bd43-f1ff5666301c/"
+  },
+  {
    "externalId": "bw_deaea8b105-8e2a-49b6-b095-49bafc7889b7",
    "mediaType": "manga",
    "seriesTitle": "君めく夜に焦がれて",
@@ -126088,6 +126154,19 @@
    "platformOrPublisher": "COMICアンブル",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/deaea8b105-8e2a-49b6-b095-49bafc7889b7/"
+  },
+  {
+   "externalId": "bw_de40faac44-fe6d-4778-92e1-d911157aef54",
+   "mediaType": "manga",
+   "seriesTitle": "結婚しましょう、恋する前に",
+   "displayTitle": "結婚しましょう、恋する前に（１１）",
+   "episodeOrVolume": "11巻",
+   "numericNumber": 11,
+   "date": "2027-01-08",
+   "time": null,
+   "platformOrPublisher": "フラワーコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de40faac44-fe6d-4778-92e1-d911157aef54/"
   },
   {
    "externalId": "bw_de356f7b88-5a38-43d6-87c1-fcf7c3ee5374",
@@ -126597,6 +126676,19 @@
    "sourceUrl": "https://bookwalker.jp/de0f97647a-9d26-4b7d-8a12-b817ff346097/"
   },
   {
+   "externalId": "bw_deb35aced6-907f-4212-afd0-c171d73216e9",
+   "mediaType": "manga",
+   "seriesTitle": "地域の相楽さん",
+   "displayTitle": "地域の相楽さん（８）",
+   "episodeOrVolume": "8巻",
+   "numericNumber": 8,
+   "date": "2027-01-08",
+   "time": null,
+   "platformOrPublisher": "フラワーコミックスα",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/deb35aced6-907f-4212-afd0-c171d73216e9/"
+  },
+  {
    "externalId": "kitsu_51070_start",
    "mediaType": "anime",
    "seriesTitle": "地雷なんですか？地原さん",
@@ -126792,6 +126884,19 @@
    "sourceUrl": "https://bookwalker.jp/dec56603c8-b97e-4f85-a72e-541d4117fece/"
   },
   {
+   "externalId": "bw_dee208670d-d517-4ea5-b3bd-11e73366511f",
+   "mediaType": "manga",
+   "seriesTitle": "舞台裏のヒロイン",
+   "displayTitle": "舞台裏のヒロイン（１）",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2027-01-08",
+   "time": null,
+   "platformOrPublisher": "フラワーコミックスα",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dee208670d-d517-4ea5-b3bd-11e73366511f/"
+  },
+  {
    "externalId": "bw_decc30b4d6-8b02-4a85-953f-24cbe6d601d4",
    "mediaType": "manga",
    "seriesTitle": "復讐装置いかがですか？",
@@ -126894,6 +126999,19 @@
    "platformOrPublisher": "ガルドコミックス",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de40343e04-f9f8-4b10-9931-a6a0389f2748/"
+  },
+  {
+   "externalId": "bw_dede56e818-41a4-4d88-afb0-d2300ca1b229",
+   "mediaType": "manga",
+   "seriesTitle": "夜伽の双子―贄姫は二人の王子に愛される―",
+   "displayTitle": "夜伽の双子―贄姫は二人の王子に愛される―（１３）",
+   "episodeOrVolume": "13巻",
+   "numericNumber": 13,
+   "date": "2027-01-08",
+   "time": null,
+   "platformOrPublisher": "フラワーコミックスα",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dede56e818-41a4-4d88-afb0-d2300ca1b229/"
   },
   {
    "externalId": "bw_de8fa73722-491f-4245-837e-f6fa2677c564",
@@ -127011,6 +127129,19 @@
    "platformOrPublisher": "COMICアンブル",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/defd2d1772-f5ad-4c25-abd9-bbddb0c76b85/"
+  },
+  {
+   "externalId": "bw_de95f22e47-2d91-4654-aedc-c339388d54d2",
+   "mediaType": "manga",
+   "seriesTitle": "拗らせ御曹司は懐かない",
+   "displayTitle": "拗らせ御曹司は懐かない（２）",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2027-01-08",
+   "time": null,
+   "platformOrPublisher": "フラワーコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de95f22e47-2d91-4654-aedc-c339388d54d2/"
   },
   {
    "externalId": "kitsu_50772_start",
@@ -131979,6 +132110,19 @@
    "sourceUrl": "https://bookwalker.jp/de21919510-d29c-4978-843f-128d0169875d/"
   },
   {
+   "externalId": "bw_de7e393894-0e7e-4eff-9dd7-b3eab4a651df",
+   "mediaType": "manga",
+   "seriesTitle": "ネコとわたしのふたり暮らし",
+   "displayTitle": "ネコとわたしのふたり暮らし 9",
+   "episodeOrVolume": "9巻",
+   "numericNumber": 9,
+   "date": "2027-01-25",
+   "time": null,
+   "platformOrPublisher": "マーガレットコミックスDIGITAL",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de7e393894-0e7e-4eff-9dd7-b3eab4a651df/"
+  },
+  {
    "externalId": "bw_ded2a400aa-f9a7-4e02-bd18-57eb1911b64f",
    "mediaType": "manga",
    "seriesTitle": "ハイスコアガール DASH",
@@ -132016,6 +132160,19 @@
    "platformOrPublisher": "マーガレットコミックスDIGITAL",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/dea722fe77-6114-4823-b6a6-2568dfa560e9/"
+  },
+  {
+   "externalId": "bw_de34856d06-560b-4b39-9bb1-5e12dc8c3e4f",
+   "mediaType": "manga",
+   "seriesTitle": "月刊ビッグガンガン 2027年3月号",
+   "displayTitle": "月刊ビッグガンガン 2027年3月号",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-01-25",
+   "time": null,
+   "platformOrPublisher": "月刊ビッグガンガン",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de34856d06-560b-4b39-9bb1-5e12dc8c3e4f/"
   },
   {
    "externalId": "bw_de6c103438-3056-44c1-a033-2686010eaaaa",
