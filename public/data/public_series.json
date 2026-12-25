@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T08:29:53+09:00",
+ "updatedAt": "2026-12-25T12:39:51+09:00",
  "meta": {
   "ndlFetchedMonths": [
    "2025-12",
@@ -5362,22 +5362,6 @@
    "latestMarker": true
   },
   {
-   "externalId": "ndl_034484444",
-   "mediaType": "manga",
-   "seriesTitle": "ハクメイとミコチ",
-   "displayTitle": "ハクメイとミコチ 14巻",
-   "episodeOrVolume": "14巻",
-   "numericNumber": 14,
-   "date": "2026-01-31",
-   "time": null,
-   "platformOrPublisher": "KADOKAWA",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034484444",
-   "datePrecision": "month",
-   "retainUntil": "2027-01-31",
-   "latestMarker": true
-  },
-  {
    "externalId": "ndl_034498051",
    "mediaType": "manga",
    "seriesTitle": "はじめてのギャル",
@@ -5661,22 +5645,6 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034475113",
-   "datePrecision": "month",
-   "retainUntil": "2027-01-31",
-   "latestMarker": true
-  },
-  {
-   "externalId": "ndl_034486945",
-   "mediaType": "manga",
-   "seriesTitle": "ワケあり男装令嬢、ライバルから求婚される",
-   "displayTitle": "ワケあり男装令嬢、ライバルから求婚される 2巻",
-   "episodeOrVolume": "2巻",
-   "numericNumber": 2,
-   "date": "2026-01-31",
-   "time": null,
-   "platformOrPublisher": "KADOKAWA",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034486945",
    "datePrecision": "month",
    "retainUntil": "2027-01-31",
    "latestMarker": true
@@ -6370,22 +6338,6 @@
    "latestMarker": true
   },
   {
-   "externalId": "ndl_034486947",
-   "mediaType": "manga",
-   "seriesTitle": "逆行した悪役令嬢は、なぜか魔力を失ったので深窓の令嬢になります",
-   "displayTitle": "逆行した悪役令嬢は、なぜか魔力を失ったので深窓の令嬢になります 6巻",
-   "episodeOrVolume": "6巻",
-   "numericNumber": 6,
-   "date": "2026-01-31",
-   "time": null,
-   "platformOrPublisher": "KADOKAWA",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034486947",
-   "datePrecision": "month",
-   "retainUntil": "2027-01-31",
-   "latestMarker": true
-  },
-  {
    "externalId": "ndl_034484531",
    "mediaType": "manga",
    "seriesTitle": "金色のガッシュ!!2",
@@ -6701,22 +6653,6 @@
    "platformOrPublisher": "ぶんか社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034456827",
-   "datePrecision": "month",
-   "retainUntil": "2027-01-31",
-   "latestMarker": true
-  },
-  {
-   "externalId": "ndl_034491441",
-   "mediaType": "manga",
-   "seriesTitle": "婚約破棄を申し出たら溺愛を手に入れました!?アンソロジーコミック",
-   "displayTitle": "婚約破棄を申し出たら溺愛を手に入れました!?アンソロジーコミック 2巻",
-   "episodeOrVolume": "2巻",
-   "numericNumber": 2,
-   "date": "2026-01-31",
-   "time": null,
-   "platformOrPublisher": "KADOKAWA",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034491441",
    "datePrecision": "month",
    "retainUntil": "2027-01-31",
    "latestMarker": true
@@ -8002,22 +7938,6 @@
    "latestMarker": true
   },
   {
-   "externalId": "ndl_034491447",
-   "mediaType": "manga",
-   "seriesTitle": "盲目の織姫は後宮で皇帝との恋を紡ぐ",
-   "displayTitle": "盲目の織姫は後宮で皇帝との恋を紡ぐ 5巻",
-   "episodeOrVolume": "5巻",
-   "numericNumber": 5,
-   "date": "2026-01-31",
-   "time": null,
-   "platformOrPublisher": "KADOKAWA",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034491447",
-   "datePrecision": "month",
-   "retainUntil": "2027-01-31",
-   "latestMarker": true
-  },
-  {
    "externalId": "ndl_034489273",
    "mediaType": "manga",
    "seriesTitle": "訳あり物件のウカちゃん",
@@ -9005,22 +8925,6 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034538986",
-   "datePrecision": "month",
-   "retainUntil": "2027-02-28",
-   "latestMarker": true
-  },
-  {
-   "externalId": "ndl_034549355",
-   "mediaType": "manga",
-   "seriesTitle": "ガン飛ばされたので睨み返したら、相手は公爵様でした。これはまずい。",
-   "displayTitle": "ガン飛ばされたので睨み返したら、相手は公爵様でした。これはまずい。 1巻",
-   "episodeOrVolume": "1巻",
-   "numericNumber": 1,
-   "date": "2026-02-28",
-   "time": null,
-   "platformOrPublisher": "KADOKAWA",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034549355",
    "datePrecision": "month",
    "retainUntil": "2027-02-28",
    "latestMarker": true
@@ -17202,22 +17106,6 @@
    "latestMarker": true
   },
   {
-   "externalId": "ndl_034601396",
-   "mediaType": "manga",
-   "seriesTitle": "橘花夫妻のかくしごとな新婚生活",
-   "displayTitle": "橘花夫妻のかくしごとな新婚生活 1巻",
-   "episodeOrVolume": "1巻",
-   "numericNumber": 1,
-   "date": "2026-03-31",
-   "time": null,
-   "platformOrPublisher": "講談社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034601396",
-   "datePrecision": "month",
-   "retainUntil": "2027-03-31",
-   "latestMarker": true
-  },
-  {
    "externalId": "ndl_034576462",
    "mediaType": "manga",
    "seriesTitle": "虐げられた苺姫は聖女のループに苺で抗う",
@@ -19245,22 +19133,6 @@
    "platformOrPublisher": "集英社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034609280",
-   "datePrecision": "month",
-   "retainUntil": "2027-03-31",
-   "latestMarker": true
-  },
-  {
-   "externalId": "ndl_034596985",
-   "mediaType": "manga",
-   "seriesTitle": "魔法世界の受付嬢になりたいです",
-   "displayTitle": "魔法世界の受付嬢になりたいです 9巻",
-   "episodeOrVolume": "9巻",
-   "numericNumber": 9,
-   "date": "2026-03-31",
-   "time": null,
-   "platformOrPublisher": "KADOKAWA",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034596985",
    "datePrecision": "month",
    "retainUntil": "2027-03-31",
    "latestMarker": true
@@ -23357,22 +23229,6 @@
    "platformOrPublisher": "小学館",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034650865",
-   "datePrecision": "month",
-   "retainUntil": "2027-04-30",
-   "latestMarker": true
-  },
-  {
-   "externalId": "ndl_034641958",
-   "mediaType": "manga",
-   "seriesTitle": "黒巫鏡談",
-   "displayTitle": "黒巫鏡談 3巻",
-   "episodeOrVolume": "3巻",
-   "numericNumber": 3,
-   "date": "2026-04-30",
-   "time": null,
-   "platformOrPublisher": "KADOKAWA",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034641958",
    "datePrecision": "month",
    "retainUntil": "2027-04-30",
    "latestMarker": true
@@ -36636,22 +36492,6 @@
    "latestMarker": true
   },
   {
-   "externalId": "ndl_034753186",
-   "mediaType": "manga",
-   "seriesTitle": "虐げられ令嬢、辺境の色ボケ老人の後妻になるはずが、美貌の辺境伯さまに溺愛されるなんて聞いていません!",
-   "displayTitle": "虐げられ令嬢、辺境の色ボケ老人の後妻になるはずが、美貌の辺境伯さまに溺愛されるなんて聞いていません! 1巻",
-   "episodeOrVolume": "1巻",
-   "numericNumber": 1,
-   "date": "2026-06-30",
-   "time": null,
-   "platformOrPublisher": "KADOKAWA",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034753186",
-   "datePrecision": "month",
-   "retainUntil": "2027-06-30",
-   "latestMarker": true
-  },
-  {
    "externalId": "ndl_034753323",
    "mediaType": "manga",
    "seriesTitle": "吸血鬼と人間のBL",
@@ -38359,22 +38199,6 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034745680",
-   "datePrecision": "month",
-   "retainUntil": "2027-06-30",
-   "latestMarker": true
-  },
-  {
-   "externalId": "ndl_034753194",
-   "mediaType": "manga",
-   "seriesTitle": "前世が伝説の大魔女だった不遇聖女は皇帝陛下に溺愛されています",
-   "displayTitle": "前世が伝説の大魔女だった不遇聖女は皇帝陛下に溺愛されています 3巻",
-   "episodeOrVolume": "3巻",
-   "numericNumber": 3,
-   "date": "2026-06-30",
-   "time": null,
-   "platformOrPublisher": "KADOKAWA",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034753194",
    "datePrecision": "month",
    "retainUntil": "2027-06-30",
    "latestMarker": true
@@ -45232,22 +45056,6 @@
    "latestMarker": true
   },
   {
-   "externalId": "ndl_034809654",
-   "mediaType": "manga",
-   "seriesTitle": "軍神の花嫁",
-   "displayTitle": "軍神の花嫁 6巻",
-   "episodeOrVolume": "6巻",
-   "numericNumber": 6,
-   "date": "2026-07-31",
-   "time": null,
-   "platformOrPublisher": "KADOKAWA",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034809654",
-   "datePrecision": "month",
-   "retainUntil": "2027-07-31",
-   "latestMarker": true
-  },
-  {
    "externalId": "ndl_034786077",
    "mediaType": "manga",
    "seriesTitle": "劇光仮面",
@@ -49765,22 +49573,6 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034838779",
-   "datePrecision": "month",
-   "retainUntil": "2027-08-31",
-   "latestMarker": true
-  },
-  {
-   "externalId": "ndl_034855666",
-   "mediaType": "manga",
-   "seriesTitle": "J⇔Mジェイエム",
-   "displayTitle": "J⇔Mジェイエム 8巻",
-   "episodeOrVolume": "8巻",
-   "numericNumber": 8,
-   "date": "2026-08-31",
-   "time": null,
-   "platformOrPublisher": "KADOKAWA",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034855666",
    "datePrecision": "month",
    "retainUntil": "2027-08-31",
    "latestMarker": true
@@ -115418,17 +115210,18 @@
    "sourceUrl": "https://bookwalker.jp/de5ca9312d-c40f-40e5-b710-1d7c69674733/"
   },
   {
-   "externalId": "bgm_621108_ep12",
+   "externalId": "kitsu_50471_latest",
    "mediaType": "anime",
    "seriesTitle": "ホタルの嫁入り",
-   "displayTitle": "ホタルの嫁入り 第12話「幸せにしたい人」",
+   "displayTitle": "ホタルの嫁入り 第12話",
    "episodeOrVolume": "第12話",
    "numericNumber": 12,
    "date": "2026-12-25",
    "time": null,
-   "platformOrPublisher": null,
+   "platformOrPublisher": "TV",
    "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/621108"
+   "sourceUrl": "https://kitsu.io/anime/hotaru-no-yomeiri",
+   "retainUntil": "2027-07-23"
   },
   {
    "externalId": "bw_de42904cec-37a4-4e6c-b7c6-3470178f57b5",
@@ -117823,6 +117616,19 @@
    "sourceUrl": "https://bgm.tv/subject/567896"
   },
   {
+   "externalId": "prtimes_000004546.000064643",
+   "mediaType": "news",
+   "seriesTitle": "ポケットモンスター",
+   "displayTitle": "12月26日（土）よりテレビアニメ「ポケットモンスター」最新シリーズをノンストップ無料一挙放送！12月28日（月）からは劇場版長編全24作品をはじめ、計57作品を8日間連続で無料放送！",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2026-12-26",
+   "time": null,
+   "platformOrPublisher": "ABEMA",
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://prtimes.jp/main/html/rd/p/000004546.000064643.html"
+  },
+  {
    "externalId": "bgm_456078_ep13",
    "mediaType": "anime",
    "seriesTitle": "マジカル★エクスプローラー",
@@ -119162,6 +118968,19 @@
    "sourceUrl": "https://bookwalker.jp/defa160662-87d2-46d5-8867-c0057b38e362/"
   },
   {
+   "externalId": "bw_de5910037c-c6dc-4e25-b2f9-70306e908bf2",
+   "mediaType": "manga",
+   "seriesTitle": "少年院ウシジマくん",
+   "displayTitle": "少年院ウシジマくん（９）",
+   "episodeOrVolume": "9巻",
+   "numericNumber": 9,
+   "date": "2026-12-28",
+   "time": null,
+   "platformOrPublisher": "マンガワンコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de5910037c-c6dc-4e25-b2f9-70306e908bf2/"
+  },
+  {
    "externalId": "bw_de5ae6df44-eac0-4c31-84dc-1aad26beae24",
    "mediaType": "manga",
    "seriesTitle": "植物病理学は明日の君を願う",
@@ -120083,6 +119902,19 @@
    "platformOrPublisher": "――",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de869704d6-c035-4657-bafc-5d34fbf6d38d/"
+  },
+  {
+   "externalId": "bw_de6a93f5fd-7e8d-4f2b-bc28-bc5f8673bf9f",
+   "mediaType": "manga",
+   "seriesTitle": "死角の寵児 中編",
+   "displayTitle": "死角の寵児 中編",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2026-12-31",
+   "time": null,
+   "platformOrPublisher": "PERSONAL COLOR",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de6a93f5fd-7e8d-4f2b-bc28-bc5f8673bf9f/"
   },
   {
    "externalId": "bw_de76d89de5-0038-4b60-8b28-f1b30d87a1c6",
@@ -121736,6 +121568,19 @@
    "sourceUrl": "https://bookwalker.jp/de3ecbf7bf-0406-4c66-a68a-bdbda0f65635/"
   },
   {
+   "externalId": "bw_de0a9eab98-a76c-4081-a363-6a1aa64d9a4c",
+   "mediaType": "manga",
+   "seriesTitle": "（電子版）花とゆめ 3号",
+   "displayTitle": "（電子版）花とゆめ 3号（2027年）",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-01-04",
+   "time": null,
+   "platformOrPublisher": "花とゆめコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de0a9eab98-a76c-4081-a363-6a1aa64d9a4c/"
+  },
+  {
    "externalId": "bw_dea2ba943a-ca55-40be-980c-f9b1a54c1286",
    "mediaType": "manga",
    "seriesTitle": "100回まわって愛を啼け（電子限定おまけ付き）",
@@ -122176,6 +122021,19 @@
    "platformOrPublisher": "ジャンプコミックスDIGITAL",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de55092cab-76d9-4ba2-9eab-60e2dfe3f54f/"
+  },
+  {
+   "externalId": "bw_de1bc08703-bf43-4ff9-8798-d01ea8e49039",
+   "mediaType": "manga",
+   "seriesTitle": "フォアミセス 2027年2月号",
+   "displayTitle": "フォアミセス 2027年2月号",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-01-04",
+   "time": null,
+   "platformOrPublisher": "フォアミセス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de1bc08703-bf43-4ff9-8798-d01ea8e49039/"
   },
   {
    "externalId": "bw_ded4a8be50-c051-4189-93e7-54920982a624",
@@ -122649,7 +122507,7 @@
    "externalId": "bw_de83dd5aeb-7b9f-4692-833a-5183754f2cd5",
    "mediaType": "manga",
    "seriesTitle": "氷の城壁 ファンブック",
-   "displayTitle": "氷の城壁 ファンブック",
+   "displayTitle": "氷の城壁 ファンブック（フルカラー）",
    "episodeOrVolume": null,
    "numericNumber": null,
    "date": "2027-01-04",
@@ -123153,6 +123011,19 @@
    "sourceUrl": "https://bookwalker.jp/de3a9ff7d7-fc84-4cfe-accd-5c3531b61bbd/"
   },
   {
+   "externalId": "bw_dec0a9fbb6-91fd-4675-86f9-342724dbdfef",
+   "mediaType": "manga",
+   "seriesTitle": "別冊ヤングチャンピオン2027年新年2月号",
+   "displayTitle": "別冊ヤングチャンピオン2027年新年2月号",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-01-05",
+   "time": null,
+   "platformOrPublisher": "別冊ヤングチャンピオン",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dec0a9fbb6-91fd-4675-86f9-342724dbdfef/"
+  },
+  {
    "externalId": "bw_deea6721bc-1715-410a-96a1-b6957840f174",
    "mediaType": "manga",
    "seriesTitle": "冷遇されたワンコ系地味令嬢は魔術学園でワケあり女装王子に溺愛される",
@@ -123450,6 +123321,19 @@
    "platformOrPublisher": "ヤングマガジン",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de601b1ba1-8f46-4f85-b135-35819468d5ac/"
+  },
+  {
+   "externalId": "bw_de617884cb-a882-49b3-a1b3-1ca9da118711",
+   "mediaType": "manga",
+   "seriesTitle": "月刊少年マガジン 2027年2月号 [2027年1月6日発売]",
+   "displayTitle": "月刊少年マガジン 2027年2月号 [2027年1月6日発売]",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-01-06",
+   "time": null,
+   "platformOrPublisher": "月刊少年マガジン",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de617884cb-a882-49b3-a1b3-1ca9da118711/"
   },
   {
    "externalId": "bw_deda995291-b550-42bd-922e-dc0de2b270c4",
@@ -125036,6 +124920,19 @@
    "platformOrPublisher": "COMICアンブル",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de1971fbaa-0ef0-47c0-a904-4a1fe261b312/"
+  },
+  {
+   "externalId": "bw_de1bb8e524-7396-45c6-ac4b-2480c4cbe572",
+   "mediaType": "manga",
+   "seriesTitle": "（合本版）視線が絡んで、熱になる",
+   "displayTitle": "（合本版）視線が絡んで、熱になる 6",
+   "episodeOrVolume": "6巻",
+   "numericNumber": 6,
+   "date": "2027-01-08",
+   "time": null,
+   "platformOrPublisher": "マーガレットコミックスDIGITAL",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de1bb8e524-7396-45c6-ac4b-2480c4cbe572/"
   },
   {
    "externalId": "bw_de0799632f-afc9-4287-b338-bf7f2893ff69",
@@ -127417,6 +127314,19 @@
    "sourceUrl": "https://kitsu.io/anime/josemaru"
   },
   {
+   "externalId": "prtimes_000000069.000070695",
+   "mediaType": "news",
+   "seriesTitle": "にこにこず",
+   "displayTitle": "Palette Projectの5名が、TVアニメ『にこにこず』に声優として出演、2027年1月10日（日）よりテレビ愛知にて放送開始",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-01-10",
+   "time": null,
+   "platformOrPublisher": "株式会社jig.jp",
+   "seasonTag": "2027年冬",
+   "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000069.000070695.html"
+  },
+  {
    "externalId": "kitsu_51232_start",
    "mediaType": "anime",
    "seriesTitle": "ペロペロ★スパ～クルズ",
@@ -128171,6 +128081,19 @@
    "sourceUrl": "https://bookwalker.jp/de322bb827-4021-4b5e-94e5-7fe337c8c73c/"
   },
   {
+   "externalId": "bw_dead52ab5a-5c54-4cc1-866b-f0207f270b15",
+   "mediaType": "manga",
+   "seriesTitle": "ガキって言うな、俺を見ろ",
+   "displayTitle": "ガキって言うな、俺を見ろ（１）",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2027-01-13",
+   "time": null,
+   "platformOrPublisher": "デザート",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dead52ab5a-5c54-4cc1-866b-f0207f270b15/"
+  },
+  {
    "externalId": "bw_deb37b4d5f-c8c5-4406-9d10-8875b857607c",
    "mediaType": "manga",
    "seriesTitle": "カフネ",
@@ -128236,6 +128159,19 @@
    "sourceUrl": "https://bookwalker.jp/deab2bdaa5-0193-4035-87c5-b0b6975e55a5/"
   },
   {
+   "externalId": "bw_def2712727-68e7-44b0-93cf-11f32695be7b",
+   "mediaType": "manga",
+   "seriesTitle": "ハイスペ弁護士との同居生活は最低で最高です。",
+   "displayTitle": "ハイスペ弁護士との同居生活は最低で最高です。（１１）",
+   "episodeOrVolume": "11巻",
+   "numericNumber": 11,
+   "date": "2027-01-13",
+   "time": null,
+   "platformOrPublisher": "姉フレンド",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/def2712727-68e7-44b0-93cf-11f32695be7b/"
+  },
+  {
    "externalId": "bw_deb79ec99d-e4e9-42e6-97be-911a794d5744",
    "mediaType": "manga",
    "seriesTitle": "バグダン ※その男たち取り扱い注意につき",
@@ -128275,6 +128211,19 @@
    "sourceUrl": "https://bookwalker.jp/de0fd6ea6f-fa47-4429-8cb7-e06051a3bf90/"
   },
   {
+   "externalId": "bw_dea6539fee-db1d-499f-8f8c-83aed89efd80",
+   "mediaType": "manga",
+   "seriesTitle": "異世界辺境メシ",
+   "displayTitle": "異世界辺境メシ（８）",
+   "episodeOrVolume": "8巻",
+   "numericNumber": 8,
+   "date": "2027-01-13",
+   "time": null,
+   "platformOrPublisher": "コミックＤＡＹＳ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dea6539fee-db1d-499f-8f8c-83aed89efd80/"
+  },
+  {
    "externalId": "bw_de41cc0111-82bc-41c1-8f01-c04a737f69e8",
    "mediaType": "manga",
    "seriesTitle": "雲隠れロマンティック",
@@ -128312,6 +128261,19 @@
    "platformOrPublisher": "中経☆コミックス",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de84977ff9-8f15-434c-a431-b80bdd8e04d4/"
+  },
+  {
+   "externalId": "bw_de00ab658b-97b5-4e9a-9273-cc5288d3cfd0",
+   "mediaType": "manga",
+   "seriesTitle": "橘花夫妻のかくしごとな新婚生活",
+   "displayTitle": "橘花夫妻のかくしごとな新婚生活（２）",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2027-01-13",
+   "time": null,
+   "platformOrPublisher": "Kiss",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de00ab658b-97b5-4e9a-9273-cc5288d3cfd0/"
   },
   {
    "externalId": "bw_dea2b3ea21-2a89-4bf6-a58a-0184fdc4ee03",
@@ -128665,6 +128627,19 @@
    "sourceUrl": "https://bookwalker.jp/def7c5df0d-11f6-49c4-b1be-98527463ac43/"
   },
   {
+   "externalId": "bw_de4ad73a71-58d5-4a9e-a9ba-00be7e3010ce",
+   "mediaType": "manga",
+   "seriesTitle": "J⇔M ジェイエム",
+   "displayTitle": "J⇔M ジェイエム ９",
+   "episodeOrVolume": "9巻",
+   "numericNumber": 9,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "HARTA COMIX",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de4ad73a71-58d5-4a9e-a9ba-00be7e3010ce/"
+  },
+  {
    "externalId": "bw_de8cd99212-2a7d-406b-9c6e-f80ad157be8f",
    "mediaType": "manga",
    "seriesTitle": "P.As.",
@@ -128782,6 +128757,19 @@
    "sourceUrl": "https://bookwalker.jp/de7dbeef16-7481-4448-ad27-bfe645f10c7b/"
   },
   {
+   "externalId": "bw_dec5afd05a-a968-4bdb-b7cd-aaf20a20e011",
+   "mediaType": "manga",
+   "seriesTitle": "アモ",
+   "displayTitle": "アモ １",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "HARTA COMIX",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dec5afd05a-a968-4bdb-b7cd-aaf20a20e011/"
+  },
+  {
    "externalId": "bw_de89fd8d0c-93b4-499d-9992-7172b21d25db",
    "mediaType": "manga",
    "seriesTitle": "イジメてください！悪役お嬢様（タテヨミ）",
@@ -128821,6 +128809,19 @@
    "sourceUrl": "https://bookwalker.jp/de0fe1819e-684b-47f9-93e4-eaade7d2d3c6/"
   },
   {
+   "externalId": "bw_de4abb25fc-68d2-4ccf-a254-ad1b4164e0ca",
+   "mediaType": "manga",
+   "seriesTitle": "エイリアンと虫ハカセ 小池リクト作品集",
+   "displayTitle": "エイリアンと虫ハカセ 小池リクト作品集",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "HARTA COMIX",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de4abb25fc-68d2-4ccf-a254-ad1b4164e0ca/"
+  },
+  {
    "externalId": "bw_def4576127-e3cc-40d1-b5b4-e89f3cfbe45f",
    "mediaType": "manga",
    "seriesTitle": "エロイカより愛をこめて Perfect Edition",
@@ -128845,6 +128846,19 @@
    "platformOrPublisher": "BILIBILI COMICS",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de0f2e1a93-2d7b-47b2-8de7-b1b4dfca0d92/"
+  },
+  {
+   "externalId": "bw_de973fba29-6d82-4143-83d3-7e0503cd12df",
+   "mediaType": "manga",
+   "seriesTitle": "ガン飛ばされたので睨み返したら、相手は公爵様でした。これはまずい。",
+   "displayTitle": "ガン飛ばされたので睨み返したら、相手は公爵様でした。これはまずい。 2",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de973fba29-6d82-4143-83d3-7e0503cd12df/"
   },
   {
    "externalId": "bw_de671d7128-0b31-4a45-a3c5-421f4addf5bb",
@@ -128936,6 +128950,19 @@
    "platformOrPublisher": "このマンガがすごい!comics",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de77c08a44-a5cd-4164-89de-807380ae5a48/"
+  },
+  {
+   "externalId": "bw_de02966cb9-e0f6-4166-a5b5-4667340a989b",
+   "mediaType": "manga",
+   "seriesTitle": "この結婚はどうせうまくいかない",
+   "displayTitle": "この結婚はどうせうまくいかない ７",
+   "episodeOrVolume": "7巻",
+   "numericNumber": 7,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de02966cb9-e0f6-4166-a5b5-4667340a989b/"
   },
   {
    "externalId": "bw_de6d9026f7-d688-49ad-a6be-bd74eb969844",
@@ -129042,6 +129069,19 @@
    "sourceUrl": "https://bookwalker.jp/de264189f8-39c0-46e6-a3c3-b64047dcb92b/"
   },
   {
+   "externalId": "bw_de8fb88199-ce80-4481-803e-bb34e2473eee",
+   "mediaType": "manga",
+   "seriesTitle": "ハクメイとミコチ",
+   "displayTitle": "ハクメイとミコチ 15巻",
+   "episodeOrVolume": "15巻",
+   "numericNumber": 15,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "HARTA COMIX",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de8fb88199-ce80-4481-803e-bb34e2473eee/"
+  },
+  {
    "externalId": "bw_de44c05d9d-b112-4f19-b99a-d5fd4389fe71",
    "mediaType": "manga",
    "seriesTitle": "ふたりプレイ～不感症な私の好きなコト～",
@@ -129107,6 +129147,19 @@
    "sourceUrl": "https://bookwalker.jp/de734a2417-4013-44c4-a852-99ff450e9b1b/"
   },
   {
+   "externalId": "bw_de2020cfe7-3fb9-4f80-8a5c-25e9d2b90bf1",
+   "mediaType": "manga",
+   "seriesTitle": "ヤンデレ化した乙女ゲーの攻略対象たちは、激重愛で聖女の私を逃さない",
+   "displayTitle": "ヤンデレ化した乙女ゲーの攻略対象たちは、激重愛で聖女の私を逃さない 1",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de2020cfe7-3fb9-4f80-8a5c-25e9d2b90bf1/"
+  },
+  {
    "externalId": "bw_de3f0ea831-c7e3-4902-bd3a-77e7e8a151e7",
    "mediaType": "manga",
    "seriesTitle": "ユメミヅキ～あなたとできないなら",
@@ -129131,6 +129184,19 @@
    "platformOrPublisher": "ズズズキュン！",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/def8162d57-7fae-47bd-aa2e-42908031732e/"
+  },
+  {
+   "externalId": "bw_de70c074b1-e716-4a98-8cca-d47137f0ff75",
+   "mediaType": "manga",
+   "seriesTitle": "ワケあり男装令嬢、ライバルから求婚される",
+   "displayTitle": "ワケあり男装令嬢、ライバルから求婚される 3（電子限定特典付き）",
+   "episodeOrVolume": "3巻",
+   "numericNumber": 3,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de70c074b1-e716-4a98-8cca-d47137f0ff75/"
   },
   {
    "externalId": "bw_de2fc878be-6de2-4671-aeac-603e037665a2",
@@ -129289,6 +129355,19 @@
    "sourceUrl": "https://bookwalker.jp/de8c9a7d53-b46d-443e-a53f-0e4e90f6d53a/"
   },
   {
+   "externalId": "bw_deff390cf1-c9c0-4140-9b64-4b8663ab04c1",
+   "mediaType": "manga",
+   "seriesTitle": "完璧王子が全力で口説いてきます 2 ※呪いによる求愛はご遠慮ください",
+   "displayTitle": "完璧王子が全力で口説いてきます 2 ※呪いによる求愛はご遠慮ください",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/deff390cf1-c9c0-4140-9b64-4b8663ab04c1/"
+  },
+  {
    "externalId": "kitsu_51226_start",
    "mediaType": "anime",
    "seriesTitle": "機動戦士ガンダムSEED FREEDOM ZERO",
@@ -129300,6 +129379,71 @@
    "platformOrPublisher": "劇場版",
    "seasonTag": "2027年冬",
    "sourceUrl": "https://kitsu.io/anime/kidou-senshi-gundam-seed-freedom-zero"
+  },
+  {
+   "externalId": "bw_de1d0876ee-c014-478f-8e50-1fc0af0f1b91",
+   "mediaType": "manga",
+   "seriesTitle": "義妹新婚 距離感おかしい義理の妹がグイグイくるんだが！？",
+   "displayTitle": "義妹新婚 距離感おかしい義理の妹がグイグイくるんだが！？ (4)",
+   "episodeOrVolume": "4巻",
+   "numericNumber": 4,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "バンブーコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de1d0876ee-c014-478f-8e50-1fc0af0f1b91/"
+  },
+  {
+   "externalId": "bw_de1295af78-32fa-4767-b366-2919272080fa",
+   "mediaType": "manga",
+   "seriesTitle": "虐げられ令嬢、辺境の色ボケ老人の後妻になるはずが、美貌の辺境伯さまに溺愛されるなんて聞いていません！",
+   "displayTitle": "虐げられ令嬢、辺境の色ボケ老人の後妻になるはずが、美貌の辺境伯さまに溺愛されるなんて聞いていません！ ２（電子特典付き）",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de1295af78-32fa-4767-b366-2919272080fa/"
+  },
+  {
+   "externalId": "bw_de8a2e9d50-8c66-4cd4-a4ef-5bb6c11ceb2c",
+   "mediaType": "manga",
+   "seriesTitle": "逆行した悪役令嬢は、なぜか魔力を失ったので深窓の令嬢になります",
+   "displayTitle": "逆行した悪役令嬢は、なぜか魔力を失ったので深窓の令嬢になります７",
+   "episodeOrVolume": "7巻",
+   "numericNumber": 7,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de8a2e9d50-8c66-4cd4-a4ef-5bb6c11ceb2c/"
+  },
+  {
+   "externalId": "bw_de643ea13a-b46c-4deb-a4d0-b5ba4d3555d2",
+   "mediaType": "manga",
+   "seriesTitle": "逆行した悪役令嬢は、なぜか魔力を失ったので深窓の令嬢になります 聖女アンナの物語",
+   "displayTitle": "逆行した悪役令嬢は、なぜか魔力を失ったので深窓の令嬢になります 聖女アンナの物語3",
+   "episodeOrVolume": "3巻",
+   "numericNumber": 3,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de643ea13a-b46c-4deb-a4d0-b5ba4d3555d2/"
+  },
+  {
+   "externalId": "bw_dec8ae6ab2-e542-453a-9b8d-9c50a735bc83",
+   "mediaType": "manga",
+   "seriesTitle": "泣いてみろ、乞うてもいい",
+   "displayTitle": "泣いてみろ、乞うてもいい 8",
+   "episodeOrVolume": "8巻",
+   "numericNumber": 8,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dec8ae6ab2-e542-453a-9b8d-9c50a735bc83/"
   },
   {
    "externalId": "bw_de4b53f966-831f-4e1e-b977-1cc1e8c45f86",
@@ -129339,6 +129483,19 @@
    "platformOrPublisher": "プリンセス・コミックス",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/deec5ee868-d191-41d7-81d1-906b7333c575/"
+  },
+  {
+   "externalId": "bw_dee0a67d63-deee-4c01-9bc8-5d13fd7b5ddf",
+   "mediaType": "manga",
+   "seriesTitle": "軍神の花嫁",
+   "displayTitle": "軍神の花嫁 7",
+   "episodeOrVolume": "7巻",
+   "numericNumber": 7,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dee0a67d63-deee-4c01-9bc8-5d13fd7b5ddf/"
   },
   {
    "externalId": "bw_de2ddf17bf-5fb7-4688-9284-ef91bc7e03eb",
@@ -129445,6 +129602,45 @@
    "sourceUrl": "https://bookwalker.jp/dec579932c-d215-421c-b23b-9873faf673e4/"
   },
   {
+   "externalId": "bw_defa027951-2f81-42c7-9d13-5a509bbf3b1d",
+   "mediaType": "manga",
+   "seriesTitle": "黒巫鏡談",
+   "displayTitle": "黒巫鏡談 ４",
+   "episodeOrVolume": "4巻",
+   "numericNumber": 4,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "HARTA COMIX",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/defa027951-2f81-42c7-9d13-5a509bbf3b1d/"
+  },
+  {
+   "externalId": "bw_de2cfc669a-3725-4a36-bbb5-051a4cf6d293",
+   "mediaType": "manga",
+   "seriesTitle": "婚約破棄された研究オタク令嬢ですが、後輩から毎日求婚されています",
+   "displayTitle": "婚約破棄された研究オタク令嬢ですが、後輩から毎日求婚されています ２",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de2cfc669a-3725-4a36-bbb5-051a4cf6d293/"
+  },
+  {
+   "externalId": "bw_de471c32ad-0f4e-4c9f-8b10-8f182fbcd300",
+   "mediaType": "manga",
+   "seriesTitle": "婚約破棄を申し出たら溺愛を手に入れました!? アンソロジーコミック",
+   "displayTitle": "婚約破棄を申し出たら溺愛を手に入れました!? アンソロジーコミック 3",
+   "episodeOrVolume": "3巻",
+   "numericNumber": 3,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de471c32ad-0f4e-4c9f-8b10-8f182fbcd300/"
+  },
+  {
    "externalId": "bw_de317a6711-f17f-4667-98ca-1cd5bcb7d8e6",
    "mediaType": "manga",
    "seriesTitle": "最悪の運命は、私を溺愛する番。～あの夜、最愛の子を授かりました～",
@@ -129469,6 +129665,19 @@
    "platformOrPublisher": "ズズズキュン！",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/dedc721894-f9f4-4224-a3ef-db53950862c2/"
+  },
+  {
+   "externalId": "bw_dec7c00f16-d1be-40bc-8738-4345237f0078",
+   "mediaType": "manga",
+   "seriesTitle": "最恐辺境伯に拾われました、小鳥（＝悪女？）です",
+   "displayTitle": "最恐辺境伯に拾われました、小鳥（＝悪女？）です ２",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dec7c00f16-d1be-40bc-8738-4345237f0078/"
   },
   {
    "externalId": "bw_de3959b56b-8923-4368-aafe-dfbfd9ae2fc7",
@@ -129534,6 +129743,19 @@
    "platformOrPublisher": "ＧＡコミック",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de0bbb0706-c39d-4d71-bd89-4adeb429f723/"
+  },
+  {
+   "externalId": "bw_de98452e49-d16f-4c5e-9df4-c8c306e0c816",
+   "mediaType": "manga",
+   "seriesTitle": "処刑された聖女ですが、皇女に転生してお兄様たちに溺愛されています",
+   "displayTitle": "処刑された聖女ですが、皇女に転生してお兄様たちに溺愛されています 1",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de98452e49-d16f-4c5e-9df4-c8c306e0c816/"
   },
   {
    "externalId": "bw_dea516256c-6af1-4046-bab7-41c8d6802b88",
@@ -129614,6 +129836,19 @@
    "sourceUrl": "https://bookwalker.jp/dea254fc25-2a1a-477b-b961-b97a341c4ddb/"
   },
   {
+   "externalId": "bw_de61e058cb-f0bc-413d-ae38-a2c80d505496",
+   "mediaType": "manga",
+   "seriesTitle": "聖女と公爵様の晩酌 ～前世グルメで餌付けして、のんびり楽しい偽物夫婦ぐらし～",
+   "displayTitle": "聖女と公爵様の晩酌 ～前世グルメで餌付けして、のんびり楽しい偽物夫婦ぐらし～ 2",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de61e058cb-f0bc-413d-ae38-a2c80d505496/"
+  },
+  {
    "externalId": "bw_de08dbb40e-7145-4bc0-947c-e51aebb1a9af",
    "mediaType": "manga",
    "seriesTitle": "青龍の瞳の花嫁",
@@ -129625,6 +129860,19 @@
    "platformOrPublisher": "プリンセス・コミックス",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de08dbb40e-7145-4bc0-947c-e51aebb1a9af/"
+  },
+  {
+   "externalId": "bw_dec8ef3d3f-9c15-4fb4-a0d8-b8772732085c",
+   "mediaType": "manga",
+   "seriesTitle": "前世が伝説の大魔女だった不遇聖女は皇帝陛下に溺愛されています",
+   "displayTitle": "前世が伝説の大魔女だった不遇聖女は皇帝陛下に溺愛されています（4）",
+   "episodeOrVolume": "4巻",
+   "numericNumber": 4,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dec8ef3d3f-9c15-4fb4-a0d8-b8772732085c/"
   },
   {
    "externalId": "bw_de6e2a5b5e-d6b8-499d-a647-6428018ceb5f",
@@ -129666,6 +129914,45 @@
    "sourceUrl": "https://bookwalker.jp/dec5c82e85-890a-44f0-bbba-a672b17188e8/"
   },
   {
+   "externalId": "bw_de86044224-0ce0-4703-b3fe-e3dcf5a536af",
+   "mediaType": "manga",
+   "seriesTitle": "帝都の鬼は桜を恋う",
+   "displayTitle": "帝都の鬼は桜を恋う(2)",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de86044224-0ce0-4703-b3fe-e3dcf5a536af/"
+  },
+  {
+   "externalId": "bw_de17bc1d92-1a26-422c-ae6a-b56ac1b8cc82",
+   "mediaType": "manga",
+   "seriesTitle": "転生聖女ですが、理由あって死神王子と偽装婚約いたしました",
+   "displayTitle": "転生聖女ですが、理由あって死神王子と偽装婚約いたしました 1",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de17bc1d92-1a26-422c-ae6a-b56ac1b8cc82/"
+  },
+  {
+   "externalId": "bw_dee6e10086-308a-419d-aea2-e071d160e1f9",
+   "mediaType": "manga",
+   "seriesTitle": "転生付与術師オーレリアの難儀な婚約",
+   "displayTitle": "転生付与術師オーレリアの難儀な婚約 1",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dee6e10086-308a-419d-aea2-e071d160e1f9/"
+  },
+  {
    "externalId": "bw_deb7e860ed-6af2-4233-a182-94f2eb1f1cdb",
    "mediaType": "manga",
    "seriesTitle": "透凛くんにずぶずぶに沼らされちゃってます",
@@ -129705,6 +129992,19 @@
    "sourceUrl": "https://bookwalker.jp/de71237326-8b25-4a71-8075-aed3a60b3081/"
   },
   {
+   "externalId": "bw_de70dfd2cb-3cc9-402d-848a-8080143364a4",
+   "mediaType": "manga",
+   "seriesTitle": "氷帝と猫かぶり后の寵愛契約 竜鱗宮入れ替わり譚",
+   "displayTitle": "氷帝と猫かぶり后の寵愛契約 竜鱗宮入れ替わり譚 １",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de70dfd2cb-3cc9-402d-848a-8080143364a4/"
+  },
+  {
    "externalId": "bw_de23927f15-6364-4844-99cb-a0ca7fb7a285",
    "mediaType": "manga",
    "seriesTitle": "部下がポジティブで泣きたい",
@@ -129731,6 +130031,32 @@
    "sourceUrl": "https://bookwalker.jp/de35c16180-67c4-4c7f-a10f-41e034161cbe/"
   },
   {
+   "externalId": "bw_de699a9964-ea91-40bb-ac89-e64cb8768804",
+   "mediaType": "manga",
+   "seriesTitle": "平凡でありふれた、幸せな恋愛。",
+   "displayTitle": "平凡でありふれた、幸せな恋愛。 １",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "HARTA COMIX",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de699a9964-ea91-40bb-ac89-e64cb8768804/"
+  },
+  {
+   "externalId": "bw_de135ebf59-77e9-4250-8793-674c336a5edb",
+   "mediaType": "manga",
+   "seriesTitle": "蔑まれた令嬢は、第二の人生で憧れの錬金術師の道を選ぶ ～夢を叶えた見習い錬金術師の第一歩～",
+   "displayTitle": "蔑まれた令嬢は、第二の人生で憧れの錬金術師の道を選ぶ ～夢を叶えた見習い錬金術師の第一歩～ 5",
+   "episodeOrVolume": "5巻",
+   "numericNumber": 5,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de135ebf59-77e9-4250-8793-674c336a5edb/"
+  },
+  {
    "externalId": "bw_deb25afe01-73bc-408b-b812-9e4bbea0db30",
    "mediaType": "manga",
    "seriesTitle": "辺境警備 前史～銀のイリュージオ～",
@@ -129742,6 +130068,19 @@
    "platformOrPublisher": "ボニータ・コミックス",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/deb25afe01-73bc-408b-b812-9e4bbea0db30/"
+  },
+  {
+   "externalId": "bw_deb8636789-5ac1-42c6-8274-8e4d68009712",
+   "mediaType": "manga",
+   "seriesTitle": "辺境領主令嬢の白い結婚",
+   "displayTitle": "辺境領主令嬢の白い結婚 ３",
+   "episodeOrVolume": "3巻",
+   "numericNumber": 3,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/deb8636789-5ac1-42c6-8274-8e4d68009712/"
   },
   {
    "externalId": "bw_deafd5ef83-10a2-467a-99f9-21cbd6e61a67",
@@ -129768,6 +130107,45 @@
    "platformOrPublisher": "プリンセス・コミックス",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de191b91d9-eeb9-4d7a-8f10-4324131adf8f/"
+  },
+  {
+   "externalId": "bw_defe4e689d-eb4f-4640-9c43-c42fc4be8bbe",
+   "mediaType": "manga",
+   "seriesTitle": "魔法の鏡 やられっぱなしの気弱令嬢が我慢をやめたとき、反撃を開始します。",
+   "displayTitle": "魔法の鏡 やられっぱなしの気弱令嬢が我慢をやめたとき、反撃を開始します。 １",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/defe4e689d-eb4f-4640-9c43-c42fc4be8bbe/"
+  },
+  {
+   "externalId": "bw_deb1fa53c0-de16-4698-b266-30c1a5e1b842",
+   "mediaType": "manga",
+   "seriesTitle": "魔法世界の受付嬢になりたいです",
+   "displayTitle": "魔法世界の受付嬢になりたいです １０",
+   "episodeOrVolume": "10巻",
+   "numericNumber": 10,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/deb1fa53c0-de16-4698-b266-30c1a5e1b842/"
+  },
+  {
+   "externalId": "bw_deaf158ef0-ee71-4679-989f-95f25a0bf3d1",
+   "mediaType": "manga",
+   "seriesTitle": "毎日「帰れ」と言われてたのに、急に溺愛されてます!?",
+   "displayTitle": "毎日「帰れ」と言われてたのに、急に溺愛されてます!? １",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/deaf158ef0-ee71-4679-989f-95f25a0bf3d1/"
   },
   {
    "externalId": "bw_ded2d538e3-d020-421b-8aa8-32e9779a0e8b",
@@ -129807,6 +130185,19 @@
    "platformOrPublisher": "BILIBILI COMICS",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de35eb1369-bb14-43b0-85af-a9fe1be68556/"
+  },
+  {
+   "externalId": "bw_dec3aba36f-7c97-4d24-bc80-309273b1c7f3",
+   "mediaType": "manga",
+   "seriesTitle": "盲目の織姫は後宮で皇帝との恋を紡ぐ",
+   "displayTitle": "盲目の織姫は後宮で皇帝との恋を紡ぐ 6",
+   "episodeOrVolume": "6巻",
+   "numericNumber": 6,
+   "date": "2027-01-15",
+   "time": null,
+   "platformOrPublisher": "ＦＬＯＳ ＣＯＭＩＣ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dec3aba36f-7c97-4d24-bc80-309273b1c7f3/"
   },
   {
    "externalId": "bw_deac354b56-c3ba-46ce-ae83-4e444654fbf1",
@@ -129939,6 +130330,19 @@
    "sourceUrl": "https://bookwalker.jp/de4d185314-7ebf-4ec5-9e0b-2eed45a4cf74/"
   },
   {
+   "externalId": "bw_dece2400d6-a7d6-4fb6-91fc-dd6cc0d868e9",
+   "mediaType": "manga",
+   "seriesTitle": "その悪縁、断ちます 縁切り神社で願う夜",
+   "displayTitle": "その悪縁、断ちます 縁切り神社で願う夜５",
+   "episodeOrVolume": "5巻",
+   "numericNumber": 5,
+   "date": "2027-01-17",
+   "time": null,
+   "platformOrPublisher": "LScomic",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dece2400d6-a7d6-4fb6-91fc-dd6cc0d868e9/"
+  },
+  {
    "externalId": "bw_de9be29821-942d-4033-add1-e4f47f7832d9",
    "mediaType": "manga",
    "seriesTitle": "交際0日婚ですが何か？（合冊版）",
@@ -129976,6 +130380,32 @@
    "platformOrPublisher": "コミックMELO",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de70f142a7-f6c9-497f-88f3-218ebb826487/"
+  },
+  {
+   "externalId": "bw_dedbaa8684-5251-4b60-9e39-3eccac00f820",
+   "mediaType": "manga",
+   "seriesTitle": "2度目の人生では土下座されても許しません",
+   "displayTitle": "2度目の人生では土下座されても許しません８",
+   "episodeOrVolume": "8巻",
+   "numericNumber": 8,
+   "date": "2027-01-18",
+   "time": null,
+   "platformOrPublisher": "LScomic",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dedbaa8684-5251-4b60-9e39-3eccac00f820/"
+  },
+  {
+   "externalId": "bw_de3288c024-72eb-455a-91a7-3dcdea574564",
+   "mediaType": "manga",
+   "seriesTitle": "4年目の棘 あなたとしたいだけなのに",
+   "displayTitle": "4年目の棘 あなたとしたいだけなのに4",
+   "episodeOrVolume": "4巻",
+   "numericNumber": 4,
+   "date": "2027-01-18",
+   "time": null,
+   "platformOrPublisher": "LScomic",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de3288c024-72eb-455a-91a7-3dcdea574564/"
   },
   {
    "externalId": "bw_de5994507f-fcc5-4810-814f-0919550a52f4",
@@ -131442,7 +131872,7 @@
    "numericNumber": 24,
    "date": "2027-01-22",
    "time": null,
-   "platformOrPublisher": "恋するソワレ",
+   "platformOrPublisher": "ソワリネ",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de7407fcd5-b3f9-4720-9fa7-33fa2ede0513/"
   },
@@ -133553,6 +133983,71 @@
    "sourceUrl": "https://bookwalker.jp/def9c03165-2d61-4b93-897c-0ec1f86710a4/"
   },
   {
+   "externalId": "bw_de04b11efd-f25b-4bd1-ac39-71d8a6af09b2",
+   "mediaType": "manga",
+   "seriesTitle": "S級ダンジョンの女主人は悪魔にも勇者にも溺愛される（フルカラー）",
+   "displayTitle": "S級ダンジョンの女主人は悪魔にも勇者にも溺愛される（フルカラー） 104",
+   "episodeOrVolume": "104巻",
+   "numericNumber": 104,
+   "date": "2027-02-05",
+   "time": null,
+   "platformOrPublisher": "恋するソワレ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de04b11efd-f25b-4bd1-ac39-71d8a6af09b2/"
+  },
+  {
+   "externalId": "bw_de514d29c5-1d93-4538-bcbf-ba196da5e55c",
+   "mediaType": "manga",
+   "seriesTitle": "うらはらマリッジ",
+   "displayTitle": "うらはらマリッジ 12",
+   "episodeOrVolume": "12巻",
+   "numericNumber": 12,
+   "date": "2027-02-05",
+   "time": null,
+   "platformOrPublisher": "恋するソワレ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de514d29c5-1d93-4538-bcbf-ba196da5e55c/"
+  },
+  {
+   "externalId": "bw_de38503854-00f0-49cc-a247-23f074c7aaed",
+   "mediaType": "manga",
+   "seriesTitle": "くずヒーローは要りません！～男運ゼロ令嬢の華麗な復讐～（フルカラー）",
+   "displayTitle": "くずヒーローは要りません！～男運ゼロ令嬢の華麗な復讐～（フルカラー） 29",
+   "episodeOrVolume": "29巻",
+   "numericNumber": 29,
+   "date": "2027-02-05",
+   "time": null,
+   "platformOrPublisher": "恋するソワレ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de38503854-00f0-49cc-a247-23f074c7aaed/"
+  },
+  {
+   "externalId": "bw_de13b21a12-444f-469c-a502-3636dcc8df22",
+   "mediaType": "manga",
+   "seriesTitle": "コンサルタント嬢、アマルティアの婚姻",
+   "displayTitle": "コンサルタント嬢、アマルティアの婚姻 29",
+   "episodeOrVolume": "29巻",
+   "numericNumber": 29,
+   "date": "2027-02-05",
+   "time": null,
+   "platformOrPublisher": "恋するソワレ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de13b21a12-444f-469c-a502-3636dcc8df22/"
+  },
+  {
+   "externalId": "bw_de770beb4c-f8f1-4f22-889a-8ba1de854ff8",
+   "mediaType": "manga",
+   "seriesTitle": "一人で生きたいお姫様 ※ヒーロー拒絶中（フルカラー）",
+   "displayTitle": "一人で生きたいお姫様 ※ヒーロー拒絶中（フルカラー） 14",
+   "episodeOrVolume": "14巻",
+   "numericNumber": 14,
+   "date": "2027-02-05",
+   "time": null,
+   "platformOrPublisher": "恋するソワレ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de770beb4c-f8f1-4f22-889a-8ba1de854ff8/"
+  },
+  {
    "externalId": "bw_ded3a87482-0ef7-4a18-b31b-936da7f3c2de",
    "mediaType": "manga",
    "seriesTitle": "俺だけ最強超越者～全世界のチート師匠に認められた～（単行本）",
@@ -133564,6 +134059,45 @@
    "platformOrPublisher": "Studio No.9",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/ded3a87482-0ef7-4a18-b31b-936da7f3c2de/"
+  },
+  {
+   "externalId": "bw_debb68220d-753f-43ce-9838-e63b8d18ff26",
+   "mediaType": "manga",
+   "seriesTitle": "好きになったら終わりの一ノ瀬くん",
+   "displayTitle": "好きになったら終わりの一ノ瀬くん 9",
+   "episodeOrVolume": "9巻",
+   "numericNumber": 9,
+   "date": "2027-02-05",
+   "time": null,
+   "platformOrPublisher": "恋するソワレ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/debb68220d-753f-43ce-9838-e63b8d18ff26/"
+  },
+  {
+   "externalId": "bw_ded4a89963-91d4-40f8-9aa4-4a2f0b7d885d",
+   "mediaType": "manga",
+   "seriesTitle": "死に戻りの花嫁～二度目の人生は帝国の最強退魔師に溺愛される～",
+   "displayTitle": "死に戻りの花嫁～二度目の人生は帝国の最強退魔師に溺愛される～ 17",
+   "episodeOrVolume": "17巻",
+   "numericNumber": 17,
+   "date": "2027-02-05",
+   "time": null,
+   "platformOrPublisher": "恋するソワレ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/ded4a89963-91d4-40f8-9aa4-4a2f0b7d885d/"
+  },
+  {
+   "externalId": "bw_dedd5a3945-238b-43ef-b83b-b708ee942c7f",
+   "mediaType": "manga",
+   "seriesTitle": "呪われたネズミ王子と魔力なしの灰色令嬢",
+   "displayTitle": "呪われたネズミ王子と魔力なしの灰色令嬢 5",
+   "episodeOrVolume": "5巻",
+   "numericNumber": 5,
+   "date": "2027-02-05",
+   "time": null,
+   "platformOrPublisher": "恋するソワレ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dedd5a3945-238b-43ef-b83b-b708ee942c7f/"
   },
   {
    "externalId": "bw_dedcbb229e-dbd8-4688-8171-b7c4230b0c1c",
@@ -133579,6 +134113,19 @@
    "sourceUrl": "https://bookwalker.jp/dedcbb229e-dbd8-4688-8171-b7c4230b0c1c/"
   },
   {
+   "externalId": "bw_dee289e206-6810-44d0-a8c8-8076dcd0afe5",
+   "mediaType": "manga",
+   "seriesTitle": "純白の皇后は無慈悲な皇帝の寵愛はいりません！（フルカラー）",
+   "displayTitle": "純白の皇后は無慈悲な皇帝の寵愛はいりません！（フルカラー） 15",
+   "episodeOrVolume": "15巻",
+   "numericNumber": 15,
+   "date": "2027-02-05",
+   "time": null,
+   "platformOrPublisher": "恋するソワレ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dee289e206-6810-44d0-a8c8-8076dcd0afe5/"
+  },
+  {
    "externalId": "bw_de50b7888a-7992-4e34-bd07-03a674ada42a",
    "mediaType": "manga",
    "seriesTitle": "神血の救世主～0.00000001％を引き当て最強へ～（電子書籍特典付）",
@@ -133590,6 +134137,45 @@
    "platformOrPublisher": "Studio No.9",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de50b7888a-7992-4e34-bd07-03a674ada42a/"
+  },
+  {
+   "externalId": "bw_dee8129fc5-62bf-4a83-8176-9219d5467497",
+   "mediaType": "manga",
+   "seriesTitle": "前世のライバルを皇帝にしてみせます ～元皇帝の才女は死に戻り転生して今度こそ幸せになります～（フルカラー）",
+   "displayTitle": "前世のライバルを皇帝にしてみせます ～元皇帝の才女は死に戻り転生して今度こそ幸せになります～（フルカラー） 26",
+   "episodeOrVolume": "26巻",
+   "numericNumber": 26,
+   "date": "2027-02-05",
+   "time": null,
+   "platformOrPublisher": "恋するソワレ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dee8129fc5-62bf-4a83-8176-9219d5467497/"
+  },
+  {
+   "externalId": "bw_dea4e641f5-a05d-4b88-9ac0-b17b175dfaa5",
+   "mediaType": "manga",
+   "seriesTitle": "東郷家へ嫁いだ話",
+   "displayTitle": "東郷家へ嫁いだ話 37",
+   "episodeOrVolume": "37巻",
+   "numericNumber": 37,
+   "date": "2027-02-05",
+   "time": null,
+   "platformOrPublisher": "恋するソワレ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dea4e641f5-a05d-4b88-9ac0-b17b175dfaa5/"
+  },
+  {
+   "externalId": "bw_de0fec334e-1b9e-4169-9fe0-221ec34edcdc",
+   "mediaType": "manga",
+   "seriesTitle": "冥界の王の嫁",
+   "displayTitle": "冥界の王の嫁 38",
+   "episodeOrVolume": "38巻",
+   "numericNumber": 38,
+   "date": "2027-02-05",
+   "time": null,
+   "platformOrPublisher": "恋するソワレ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de0fec334e-1b9e-4169-9fe0-221ec34edcdc/"
   },
   {
    "externalId": "bw_de80f3ccf9-6068-4e4d-a822-0797566ffdd1",
@@ -134123,6 +134709,45 @@
    "platformOrPublisher": "ＧＡコミック",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/ded45234f8-8bf8-420b-b9cd-daa710dbd6ff/"
+  },
+  {
+   "externalId": "bw_dea6d36625-6c03-4deb-8173-41aac278d192",
+   "mediaType": "manga",
+   "seriesTitle": "だから、私言ったわよね？ ～没落令嬢の案外楽しい領地改革～（コミック）",
+   "displayTitle": "だから、私言ったわよね？ ～没落令嬢の案外楽しい領地改革～（コミック） ２",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2027-02-12",
+   "time": null,
+   "platformOrPublisher": "ＧＡコミック",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dea6d36625-6c03-4deb-8173-41aac278d192/"
+  },
+  {
+   "externalId": "bw_de4f81d1ef-cb95-4c83-91b3-803ae07ff039",
+   "mediaType": "manga",
+   "seriesTitle": "テムパル ～アイテムの力～（コミック）",
+   "displayTitle": "テムパル ～アイテムの力～（コミック） ６（フルカラー）",
+   "episodeOrVolume": "6巻",
+   "numericNumber": 6,
+   "date": "2027-02-12",
+   "time": null,
+   "platformOrPublisher": "ＧＡコミック",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de4f81d1ef-cb95-4c83-91b3-803ae07ff039/"
+  },
+  {
+   "externalId": "bw_de0d277144-8f2b-4efd-8355-5c4d8176e2c9",
+   "mediaType": "manga",
+   "seriesTitle": "やさぐれ召喚者は動かない（コミック）",
+   "displayTitle": "やさぐれ召喚者は動かない（コミック） ２",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2027-02-12",
+   "time": null,
+   "platformOrPublisher": "ＧＡコミック",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de0d277144-8f2b-4efd-8355-5c4d8176e2c9/"
   },
   {
    "externalId": "bw_de44c92c1b-5fef-41da-b60c-da6336753a8b",
@@ -134695,6 +135320,19 @@
    "platformOrPublisher": "――",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de19e0a110-0355-4126-8322-986e6eea7124/"
+  },
+  {
+   "externalId": "prtimes_000009425.000016756",
+   "mediaType": "news",
+   "seriesTitle": "幻想水滸伝",
+   "displayTitle": "アニメ『幻想水滸伝』の新商品が2027年2月17日発売！ さらに、特典がもらえるアニメイトフェアも実施",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-02-17",
+   "time": null,
+   "platformOrPublisher": "株式会社アニメイトホールディングス",
+   "seasonTag": "2027年冬",
+   "sourceUrl": "https://prtimes.jp/main/html/rd/p/000009425.000016756.html"
   },
   {
    "externalId": "bw_ded2ca307c-4a1c-4816-bbf3-7a381a62517c",
@@ -135763,6 +136401,58 @@
    "sourceUrl": "https://bookwalker.jp/deb6fbd215-ed60-499f-9ff3-1ce61fceabef/"
   },
   {
+   "externalId": "bw_dea654cdc1-b508-4c0c-ba33-abd3d4fedb72",
+   "mediaType": "manga",
+   "seriesTitle": "きのした魔法工務店 異世界工法で最強の家づくりを（コミック）",
+   "displayTitle": "きのした魔法工務店 異世界工法で最強の家づくりを（コミック） ５",
+   "episodeOrVolume": "5巻",
+   "numericNumber": 5,
+   "date": "2027-03-13",
+   "time": null,
+   "platformOrPublisher": "ＧＡコミック",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dea654cdc1-b508-4c0c-ba33-abd3d4fedb72/"
+  },
+  {
+   "externalId": "bw_dedc483164-6aa7-4e0e-8e39-7dba8c2080d9",
+   "mediaType": "manga",
+   "seriesTitle": "異世界転生した元教師、（臨時教師）として崩壊した魔術学園を救う。（コミック）",
+   "displayTitle": "異世界転生した元教師、（臨時教師）として崩壊した魔術学園を救う。（コミック） ２",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2027-03-13",
+   "time": null,
+   "platformOrPublisher": "ＧＡコミック",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dedc483164-6aa7-4e0e-8e39-7dba8c2080d9/"
+  },
+  {
+   "externalId": "bw_de53fc5924-8ad3-4df1-a1b5-940e57602bbb",
+   "mediaType": "manga",
+   "seriesTitle": "一般兵士が転生特典に『無限再生』を貰った結果、数多の美女に狙われた（コミック）",
+   "displayTitle": "一般兵士が転生特典に『無限再生』を貰った結果、数多の美女に狙われた（コミック） ３",
+   "episodeOrVolume": "3巻",
+   "numericNumber": 3,
+   "date": "2027-03-13",
+   "time": null,
+   "platformOrPublisher": "ＧＡコミック",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de53fc5924-8ad3-4df1-a1b5-940e57602bbb/"
+  },
+  {
+   "externalId": "bw_de5c3185e6-ca33-433b-96f3-e0813bae34ee",
+   "mediaType": "manga",
+   "seriesTitle": "学園一かわいい後輩の命の恩人になったら、通い妻になって関係を迫ってくる。（コミック）",
+   "displayTitle": "学園一かわいい後輩の命の恩人になったら、通い妻になって関係を迫ってくる。（コミック） １",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2027-03-13",
+   "time": null,
+   "platformOrPublisher": "ＧＡコミック",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de5c3185e6-ca33-433b-96f3-e0813bae34ee/"
+  },
+  {
    "externalId": "bw_deb8b08383-0e09-4fd7-8642-fd7de3c7f4b5",
    "mediaType": "manga",
    "seriesTitle": "深愛ノスタルジア 虐げられた令嬢は一途に恋を紡がれる",
@@ -135800,6 +136490,32 @@
    "platformOrPublisher": "U-NEXT Comic",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/def78b3d88-c8d8-4323-941c-b350a1024f93/"
+  },
+  {
+   "externalId": "bw_de092bf3b5-97cb-4584-9c91-7126063f566c",
+   "mediaType": "manga",
+   "seriesTitle": "転生第八王子の幸せ家族計画（コミック）",
+   "displayTitle": "転生第八王子の幸せ家族計画（コミック） ３",
+   "episodeOrVolume": "3巻",
+   "numericNumber": 3,
+   "date": "2027-03-13",
+   "time": null,
+   "platformOrPublisher": "ＧＡコミック",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de092bf3b5-97cb-4584-9c91-7126063f566c/"
+  },
+  {
+   "externalId": "bw_de7e181482-26ab-4d06-9941-b3e2b7d10953",
+   "mediaType": "manga",
+   "seriesTitle": "魔法が使いたくて肉が食いたくて努力してみたら最強になっていた（コミック）",
+   "displayTitle": "魔法が使いたくて肉が食いたくて努力してみたら最強になっていた（コミック） ２",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2027-03-13",
+   "time": null,
+   "platformOrPublisher": "ＧＡコミック",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de7e181482-26ab-4d06-9941-b3e2b7d10953/"
   },
   {
    "externalId": "bw_de9521d792-286b-4ac3-b9ac-5280f83a2416",
