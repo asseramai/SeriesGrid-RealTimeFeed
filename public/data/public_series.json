@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T12:31:13+09:00",
+ "updatedAt": "2026-12-26T20:27:14+09:00",
  "meta": {
   "ndlFetchedMonths": [
    "2025-12",
@@ -117563,6 +117563,19 @@
    "sourceUrl": "https://bookwalker.jp/de7d9d5e69-16c9-4432-afc3-d763500a6720/"
   },
   {
+   "externalId": "bgm_637206_ep13",
+   "mediaType": "anime",
+   "seriesTitle": "しろたん",
+   "displayTitle": "しろたん 第13話「幻のダンク」",
+   "episodeOrVolume": "第13話",
+   "numericNumber": 13,
+   "date": "2026-12-26",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/637206"
+  },
+  {
    "externalId": "bw_de562668f6-7baf-4329-a178-029fc0c9980f",
    "mediaType": "manga",
    "seriesTitle": "それ、運命のせいではありません（電子単行本版）",
@@ -117574,6 +117587,19 @@
    "platformOrPublisher": "コミックアウル",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de562668f6-7baf-4329-a178-029fc0c9980f/"
+  },
+  {
+   "externalId": "bgm_694622_ep13",
+   "mediaType": "anime",
+   "seriesTitle": "ねずみくんのチョッキ 第2期",
+   "displayTitle": "ねずみくんのチョッキ 第2期 第13話「どうしちゃったの？ねずみくん」",
+   "episodeOrVolume": "第13話",
+   "numericNumber": 13,
+   "date": "2026-12-26",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/694622"
   },
   {
    "externalId": "bw_deec23af81-fa98-4a76-a6cc-2a0d93262050",
@@ -121682,6 +121708,19 @@
    "platformOrPublisher": "ジュールコミックス",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/debef4d517-35b8-4ea0-a5be-5fb02258fce9/"
+  },
+  {
+   "externalId": "kitsu_210_next_2027-01-02",
+   "mediaType": "anime",
+   "seriesTitle": "名探偵コナン",
+   "displayTitle": "名探偵コナン",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-01-02",
+   "time": "18:00",
+   "platformOrPublisher": "TV",
+   "seasonTag": "2027年冬",
+   "sourceUrl": "https://kitsu.io/anime/detective-conan"
   },
   {
    "externalId": "bw_de01d983d9-38b8-40b9-ab1f-b3bcc176680b",
