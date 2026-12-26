@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T08:34:24+09:00",
+ "updatedAt": "2026-12-26T12:31:13+09:00",
  "meta": {
   "ndlFetchedMonths": [
    "2025-12",
@@ -116664,6 +116664,20 @@
    "sourceUrl": "https://bookwalker.jp/de3a0ca0fc-2d9e-4122-81bc-97442d0531d6/"
   },
   {
+   "externalId": "kitsu_49183_latest",
+   "mediaType": "anime",
+   "seriesTitle": "追放された転生重騎士はゲーム知識で無双する",
+   "displayTitle": "追放された転生重騎士はゲーム知識で無双する 第26話",
+   "episodeOrVolume": "第26話",
+   "numericNumber": 26,
+   "date": "2026-12-25",
+   "time": null,
+   "platformOrPublisher": "TV",
+   "seasonTag": "2026年夏",
+   "sourceUrl": "https://kitsu.io/anime/tsuihou-sareta-tensei-juukishi-wa-game-sashiki-de-musou-suru",
+   "retainUntil": "2027-07-23"
+  },
+  {
    "externalId": "bw_de423fde13-8026-4c48-92b8-a1606e58ce4c",
    "mediaType": "manga",
    "seriesTitle": "追放聖女の溺愛レシピ～癒しのハーブは堅物王子の心もとかす～",
@@ -117509,17 +117523,18 @@
    "sourceUrl": "https://bookwalker.jp/ded40e9387-9467-4d3a-b918-a5e9a4cd9f52/"
   },
   {
-   "externalId": "bgm_586255_ep12",
+   "externalId": "kitsu_50170_latest",
    "mediaType": "anime",
    "seriesTitle": "#ゾンビさがしてます",
-   "displayTitle": "#ゾンビさがしてます 第12話「この世界は美しい!!」",
+   "displayTitle": "#ゾンビさがしてます 第12話",
    "episodeOrVolume": "第12話",
    "numericNumber": 12,
    "date": "2026-12-26",
    "time": null,
-   "platformOrPublisher": null,
+   "platformOrPublisher": "TV",
    "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/586255"
+   "sourceUrl": "https://kitsu.io/anime/zombie-sagashitemasu",
+   "retainUntil": "2027-07-24"
   },
   {
    "externalId": "bw_de9ab55bed-7b32-45ab-adae-20d00be79410",
@@ -137059,6 +137074,19 @@
    "platformOrPublisher": "――",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/deb92916b2-13c8-402a-a6ea-954d6edf7fb9/"
+  },
+  {
+   "externalId": "kitsu_49845_start",
+   "mediaType": "anime",
+   "seriesTitle": "デート・ア・ライブF Last Date",
+   "displayTitle": "デート・ア・ライブF Last Date",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-03-26",
+   "time": null,
+   "platformOrPublisher": "劇場版",
+   "seasonTag": "2027年冬",
+   "sourceUrl": "https://kitsu.io/anime/date-a-live-f-last-date"
   },
   {
    "externalId": "bw_de194dcf28-36d6-40f1-a4d4-7ad7437306e8",
