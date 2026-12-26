@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T20:27:14+09:00",
+ "updatedAt": "2026-12-27T08:22:08+09:00",
  "meta": {
   "ndlFetchedMonths": [
    "2025-12",
@@ -117628,6 +117628,20 @@
    "sourceUrl": "https://bgm.tv/subject/567896"
   },
   {
+   "externalId": "kitsu_50024_latest",
+   "mediaType": "anime",
+   "seriesTitle": "ブラッククローバー 第2期",
+   "displayTitle": "ブラッククローバー 第2期 第13話",
+   "episodeOrVolume": "第13話",
+   "numericNumber": 13,
+   "date": "2026-12-26",
+   "time": null,
+   "platformOrPublisher": "TV",
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://kitsu.io/anime/Black-Clover-Season-2",
+   "retainUntil": "2027-07-24"
+  },
+  {
    "externalId": "prtimes_000004546.000064643",
    "mediaType": "news",
    "seriesTitle": "ポケットモンスター",
@@ -118224,6 +118238,19 @@
    "platformOrPublisher": "LScomic",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/def299706d-130a-42bd-8402-748d60e1820c/"
+  },
+  {
+   "externalId": "bgm_614640_ep10",
+   "mediaType": "anime",
+   "seriesTitle": "PSYREN -サイレン-",
+   "displayTitle": "PSYREN -サイレン- 第10話「爆塵者（イクスプロジア）」",
+   "episodeOrVolume": "第10話",
+   "numericNumber": 10,
+   "date": "2026-12-28",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/614640"
   },
   {
    "externalId": "bw_de59b85784-a191-4b0c-bc7e-48ca5a6a2b65",
@@ -121682,6 +121709,19 @@
    "platformOrPublisher": "ONE VISIONS",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/dee64f3b09-ef9b-49d6-9609-c4a5b02b9934/"
+  },
+  {
+   "externalId": "bgm_507820_ep16",
+   "mediaType": "anime",
+   "seriesTitle": "大王饶命 第三季",
+   "displayTitle": "大王饶命 第三季",
+   "episodeOrVolume": "第16話",
+   "numericNumber": 16,
+   "date": "2027-01-02",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/507820"
   },
   {
    "externalId": "bw_deead34147-bfb4-43e8-a597-91d056ac6a03",
@@ -127456,6 +127496,19 @@
    "sourceUrl": "https://kitsu.io/anime/mashle-season-3"
   },
   {
+   "externalId": "bgm_657084_ep13",
+   "mediaType": "anime",
+   "seriesTitle": "マロニエ王国の七人の騎士",
+   "displayTitle": "マロニエ王国の七人の騎士 第13話「生き物の国」",
+   "episodeOrVolume": "第13話",
+   "numericNumber": 13,
+   "date": "2027-01-09",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/657084"
+  },
+  {
    "externalId": "bw_deeed56a28-3b11-4221-a7a1-38f5ab09b0c1",
    "mediaType": "manga",
    "seriesTitle": "まんがタイムきらら ２０２７年１月号",
@@ -132812,6 +132865,19 @@
    "sourceUrl": "https://bookwalker.jp/de49bed4bb-490e-4c5a-94fb-63fd70966edd/"
   },
   {
+   "externalId": "bw_de4667d2b1-9276-4d95-9dbd-bfec44d4709c",
+   "mediaType": "manga",
+   "seriesTitle": "溺れるほど愛されて、幸せになってみせますわ！アンソロジーコミック",
+   "displayTitle": "溺れるほど愛されて、幸せになってみせますわ！アンソロジーコミック 32巻",
+   "episodeOrVolume": "32巻",
+   "numericNumber": 32,
+   "date": "2027-01-24",
+   "time": null,
+   "platformOrPublisher": "COMIC ROOM",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de4667d2b1-9276-4d95-9dbd-bfec44d4709c/"
+  },
+  {
    "externalId": "bw_dedde49aa7-e642-494d-8ef3-276582856443",
    "mediaType": "manga",
    "seriesTitle": "3度目のモテ期はこじらせ男子限定でした 単行本版",
@@ -133265,6 +133331,19 @@
    "platformOrPublisher": "comiQun！",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/decbd6087d-e4cf-4725-99f7-fb8c7e18afc8/"
+  },
+  {
+   "externalId": "bw_de1a466514-88f0-4dd2-ae45-801335c561db",
+   "mediaType": "manga",
+   "seriesTitle": "捨てられた大聖女はエルフから溺愛されて自国に舞い戻る（電子単行本）",
+   "displayTitle": "捨てられた大聖女はエルフから溺愛されて自国に舞い戻る（電子単行本）４巻",
+   "episodeOrVolume": "4巻",
+   "numericNumber": 4,
+   "date": "2027-01-26",
+   "time": null,
+   "platformOrPublisher": "ホンコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de1a466514-88f0-4dd2-ae45-801335c561db/"
   },
   {
    "externalId": "bw_deb3d7a30c-6aa0-48c4-9fd8-1633b5916cd2",
@@ -137193,6 +137272,19 @@
    "sourceUrl": "https://bookwalker.jp/de75acf351-3bf5-4ed5-a9ce-49846ed738bd/"
   },
   {
+   "externalId": "prtimes_000000034.000125209",
+   "mediaType": "news",
+   "seriesTitle": "超かぐや姫！",
+   "displayTitle": "アニメーション映画『超かぐや姫！』よりCDアルバム“『超かぐや姫！』MUSIC COLLECTION” 2027年3月31日(水)発売決定！",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-03-31",
+   "time": null,
+   "platformOrPublisher": "株式会社インクストゥエンター",
+   "seasonTag": "2027年冬",
+   "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000034.000125209.html"
+  },
+  {
    "externalId": "bw_deb9a59b25-c86e-4b90-bffc-7971ae19b822",
    "mediaType": "manga",
    "seriesTitle": "おひとりさまふたりぼっち",
@@ -137841,6 +137933,19 @@
    "platformOrPublisher": "株式会社ブシロード",
    "seasonTag": "2027年冬",
    "sourceUrl": "https://prtimes.jp/main/html/rd/p/000009327.000014827.html"
+  },
+  {
+   "externalId": "kitsu_50840_start",
+   "mediaType": "anime",
+   "seriesTitle": "Hei Bai",
+   "displayTitle": "Hei Bai",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": null,
+   "time": null,
+   "platformOrPublisher": "配信",
+   "seasonTag": "2027年冬",
+   "sourceUrl": "https://kitsu.io/anime/hei-bai"
   },
   {
    "externalId": "kitsu_51198_start",
