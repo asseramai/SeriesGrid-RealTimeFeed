@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T08:22:08+09:00",
+ "updatedAt": "2026-12-27T12:37:59+09:00",
  "meta": {
   "ndlFetchedMonths": [
    "2025-12",
@@ -118006,17 +118006,18 @@
    "sourceUrl": "https://bgm.tv/subject/635258"
   },
   {
-   "externalId": "bgm_589775_ep13",
+   "externalId": "kitsu_50208_latest",
    "mediaType": "anime",
    "seriesTitle": "ホテル・インヒューマンズ 第2期",
-   "displayTitle": "ホテル・インヒューマンズ 第2期 第13話「バースデー·ソング4」",
+   "displayTitle": "ホテル・インヒューマンズ 第2期 第13話",
    "episodeOrVolume": "第13話",
    "numericNumber": 13,
    "date": "2026-12-27",
    "time": null,
-   "platformOrPublisher": null,
+   "platformOrPublisher": "TV",
    "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/589775"
+   "sourceUrl": "https://kitsu.io/anime/hotel-inhumans-2nd-season",
+   "retainUntil": "2027-07-25"
   },
   {
    "externalId": "bw_dea3bdf94e-87fe-41c6-a171-c29fab616fb0",
@@ -118123,30 +118124,32 @@
    "sourceUrl": "https://bgm.tv/subject/712000"
   },
   {
-   "externalId": "bgm_536270_ep13",
+   "externalId": "kitsu_51005_latest",
    "mediaType": "anime",
-   "seriesTitle": "目覚めたら最強装備と宇宙船持ちだったので 、一戸建て目指して傭兵として自由に生きたい",
-   "displayTitle": "目覚めたら最強装備と宇宙船持ちだったので 、一戸建て目指して傭兵として自由に生きたい 第13話「決着」",
+   "seriesTitle": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
+   "displayTitle": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい 第13話",
    "episodeOrVolume": "第13話",
    "numericNumber": 13,
    "date": "2026-12-27",
    "time": null,
-   "platformOrPublisher": null,
+   "platformOrPublisher": "TV",
    "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/536270"
+   "sourceUrl": "https://kitsu.io/anime/mezametara-saikyou-soubi-to-uchuusen-mochi-datta-node-ikkodate-mezashite-youhei-to-shite-jiyuu-ni-ikitai",
+   "retainUntil": "2027-07-25"
   },
   {
-   "externalId": "bgm_664389_ep12",
+   "externalId": "kitsu_50823_latest",
    "mediaType": "anime",
    "seriesTitle": "夜桜さんちの大作戦 第2期 第2クール",
-   "displayTitle": "夜桜さんちの大作戦 第2期 第2クール 第12話「夜桜さんちの 大作戦」",
+   "displayTitle": "夜桜さんちの大作戦 第2期 第2クール 第12話",
    "episodeOrVolume": "第12話",
    "numericNumber": 12,
    "date": "2026-12-27",
    "time": null,
-   "platformOrPublisher": null,
+   "platformOrPublisher": "TV",
    "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/664389"
+   "sourceUrl": "https://kitsu.io/anime/mission-yozakura-family-season-2-part-2",
+   "retainUntil": "2027-07-25"
   },
   {
    "externalId": "bw_de82f18908-8258-4c2f-b0f2-e404d165eb7e",
@@ -121774,6 +121777,19 @@
    "platformOrPublisher": "極！Studio",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de01d983d9-38b8-40b9-ab1f-b3bcc176680b/"
+  },
+  {
+   "externalId": "kitsu_12_next_2027-01-03",
+   "mediaType": "anime",
+   "seriesTitle": "ONE PIECE",
+   "displayTitle": "ONE PIECE",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-01-03",
+   "time": "09:30",
+   "platformOrPublisher": "TV",
+   "seasonTag": "2027年冬",
+   "sourceUrl": "https://kitsu.io/anime/one-piece"
   },
   {
    "externalId": "bw_de34442843-f4e2-4694-94c5-0bc855c9f07c",
