@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T12:37:59+09:00",
+ "updatedAt": "2026-12-27T20:36:23+09:00",
  "meta": {
   "ndlFetchedMonths": [
    "2025-12",
@@ -117967,6 +117967,19 @@
    "sourceUrl": "https://bgm.tv/subject/664395"
   },
   {
+   "externalId": "bgm_638081_ep13",
+   "mediaType": "anime",
+   "seriesTitle": "タヌキとキツネ",
+   "displayTitle": "タヌキとキツネ 第13話「マッサージ」",
+   "episodeOrVolume": "第13話",
+   "numericNumber": 13,
+   "date": "2026-12-27",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/638081"
+  },
+  {
    "externalId": "bgm_623249_ep12",
    "mediaType": "anime",
    "seriesTitle": "ドラゴンボール超 ビルス",
@@ -117996,7 +118009,7 @@
    "externalId": "bgm_635258_ep12",
    "mediaType": "anime",
    "seriesTitle": "ポップパップポルターズ",
-   "displayTitle": "ポップパップポルターズ",
+   "displayTitle": "ポップパップポルターズ 第12話「ダンシングポルターズ」",
    "episodeOrVolume": "第12話",
    "numericNumber": 12,
    "date": "2026-12-27",
@@ -118114,7 +118127,7 @@
    "externalId": "bgm_712000_ep11",
    "mediaType": "anime",
    "seriesTitle": "牧神记 伍",
-   "displayTitle": "牧神记 伍",
+   "displayTitle": "牧神记 伍 第11話「率性所行」",
    "episodeOrVolume": "第11話",
    "numericNumber": 11,
    "date": "2026-12-27",
@@ -127588,6 +127601,19 @@
    "platformOrPublisher": "コミックアザルド",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de1eeba7f0-c3a7-46ea-9ab8-4246abf3163b/"
+  },
+  {
+   "externalId": "bgm_899_ep1226",
+   "mediaType": "anime",
+   "seriesTitle": "名探偵コナン",
+   "displayTitle": "名探偵コナン 第1226話「覆面作家と占い師（前編）」",
+   "episodeOrVolume": "第1226話",
+   "numericNumber": 1226,
+   "date": "2027-01-09",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "1996年冬",
+   "sourceUrl": "https://bgm.tv/subject/899"
   },
   {
    "externalId": "kitsu_51207_start",
@@ -137247,6 +137273,19 @@
    "platformOrPublisher": "レジーナCOMICS",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de29ef2150-c137-475b-a40d-17e4b5445dc6/"
+  },
+  {
+   "externalId": "prtimes_000002990.000031422",
+   "mediaType": "news",
+   "seriesTitle": "夜桜さんちの大作戦",
+   "displayTitle": "終わりにしよう家族＜ぼくら＞のために 「夜桜さんちの大作戦」第2期 第2クール Blu-rayが2027年3月26日(金)より発売決定！",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-03-26",
+   "time": null,
+   "platformOrPublisher": "株式会社ハピネット",
+   "seasonTag": "2027年冬",
+   "sourceUrl": "https://prtimes.jp/main/html/rd/p/000002990.000031422.html"
   },
   {
    "externalId": "bw_dece931f1c-6ba2-44fd-a7ba-fec647b03b43",
