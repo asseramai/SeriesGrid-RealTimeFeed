@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T20:36:23+09:00",
+ "updatedAt": "2026-12-28T08:32:42+09:00",
  "meta": {
   "ndlFetchedMonths": [
    "2025-12",
@@ -26992,20 +26992,6 @@
    "datePrecision": "month",
    "retainUntil": "2027-05-31",
    "latestMarker": true
-  },
-  {
-   "externalId": "kitsu_49071_latest",
-   "mediaType": "anime",
-   "seriesTitle": "ニワトリ・ファイター",
-   "displayTitle": "ニワトリ・ファイター 第12話",
-   "episodeOrVolume": "第12話",
-   "numericNumber": 12,
-   "date": "2026-05-31",
-   "time": null,
-   "platformOrPublisher": "TV",
-   "seasonTag": "2026年冬",
-   "sourceUrl": "https://kitsu.io/anime/niwatori-fighter",
-   "retainUntil": "2026-12-27"
   },
   {
    "externalId": "ndl_034666205",
@@ -121870,6 +121856,19 @@
    "sourceUrl": "https://bookwalker.jp/de3ecbf7bf-0406-4c66-a68a-bdbda0f65635/"
   },
   {
+   "externalId": "bgm_712000_ep12",
+   "mediaType": "anime",
+   "seriesTitle": "牧神记 伍",
+   "displayTitle": "牧神记 伍",
+   "episodeOrVolume": "第12話",
+   "numericNumber": 12,
+   "date": "2027-01-03",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/712000"
+  },
+  {
    "externalId": "bw_de0a9eab98-a76c-4081-a363-6a1aa64d9a4c",
    "mediaType": "manga",
    "seriesTitle": "（電子版）花とゆめ 3号",
@@ -123038,6 +123037,19 @@
    "platformOrPublisher": "B's-LOG COMIC",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de0e8e1222-9b01-428e-996f-895a4fc8fd23/"
+  },
+  {
+   "externalId": "bw_de327585db-4357-44a4-adb2-2e46e2b441cb",
+   "mediaType": "manga",
+   "seriesTitle": "＃サレ妻はＳＮＳで復讐する",
+   "displayTitle": "＃サレ妻はＳＮＳで復讐する（３）",
+   "episodeOrVolume": "3巻",
+   "numericNumber": 3,
+   "date": "2027-01-05",
+   "time": null,
+   "platformOrPublisher": "フラワーコミックスα",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de327585db-4357-44a4-adb2-2e46e2b441cb/"
   },
   {
    "externalId": "bw_deea0d9cef-aa10-44f5-90db-69d71ef280f2",
@@ -128017,6 +128029,19 @@
    "platformOrPublisher": "コロナ・コミックス",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de425f99fc-f161-41b0-bc01-097c952f171d/"
+  },
+  {
+   "externalId": "bgm_688797_ep14",
+   "mediaType": "anime",
+   "seriesTitle": "僕らが選んだベストアドベンチャー",
+   "displayTitle": "僕らが選んだベストアドベンチャー 第14話「デジモンテイマーズ 第14話 テイマーよ立て! メガログラウモン超進化」",
+   "episodeOrVolume": "第14話",
+   "numericNumber": 14,
+   "date": "2027-01-10",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/688797"
   },
   {
    "externalId": "bw_dea8084102-7d5b-4b1d-afd6-f8d1176853dc",
@@ -133739,6 +133764,19 @@
    "sourceUrl": "https://bookwalker.jp/de781573c8-7a3b-46bb-ac1b-9cacca9e4031/"
   },
   {
+   "externalId": "bw_de85c1e9ac-673d-4849-a592-451df17f7de8",
+   "mediaType": "manga",
+   "seriesTitle": "ココハナ 2027年3月号 電子版",
+   "displayTitle": "ココハナ 2027年3月号 電子版",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-01-28",
+   "time": null,
+   "platformOrPublisher": "ココハナ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de85c1e9ac-673d-4849-a592-451df17f7de8/"
+  },
+  {
    "externalId": "bw_de8bd5ba1a-c633-47a8-9a36-a0dfc0d82aa7",
    "mediaType": "manga",
    "seriesTitle": "コミック夏樹静子傑作選死刑台のロープウェイ",
@@ -134530,6 +134568,19 @@
    "platformOrPublisher": "――",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/dea50db5e6-c5fd-4408-b68f-1a991afa2452/"
+  },
+  {
+   "externalId": "bw_de5de13a1a-9561-408b-a305-3882f4fe7b50",
+   "mediaType": "manga",
+   "seriesTitle": "りぼん 2027年3月号 電子版",
+   "displayTitle": "りぼん 2027年3月号 電子版",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-02-03",
+   "time": null,
+   "platformOrPublisher": "りぼん",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de5de13a1a-9561-408b-a305-3882f4fe7b50/"
   },
   {
    "externalId": "kitsu_48322_start",
