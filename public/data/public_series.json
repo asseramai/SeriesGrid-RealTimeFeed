@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T20:44:07+09:00",
+ "updatedAt": "2026-12-29T08:30:40+09:00",
  "meta": {
   "ndlFetchedMonths": [
    "2025-12",
@@ -19058,22 +19058,6 @@
    "latestMarker": true
   },
   {
-   "externalId": "ndl_034599397",
-   "mediaType": "manga",
-   "seriesTitle": "魔王都市@comic",
-   "displayTitle": "魔王都市@comic 3巻",
-   "episodeOrVolume": "3巻",
-   "numericNumber": 3,
-   "date": "2026-03-31",
-   "time": null,
-   "platformOrPublisher": "小学館",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034599397",
-   "datePrecision": "month",
-   "retainUntil": "2027-03-31",
-   "latestMarker": true
-  },
-  {
    "externalId": "ndl_034586790",
    "mediaType": "manga",
    "seriesTitle": "魔剣の弟子は無能で最強!",
@@ -25613,22 +25597,6 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034710218",
-   "datePrecision": "month",
-   "retainUntil": "2027-05-31",
-   "latestMarker": true
-  },
-  {
-   "externalId": "ndl_034701565",
-   "mediaType": "manga",
-   "seriesTitle": "アップルエイジ",
-   "displayTitle": "アップルエイジ 2巻",
-   "episodeOrVolume": "2巻",
-   "numericNumber": 2,
-   "date": "2026-05-31",
-   "time": null,
-   "platformOrPublisher": "小学館",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034701565",
    "datePrecision": "month",
    "retainUntil": "2027-05-31",
    "latestMarker": true
@@ -33471,22 +33439,6 @@
    "platformOrPublisher": "オーバーラップ",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034731751",
-   "datePrecision": "month",
-   "retainUntil": "2027-06-30",
-   "latestMarker": true
-  },
-  {
-   "externalId": "ndl_034756925",
-   "mediaType": "manga",
-   "seriesTitle": "きょうもバレずに過ごせた!",
-   "displayTitle": "きょうもバレずに過ごせた! 1巻",
-   "episodeOrVolume": "1巻",
-   "numericNumber": 1,
-   "date": "2026-06-30",
-   "time": null,
-   "platformOrPublisher": "小学館",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034756925",
    "datePrecision": "month",
    "retainUntil": "2027-06-30",
    "latestMarker": true
@@ -46610,22 +46562,6 @@
    "latestMarker": true
   },
   {
-   "externalId": "ndl_034807031",
-   "mediaType": "manga",
-   "seriesTitle": "全部救ってやる",
-   "displayTitle": "全部救ってやる 8巻",
-   "episodeOrVolume": "8巻",
-   "numericNumber": 8,
-   "date": "2026-07-31",
-   "time": null,
-   "platformOrPublisher": "小学館",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034807031",
-   "datePrecision": "month",
-   "retainUntil": "2027-07-31",
-   "latestMarker": true
-  },
-  {
    "externalId": "ndl_034787883",
    "mediaType": "manga",
    "seriesTitle": "全滅エンドを死に物狂いで回避した。パーティが病んだ。",
@@ -48781,22 +48717,6 @@
    "platformOrPublisher": "一迅社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034771665",
-   "datePrecision": "month",
-   "retainUntil": "2027-07-31",
-   "latestMarker": true
-  },
-  {
-   "externalId": "ndl_034809915",
-   "mediaType": "manga",
-   "seriesTitle": "零れるよるに",
-   "displayTitle": "零れるよるに 7巻",
-   "episodeOrVolume": "7巻",
-   "numericNumber": 7,
-   "date": "2026-07-31",
-   "time": null,
-   "platformOrPublisher": "講談社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034809915",
    "datePrecision": "month",
    "retainUntil": "2027-07-31",
    "latestMarker": true
@@ -51527,22 +51447,6 @@
    "platformOrPublisher": "小学館",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034870765",
-   "datePrecision": "month",
-   "retainUntil": "2027-08-31",
-   "latestMarker": true
-  },
-  {
-   "externalId": "ndl_034863222",
-   "mediaType": "manga",
-   "seriesTitle": "ジャイアントお嬢様",
-   "displayTitle": "ジャイアントお嬢様 12巻",
-   "episodeOrVolume": "12巻",
-   "numericNumber": 12,
-   "date": "2026-08-31",
-   "time": null,
-   "platformOrPublisher": "小学館",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034863222",
    "datePrecision": "month",
    "retainUntil": "2027-08-31",
    "latestMarker": true
@@ -58743,22 +58647,6 @@
    "platformOrPublisher": "ハーパーコリンズ・ジャパン",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034858029",
-   "datePrecision": "month",
-   "retainUntil": "2027-08-31",
-   "latestMarker": true
-  },
-  {
-   "externalId": "ndl_034863221",
-   "mediaType": "manga",
-   "seriesTitle": "恋喰少女",
-   "displayTitle": "恋喰少女 6巻",
-   "episodeOrVolume": "6巻",
-   "numericNumber": 6,
-   "date": "2026-08-31",
-   "time": null,
-   "platformOrPublisher": "小学館",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034863221",
    "datePrecision": "month",
    "retainUntil": "2027-08-31",
    "latestMarker": true
@@ -123384,6 +123272,19 @@
    "sourceUrl": "https://bookwalker.jp/deb5ad2840-6507-42e5-aae2-ba66794a11b6/"
   },
   {
+   "externalId": "bw_deb0933423-b4d0-440b-b6f6-41c42ca5ef5a",
+   "mediaType": "manga",
+   "seriesTitle": "漫画アクション 2027年1/19号［雑誌］",
+   "displayTitle": "漫画アクション 2027年1/19号［雑誌］",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-01-05",
+   "time": null,
+   "platformOrPublisher": "――",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/deb0933423-b4d0-440b-b6f6-41c42ca5ef5a/"
+  },
+  {
    "externalId": "bw_deea6721bc-1715-410a-96a1-b6957840f174",
    "mediaType": "manga",
    "seriesTitle": "冷遇されたワンコ系地味令嬢は魔術学園でワケあり女装王子に溺愛される",
@@ -126023,6 +125924,19 @@
    "sourceUrl": "https://bookwalker.jp/de93d5c87c-e9c2-48f7-bc22-b26c627d97be/"
   },
   {
+   "externalId": "bw_de1400d1f7-b57e-4dca-85ab-e8abf21fecfa",
+   "mediaType": "manga",
+   "seriesTitle": "やわ男とカタ子",
+   "displayTitle": "やわ男とカタ子（13）（電子限定特典付）",
+   "episodeOrVolume": "13巻",
+   "numericNumber": 13,
+   "date": "2027-01-08",
+   "time": null,
+   "platformOrPublisher": "FEEL COMICS swing",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de1400d1f7-b57e-4dca-85ab-e8abf21fecfa/"
+  },
+  {
    "externalId": "bw_de95258352-4c41-424e-9be6-4f2cfdc43ec0",
    "mediaType": "manga",
    "seriesTitle": "ゆかりくんはギャップがずるい",
@@ -126333,6 +126247,19 @@
    "platformOrPublisher": "角川コミックス・エース",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de134c0654-d2a6-4d9a-96ba-82364f8cdb54/"
+  },
+  {
+   "externalId": "bw_ded99252e4-52b9-4f3f-ba5f-05805f2f2baa",
+   "mediaType": "manga",
+   "seriesTitle": "家政婦よんだら猫がきた（単行本版）",
+   "displayTitle": "家政婦よんだら猫がきた（単行本版）（１）（電子限定特典付）",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2027-01-08",
+   "time": null,
+   "platformOrPublisher": "FC Jam",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/ded99252e4-52b9-4f3f-ba5f-05805f2f2baa/"
   },
   {
    "externalId": "bw_de9e8a881c-33e7-40b6-bec1-78c91240401d",
@@ -127336,6 +127263,19 @@
    "sourceUrl": "https://bookwalker.jp/deb082f447-ca34-4de6-9305-88cfa042d855/"
   },
   {
+   "externalId": "bw_deb1b00fe4-ef66-4ebb-a6f5-8e7b0f68e274",
+   "mediaType": "manga",
+   "seriesTitle": "魔族と、まずはお見合いから。",
+   "displayTitle": "魔族と、まずはお見合いから。（１）（電子限定特典付）",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2027-01-08",
+   "time": null,
+   "platformOrPublisher": "FC Jam",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/deb1b00fe4-ef66-4ebb-a6f5-8e7b0f68e274/"
+  },
+  {
    "externalId": "bw_de4d6f2581-044d-439d-8d22-21a1c8d5cabb",
    "mediaType": "manga",
    "seriesTitle": "魔導細工師ノーミィの異世界クラフト生活 ～前世知識とチートなアイテムで、魔王城をどんどん快適にします！～",
@@ -127856,6 +127796,19 @@
    "sourceUrl": "https://kitsu.io/anime/josemaru"
   },
   {
+   "externalId": "bgm_623249_ep13",
+   "mediaType": "anime",
+   "seriesTitle": "ドラゴンボール超 ビルス",
+   "displayTitle": "ドラゴンボール超 ビルス 第13話「第七宇宙の戦士達」",
+   "episodeOrVolume": "第13話",
+   "numericNumber": 13,
+   "date": "2027-01-10",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/623249"
+  },
+  {
    "externalId": "prtimes_000000069.000070695",
    "mediaType": "news",
    "seriesTitle": "にこにこず",
@@ -128233,6 +128186,19 @@
    "sourceUrl": "https://bookwalker.jp/debcaf24fb-8687-4960-9700-71f459a4fa30/"
   },
   {
+   "externalId": "bw_de114d3342-0478-4f1a-9405-3cd6758eea5d",
+   "mediaType": "manga",
+   "seriesTitle": "MAD BOY",
+   "displayTitle": "MAD BOY（１）",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2027-01-12",
+   "time": null,
+   "platformOrPublisher": "マンガワンコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de114d3342-0478-4f1a-9405-3cd6758eea5d/"
+  },
+  {
    "externalId": "bw_de89d38e7b-99bc-44e4-a14c-9cc69b52cf87",
    "mediaType": "manga",
    "seriesTitle": "あたしゃ川尻こだまだよ バラエティパック",
@@ -128244,6 +128210,19 @@
    "platformOrPublisher": "コミックエッセイ",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de89d38e7b-99bc-44e4-a14c-9cc69b52cf87/"
+  },
+  {
+   "externalId": "bw_dee2e7d32f-2434-4561-b23d-978e22b1c7df",
+   "mediaType": "manga",
+   "seriesTitle": "アップルエイジ",
+   "displayTitle": "アップルエイジ（３）",
+   "episodeOrVolume": "3巻",
+   "numericNumber": 3,
+   "date": "2027-01-12",
+   "time": null,
+   "platformOrPublisher": "サンデーうぇぶりコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dee2e7d32f-2434-4561-b23d-978e22b1c7df/"
   },
   {
    "externalId": "bw_dee5bdbdf1-0cb8-47bb-80a2-ed68bea69014",
@@ -128285,6 +128264,32 @@
    "sourceUrl": "https://bookwalker.jp/de9e079e24-ddf5-4723-8214-72f60c1c0d03/"
   },
   {
+   "externalId": "bw_de6c2c7efb-f88c-43ae-8882-7cdd177bf6cf",
+   "mediaType": "manga",
+   "seriesTitle": "かくて謀反の冬は去り",
+   "displayTitle": "かくて謀反の冬は去り（２）",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2027-01-12",
+   "time": null,
+   "platformOrPublisher": "マンガワンコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de6c2c7efb-f88c-43ae-8882-7cdd177bf6cf/"
+  },
+  {
+   "externalId": "bw_de35372a87-3a7c-4247-903f-19f50626224a",
+   "mediaType": "manga",
+   "seriesTitle": "きょうもバレずに過ごせた！",
+   "displayTitle": "きょうもバレずに過ごせた！（２）",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2027-01-12",
+   "time": null,
+   "platformOrPublisher": "サンデーうぇぶりコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de35372a87-3a7c-4247-903f-19f50626224a/"
+  },
+  {
    "externalId": "bw_de334b8571-e742-4238-82d0-97934a201221",
    "mediaType": "manga",
    "seriesTitle": "コミックライドアドバンス2027年2月号(vol.77)",
@@ -128296,6 +128301,45 @@
    "platformOrPublisher": "コミックライド",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de334b8571-e742-4238-82d0-97934a201221/"
+  },
+  {
+   "externalId": "bw_dee660e3a1-7606-4c1f-8afb-427f2f57de59",
+   "mediaType": "manga",
+   "seriesTitle": "コンシールド17",
+   "displayTitle": "コンシールド17（１）",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2027-01-12",
+   "time": null,
+   "platformOrPublisher": "ゲッサン少年サンデーコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dee660e3a1-7606-4c1f-8afb-427f2f57de59/"
+  },
+  {
+   "externalId": "bw_deca0ffff5-7f27-4b44-97b9-3c83530c818f",
+   "mediaType": "manga",
+   "seriesTitle": "サイコアイズ",
+   "displayTitle": "サイコアイズ（９）",
+   "episodeOrVolume": "9巻",
+   "numericNumber": 9,
+   "date": "2027-01-12",
+   "time": null,
+   "platformOrPublisher": "サンデーうぇぶりコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/deca0ffff5-7f27-4b44-97b9-3c83530c818f/"
+  },
+  {
+   "externalId": "bw_de37279225-83bb-46fe-a036-1cae18b59759",
+   "mediaType": "manga",
+   "seriesTitle": "ジャイアントお嬢様",
+   "displayTitle": "ジャイアントお嬢様（１５）",
+   "episodeOrVolume": "15巻",
+   "numericNumber": 15,
+   "date": "2027-01-12",
+   "time": null,
+   "platformOrPublisher": "サンデーうぇぶりコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de37279225-83bb-46fe-a036-1cae18b59759/"
   },
   {
    "externalId": "bw_de220e5bdf-09f3-4b0d-9cf6-5a0051682560",
@@ -128376,6 +128420,32 @@
    "sourceUrl": "https://bookwalker.jp/de38c00ef0-cbc8-456d-b8dd-b6be1aed280f/"
   },
   {
+   "externalId": "bw_dedbf37bcb-941a-47f4-b3c7-cc24f3ec8742",
+   "mediaType": "manga",
+   "seriesTitle": "なとりとしずは",
+   "displayTitle": "なとりとしずは（２）",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2027-01-12",
+   "time": null,
+   "platformOrPublisher": "サンデーうぇぶりコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dedbf37bcb-941a-47f4-b3c7-cc24f3ec8742/"
+  },
+  {
+   "externalId": "bw_de5b32e83e-b2fa-45b6-bf07-df4df0950b6d",
+   "mediaType": "manga",
+   "seriesTitle": "パワハラ限界勇者、魔王軍から好待遇でスカウトされる～勇者ランキング1位なのに手取りがゴミ過ぎて生活できません～＠comic",
+   "displayTitle": "パワハラ限界勇者、魔王軍から好待遇でスカウトされる～勇者ランキング1位なのに手取りがゴミ過ぎて生活できません～＠comic（９）",
+   "episodeOrVolume": "9巻",
+   "numericNumber": 9,
+   "date": "2027-01-12",
+   "time": null,
+   "platformOrPublisher": "マンガワンコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de5b32e83e-b2fa-45b6-bf07-df4df0950b6d/"
+  },
+  {
    "externalId": "bw_deba37ce21-9478-441c-90f6-de944faad543",
    "mediaType": "manga",
    "seriesTitle": "ひとごとごと",
@@ -128426,6 +128496,45 @@
    "platformOrPublisher": "アリアンローズコミックス",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de6fa9d76a-5c61-4f75-922e-6858ff1199ad/"
+  },
+  {
+   "externalId": "bw_ded31f22ac-bcb2-4118-81ce-ccd6ccaaee91",
+   "mediaType": "manga",
+   "seriesTitle": "ロードマギアの弟子",
+   "displayTitle": "ロードマギアの弟子（９）",
+   "episodeOrVolume": "9巻",
+   "numericNumber": 9,
+   "date": "2027-01-12",
+   "time": null,
+   "platformOrPublisher": "サンデーうぇぶりコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/ded31f22ac-bcb2-4118-81ce-ccd6ccaaee91/"
+  },
+  {
+   "externalId": "bw_def2ca283b-adb9-4e15-8d04-ebec01143129",
+   "mediaType": "manga",
+   "seriesTitle": "悪忍の頭領",
+   "displayTitle": "悪忍の頭領（１）",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2027-01-12",
+   "time": null,
+   "platformOrPublisher": "マンガワンコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/def2ca283b-adb9-4e15-8d04-ebec01143129/"
+  },
+  {
+   "externalId": "bw_de0b7ea5a9-d5b6-4b1a-8794-f34b7bcf9023",
+   "mediaType": "manga",
+   "seriesTitle": "俺は勉強がしたいだけなのに！",
+   "displayTitle": "俺は勉強がしたいだけなのに！（１）",
+   "episodeOrVolume": "1巻",
+   "numericNumber": 1,
+   "date": "2027-01-12",
+   "time": null,
+   "platformOrPublisher": "サンデーうぇぶりコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de0b7ea5a9-d5b6-4b1a-8794-f34b7bcf9023/"
   },
   {
    "externalId": "bw_de2b7d6cd0-8b8c-4c48-83d1-8fdefd491db0",
@@ -128571,6 +128680,19 @@
    "sourceUrl": "https://bookwalker.jp/def6bb9daf-0f5b-4f36-b78a-1549292265ef/"
   },
   {
+   "externalId": "bw_de45b0b799-66e7-431b-89b2-a7491f86825e",
+   "mediaType": "manga",
+   "seriesTitle": "全部救ってやる",
+   "displayTitle": "全部救ってやる（９）",
+   "episodeOrVolume": "9巻",
+   "numericNumber": 9,
+   "date": "2027-01-12",
+   "time": null,
+   "platformOrPublisher": "マンガワンコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de45b0b799-66e7-431b-89b2-a7491f86825e/"
+  },
+  {
    "externalId": "bw_de0301c97a-70e9-4959-b468-12cd6e5eaa33",
    "mediaType": "manga",
    "seriesTitle": "尊い5歳児たちが私に結婚相手を斡旋してきます～捨てられ令嬢の私に紹介されたのはなんと宰相補佐～",
@@ -128610,6 +128732,19 @@
    "sourceUrl": "https://bookwalker.jp/de355389b5-2ff5-4fa8-9542-b464fb961c8a/"
   },
   {
+   "externalId": "bw_de58a83474-65f9-4417-8bb2-3b8cb49d1cf5",
+   "mediaType": "manga",
+   "seriesTitle": "魔王都市＠comic",
+   "displayTitle": "魔王都市＠comic（４）",
+   "episodeOrVolume": "4巻",
+   "numericNumber": 4,
+   "date": "2027-01-12",
+   "time": null,
+   "platformOrPublisher": "マンガワンコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de58a83474-65f9-4417-8bb2-3b8cb49d1cf5/"
+  },
+  {
    "externalId": "bw_debf1ed436-0b4a-4ba8-94d7-f16413508ece",
    "mediaType": "manga",
    "seriesTitle": "明るいミライ",
@@ -128647,6 +128782,19 @@
    "platformOrPublisher": "ビームコミックス",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de383d4147-4760-4faa-bd70-f34fc5f809b7/"
+  },
+  {
+   "externalId": "bw_de6e3718d1-a57c-40e7-a75c-75c1b9cf4ccb",
+   "mediaType": "manga",
+   "seriesTitle": "恋喰少女",
+   "displayTitle": "恋喰少女（７）",
+   "episodeOrVolume": "7巻",
+   "numericNumber": 7,
+   "date": "2027-01-12",
+   "time": null,
+   "platformOrPublisher": "サンデーうぇぶりコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de6e3718d1-a57c-40e7-a75c-75c1b9cf4ccb/"
   },
   {
    "externalId": "bw_ded20c7c7a-8a2c-4a77-9f73-4e2578e6ef07",
@@ -129000,6 +129148,19 @@
    "sourceUrl": "https://bookwalker.jp/de434f3b76-6295-4794-94b8-6531277c563a/"
   },
   {
+   "externalId": "bw_deba108055-3bb6-4f7f-a0b8-b154cfee0ee1",
+   "mediaType": "manga",
+   "seriesTitle": "零れるよるに",
+   "displayTitle": "零れるよるに（８）",
+   "episodeOrVolume": "8巻",
+   "numericNumber": 8,
+   "date": "2027-01-13",
+   "time": null,
+   "platformOrPublisher": "Kiss",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/deba108055-3bb6-4f7f-a0b8-b154cfee0ee1/"
+  },
+  {
    "externalId": "kitsu_49221_start",
    "mediaType": "anime",
    "seriesTitle": "狼と香辛料 MERCHANT MEETS THE WISE WOLF 2期",
@@ -129180,6 +129341,19 @@
    "platformOrPublisher": "MANGAバル コミックス",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de2d626f9f-49b7-45d7-a87e-9f2325fd6d90/"
+  },
+  {
+   "externalId": "bw_de4b99c74f-0b74-4f5e-8736-b7c01d9d3497",
+   "mediaType": "manga",
+   "seriesTitle": "探鉱ドワーフめしをくう。",
+   "displayTitle": "探鉱ドワーフめしをくう。 ４（電子特典付き）",
+   "episodeOrVolume": "4巻",
+   "numericNumber": 4,
+   "date": "2027-01-14",
+   "time": null,
+   "platformOrPublisher": "――",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de4b99c74f-0b74-4f5e-8736-b7c01d9d3497/"
   },
   {
    "externalId": "bw_de58fdab40-662d-4b1b-b925-bf7e0daab955",
@@ -134174,6 +134348,19 @@
    "sourceUrl": "https://bookwalker.jp/dee51664af-78b1-48fa-baee-c8f355757eb4/"
   },
   {
+   "externalId": "bw_debecfc7a0-3158-4450-bee0-3e45de999579",
+   "mediaType": "manga",
+   "seriesTitle": "6股彼氏 至上最高の復讐を",
+   "displayTitle": "6股彼氏 至上最高の復讐を（８）",
+   "episodeOrVolume": "8巻",
+   "numericNumber": 8,
+   "date": "2027-01-28",
+   "time": null,
+   "platformOrPublisher": "――",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/debecfc7a0-3158-4450-bee0-3e45de999579/"
+  },
+  {
    "externalId": "bw_de781573c8-7a3b-46bb-ac1b-9cacca9e4031",
    "mediaType": "manga",
    "seriesTitle": "オオカミ王子の発情お世話係～甘咬み求愛からは逃げられない！？～",
@@ -134263,6 +134450,45 @@
    "platformOrPublisher": "バニラブ",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de7bbfb3af-d6e8-480f-b4af-43d77c402a7e/"
+  },
+  {
+   "externalId": "bw_de85e6816d-16d5-48f7-b2ff-a0c49d89bf1e",
+   "mediaType": "manga",
+   "seriesTitle": "正義なる狂犬の嫁になりました",
+   "displayTitle": "正義なる狂犬の嫁になりました（１３）",
+   "episodeOrVolume": "13巻",
+   "numericNumber": 13,
+   "date": "2027-01-28",
+   "time": null,
+   "platformOrPublisher": "――",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de85e6816d-16d5-48f7-b2ff-a0c49d89bf1e/"
+  },
+  {
+   "externalId": "bw_de37223733-241c-4110-a21b-51e3070e80a3",
+   "mediaType": "manga",
+   "seriesTitle": "野茨は霜を抱く",
+   "displayTitle": "野茨は霜を抱く（７）",
+   "episodeOrVolume": "7巻",
+   "numericNumber": 7,
+   "date": "2027-01-28",
+   "time": null,
+   "platformOrPublisher": "――",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de37223733-241c-4110-a21b-51e3070e80a3/"
+  },
+  {
+   "externalId": "bw_def2c9b823-b6d3-43fd-857d-e35f80078d74",
+   "mediaType": "manga",
+   "seriesTitle": "竜の尻尾を噛む二十日鼠",
+   "displayTitle": "竜の尻尾を噛む二十日鼠（９）",
+   "episodeOrVolume": "9巻",
+   "numericNumber": 9,
+   "date": "2027-01-28",
+   "time": null,
+   "platformOrPublisher": "――",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/def2c9b823-b6d3-43fd-857d-e35f80078d74/"
   },
   {
    "externalId": "bw_dece2eaacf-9ec0-4256-a525-2d18f0d8ee1d",
@@ -137942,6 +138168,19 @@
    "platformOrPublisher": "コミックcoral",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de746d38e1-e457-46b1-bab8-624e09516060/"
+  },
+  {
+   "externalId": "bgm_614640_ep11",
+   "mediaType": "anime",
+   "seriesTitle": "PSYREN -サイレン-",
+   "displayTitle": "PSYREN -サイレン-",
+   "episodeOrVolume": "第11話",
+   "numericNumber": 11,
+   "date": "2027-03-28",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/614640"
   },
   {
    "externalId": "bw_de75acf351-3bf5-4ed5-a9ce-49846ed738bd",
