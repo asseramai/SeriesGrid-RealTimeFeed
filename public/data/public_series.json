@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T20:43:30+09:00",
+ "updatedAt": "2026-12-30T08:25:11+09:00",
  "meta": {
   "ndlFetchedMonths": [
    "2025-12",
@@ -59723,7 +59723,9 @@
    "platformOrPublisher": "主婦と生活社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034893026",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034901898",
@@ -59737,7 +59739,9 @@
    "platformOrPublisher": "スターツ出版",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034901898",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034901780",
@@ -59751,7 +59755,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034901780",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034893004",
@@ -59765,7 +59771,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034893004",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034928564",
@@ -59779,7 +59787,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928564",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034901900",
@@ -59793,7 +59803,9 @@
    "platformOrPublisher": "スターツ出版",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034901900",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906798",
@@ -59807,7 +59819,9 @@
    "platformOrPublisher": "秋田書店",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906798",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034903933",
@@ -59821,7 +59835,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903933",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034918608",
@@ -59835,7 +59851,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918608",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906191",
@@ -59849,7 +59867,9 @@
    "platformOrPublisher": "竹書房",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906191",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034933915",
@@ -59863,7 +59883,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034933915",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034918876",
@@ -59877,7 +59899,9 @@
    "platformOrPublisher": "スターツ出版",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918876",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "kitsu_49746_latest",
@@ -59919,7 +59943,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918626",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034936767",
@@ -59933,21 +59959,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034936767",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034910721",
-   "mediaType": "manga",
-   "seriesTitle": "WIND BREAKER",
-   "displayTitle": "WIND BREAKER 27巻",
-   "episodeOrVolume": "27巻",
-   "numericNumber": 27,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "講談社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910721",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034881128",
@@ -59961,7 +59975,9 @@
    "platformOrPublisher": "リイド社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034881128",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034918817",
@@ -59975,21 +59991,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918817",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034928569",
-   "mediaType": "manga",
-   "seriesTitle": "アイドラトリィ",
-   "displayTitle": "アイドラトリィ 5巻",
-   "episodeOrVolume": "5巻",
-   "numericNumber": 5,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "講談社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928569",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034919030",
@@ -60003,21 +60007,9 @@
    "platformOrPublisher": "少年画報社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034919030",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034875899",
-   "mediaType": "manga",
-   "seriesTitle": "あおのたつき",
-   "displayTitle": "あおのたつき 20巻",
-   "episodeOrVolume": "20巻",
-   "numericNumber": 20,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "コアミックス",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034875899",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034908635",
@@ -60031,7 +60023,9 @@
    "platformOrPublisher": "SBクリエイティブ",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034908635",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906355",
@@ -60045,7 +60039,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906355",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034890978",
@@ -60059,7 +60055,9 @@
    "platformOrPublisher": "一迅社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034890978",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034903989",
@@ -60073,7 +60071,9 @@
    "platformOrPublisher": "集英社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903989",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034916193",
@@ -60087,7 +60087,9 @@
    "platformOrPublisher": "小学館",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034916193",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906604",
@@ -60101,21 +60103,9 @@
    "platformOrPublisher": "スクウェア・エニックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906604",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034934123",
-   "mediaType": "manga",
-   "seriesTitle": "あなた達それでも先生ですかっ!",
-   "displayTitle": "あなた達それでも先生ですかっ! 6巻",
-   "episodeOrVolume": "6巻",
-   "numericNumber": 6,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "集英社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934123",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034928568",
@@ -60129,7 +60119,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928568",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034939122",
@@ -60143,7 +60135,9 @@
    "platformOrPublisher": "幻冬舎コミックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034939122",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034903972",
@@ -60157,7 +60151,9 @@
    "platformOrPublisher": "集英社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903972",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034908661",
@@ -60171,21 +60167,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034908661",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034918627",
-   "mediaType": "manga",
-   "seriesTitle": "アラフォー賢者の異世界生活日記",
-   "displayTitle": "アラフォー賢者の異世界生活日記 9巻",
-   "episodeOrVolume": "9巻",
-   "numericNumber": 9,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "KADOKAWA",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918627",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906359",
@@ -60199,7 +60183,9 @@
    "platformOrPublisher": "イースト・プレス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906359",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910711",
@@ -60213,7 +60199,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910711",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034916183",
@@ -60227,7 +60215,9 @@
    "platformOrPublisher": "スクウェア・エニックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034916183",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034918810",
@@ -60241,7 +60231,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918810",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034903990",
@@ -60255,7 +60247,9 @@
    "platformOrPublisher": "集英社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903990",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034936749",
@@ -60269,7 +60263,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034936749",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034916175",
@@ -60283,7 +60279,9 @@
    "platformOrPublisher": "スクウェア・エニックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034916175",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034918609",
@@ -60297,7 +60295,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918609",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034916147",
@@ -60311,7 +60311,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034916147",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034897583",
@@ -60325,7 +60327,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034897583",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034879049",
@@ -60339,7 +60343,9 @@
    "platformOrPublisher": "竹書房",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034879049",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034943759",
@@ -60353,7 +60359,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034943759",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034870573",
@@ -60367,7 +60375,9 @@
    "platformOrPublisher": "一迅社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034870573",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906336",
@@ -60381,7 +60391,9 @@
    "platformOrPublisher": "SBクリエイティブ",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906336",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034934102",
@@ -60395,7 +60407,9 @@
    "platformOrPublisher": "集英社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934102",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034919036",
@@ -60409,7 +60423,9 @@
    "platformOrPublisher": "マッグガーデン",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034919036",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034895509",
@@ -60423,7 +60439,9 @@
    "platformOrPublisher": "オーバーラップ",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034895509",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034916207",
@@ -60437,7 +60455,9 @@
    "platformOrPublisher": "小学館",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034916207",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034928544",
@@ -60451,7 +60471,9 @@
    "platformOrPublisher": "竹書房",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928544",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034939386",
@@ -60465,7 +60487,9 @@
    "platformOrPublisher": "小学館",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034939386",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906802",
@@ -60479,7 +60503,9 @@
    "platformOrPublisher": "秋田書店",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906802",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034912649",
@@ -60493,21 +60519,9 @@
    "platformOrPublisher": "竹書房",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034912649",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034910743",
-   "mediaType": "manga",
-   "seriesTitle": "ウリッコ",
-   "displayTitle": "ウリッコ 4巻",
-   "episodeOrVolume": "4巻",
-   "numericNumber": 4,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "講談社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910743",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034916151",
@@ -60521,7 +60535,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034916151",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034943497",
@@ -60535,7 +60551,9 @@
    "platformOrPublisher": "双葉社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034943497",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034879086",
@@ -60549,21 +60567,9 @@
    "platformOrPublisher": "秋田書店",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034879086",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034906615",
-   "mediaType": "manga",
-   "seriesTitle": "エリスの聖杯",
-   "displayTitle": "エリスの聖杯 15巻",
-   "episodeOrVolume": "15巻",
-   "numericNumber": 15,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "スクウェア・エニックス",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906615",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034890961",
@@ -60577,7 +60583,9 @@
    "platformOrPublisher": "秋田書店",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034890961",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034933896",
@@ -60591,7 +60599,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034933896",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034873154",
@@ -60605,7 +60615,9 @@
    "platformOrPublisher": "オークラ出版",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034873154",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034886228",
@@ -60619,7 +60631,9 @@
    "platformOrPublisher": "ゴルフダイジェスト社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034886228",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034934051",
@@ -60633,7 +60647,9 @@
    "platformOrPublisher": "秋田書店",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934051",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034903992",
@@ -60647,7 +60663,9 @@
    "platformOrPublisher": "集英社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903992",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034928537",
@@ -60661,7 +60679,9 @@
    "platformOrPublisher": "竹書房",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928537",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906201",
@@ -60675,21 +60695,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906201",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034893170",
-   "mediaType": "manga",
-   "seriesTitle": "おそらくカノジョは俺の兄貴を狙ってる",
-   "displayTitle": "おそらくカノジョは俺の兄貴を狙ってる 3巻",
-   "episodeOrVolume": "3巻",
-   "numericNumber": 3,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "白泉社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034893170",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034903962",
@@ -60703,7 +60711,9 @@
    "platformOrPublisher": "集英社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903962",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034895531",
@@ -60717,7 +60727,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034895531",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034890945",
@@ -60731,7 +60743,9 @@
    "platformOrPublisher": "芳文社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034890945",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034939123",
@@ -60745,7 +60759,9 @@
    "platformOrPublisher": "幻冬舎コミックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034939123",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910615",
@@ -60759,7 +60775,9 @@
    "platformOrPublisher": "マガジンハウス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910615",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034918617",
@@ -60773,7 +60791,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918617",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906444",
@@ -60787,7 +60807,9 @@
    "platformOrPublisher": "双葉社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906444",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034919266",
@@ -60801,7 +60823,9 @@
    "platformOrPublisher": "秋田書店",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034919266",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034888344",
@@ -60815,7 +60839,9 @@
    "platformOrPublisher": "文響社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034888344",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034918877",
@@ -60829,7 +60855,9 @@
    "platformOrPublisher": "スターツ出版",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918877",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906595",
@@ -60843,7 +60871,9 @@
    "platformOrPublisher": "芳文社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906595",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910729",
@@ -60857,21 +60887,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910729",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034884003",
-   "mediaType": "manga",
-   "seriesTitle": "お衣装係の推し事浪漫@COMIC",
-   "displayTitle": "お衣装係の推し事浪漫@COMIC 1巻",
-   "episodeOrVolume": "1巻",
-   "numericNumber": 1,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "TOブックス",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034884003",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034893155",
@@ -60885,7 +60903,9 @@
    "platformOrPublisher": "日本文芸社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034893155",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034918653",
@@ -60899,21 +60919,9 @@
    "platformOrPublisher": "彗星社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918653",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034919021",
-   "mediaType": "manga",
-   "seriesTitle": "お嬢様、懺悔する。",
-   "displayTitle": "お嬢様、懺悔する。 3巻",
-   "episodeOrVolume": "3巻",
-   "numericNumber": 3,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "芳文社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034919021",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034913000",
@@ -60927,7 +60935,9 @@
    "platformOrPublisher": "小学館",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034913000",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034936779",
@@ -60941,7 +60951,9 @@
    "platformOrPublisher": "スクウェア・エニックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034936779",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034915859",
@@ -60955,7 +60967,9 @@
    "platformOrPublisher": "Jパブリッシング",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034915859",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034886168",
@@ -60969,7 +60983,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034886168",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910735",
@@ -60983,7 +60999,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910735",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034915875",
@@ -60997,7 +61015,9 @@
    "platformOrPublisher": "光文社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034915875",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034903880",
@@ -61011,7 +61031,9 @@
    "platformOrPublisher": "アース・スターエンターテイメント",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903880",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910563",
@@ -61025,49 +61047,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910563",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034928589",
-   "mediaType": "manga",
-   "seriesTitle": "カグライ",
-   "displayTitle": "カグライ 6巻",
-   "episodeOrVolume": "6巻",
-   "numericNumber": 6,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "小学館",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928589",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034903964",
-   "mediaType": "manga",
-   "seriesTitle": "カグラバチ",
-   "displayTitle": "カグラバチ 12巻",
-   "episodeOrVolume": "12巻",
-   "numericNumber": 12,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "集英社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903964",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034934103",
-   "mediaType": "manga",
-   "seriesTitle": "ガス灯野良犬探偵団",
-   "displayTitle": "ガス灯野良犬探偵団 12巻",
-   "episodeOrVolume": "12巻",
-   "numericNumber": 12,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "集英社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934103",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034903979",
@@ -61081,7 +61063,9 @@
    "platformOrPublisher": "集英社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903979",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034928563",
@@ -61095,7 +61079,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928563",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910747",
@@ -61109,7 +61095,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910747",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034908718",
@@ -61123,7 +61111,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034908718",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034903717",
@@ -61137,7 +61127,9 @@
    "platformOrPublisher": "アルファポリス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903717",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906805",
@@ -61151,7 +61143,9 @@
    "platformOrPublisher": "祥伝社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906805",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034908734",
@@ -61165,7 +61159,9 @@
    "platformOrPublisher": "フレックスコミックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034908734",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906801",
@@ -61179,7 +61175,9 @@
    "platformOrPublisher": "秋田書店",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906801",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034884005",
@@ -61193,7 +61191,9 @@
    "platformOrPublisher": "TOブックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034884005",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034884142",
@@ -61207,7 +61207,9 @@
    "platformOrPublisher": "少年画報社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034884142",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034939418",
@@ -61221,21 +61223,9 @@
    "platformOrPublisher": "集英社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034939418",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034906799",
-   "mediaType": "manga",
-   "seriesTitle": "きみは四葉のクローバー",
-   "displayTitle": "きみは四葉のクローバー 10巻",
-   "episodeOrVolume": "10巻",
-   "numericNumber": 10,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "秋田書店",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906799",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910624",
@@ -61249,7 +61239,9 @@
    "platformOrPublisher": "小学館",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910624",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034895841",
@@ -61263,7 +61255,9 @@
    "platformOrPublisher": "ホビージャパン",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034895841",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034948021",
@@ -61277,7 +61271,9 @@
    "platformOrPublisher": "ホビージャパン",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034948021",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034928311",
@@ -61291,7 +61287,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928311",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034928535",
@@ -61305,7 +61303,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928535",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034901786",
@@ -61319,7 +61319,9 @@
    "platformOrPublisher": "マイクロマガジン社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034901786",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034884290",
@@ -61333,7 +61335,9 @@
    "platformOrPublisher": "光文社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034884290",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910734",
@@ -61347,7 +61351,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910734",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034918660",
@@ -61361,7 +61367,9 @@
    "platformOrPublisher": "ドリコム",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918660",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034875858",
@@ -61375,7 +61383,9 @@
    "platformOrPublisher": "コアミックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034875858",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034893136",
@@ -61389,7 +61399,9 @@
    "platformOrPublisher": "徳間書店",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034893136",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034893000",
@@ -61403,7 +61415,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034893000",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906558",
@@ -61417,7 +61431,9 @@
    "platformOrPublisher": "竹書房",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906558",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034934019",
@@ -61431,7 +61447,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934019",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034934074",
@@ -61445,21 +61463,9 @@
    "platformOrPublisher": "双葉社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934074",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034934042",
-   "mediaType": "manga",
-   "seriesTitle": "クレイジーラン",
-   "displayTitle": "クレイジーラン 5巻",
-   "episodeOrVolume": "5巻",
-   "numericNumber": 5,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "小学館",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934042",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "kitsu_50154_latest",
@@ -61487,7 +61493,9 @@
    "platformOrPublisher": "秋田書店",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034879092",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910739",
@@ -61501,7 +61509,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910739",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034899878",
@@ -61515,7 +61525,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034899878",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034916185",
@@ -61529,7 +61541,9 @@
    "platformOrPublisher": "スクウェア・エニックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034916185",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034916217",
@@ -61543,49 +61557,9 @@
    "platformOrPublisher": "小学館",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034916217",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034934113",
-   "mediaType": "manga",
-   "seriesTitle": "ゴールデンエッグ",
-   "displayTitle": "ゴールデンエッグ 9巻",
-   "episodeOrVolume": "9巻",
-   "numericNumber": 9,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "集英社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934113",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034903947",
-   "mediaType": "manga",
-   "seriesTitle": "ゴールデンドロップ",
-   "displayTitle": "ゴールデンドロップ 15巻",
-   "episodeOrVolume": "15巻",
-   "numericNumber": 15,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "講談社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903947",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034903948",
-   "mediaType": "manga",
-   "seriesTitle": "ゴールデンマン",
-   "displayTitle": "ゴールデンマン 10巻",
-   "episodeOrVolume": "10巻",
-   "numericNumber": 10,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "講談社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903948",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034903946",
@@ -61599,7 +61573,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903946",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034939426",
@@ -61613,7 +61589,9 @@
    "platformOrPublisher": "集英社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034939426",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034934106",
@@ -61627,7 +61605,9 @@
    "platformOrPublisher": "集英社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934106",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034934076",
@@ -61641,7 +61621,9 @@
    "platformOrPublisher": "双葉社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934076",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034879094",
@@ -61655,7 +61637,9 @@
    "platformOrPublisher": "秋田書店",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034879094",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034916161",
@@ -61669,7 +61653,9 @@
    "platformOrPublisher": "芳文社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034916161",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034901826",
@@ -61683,7 +61669,9 @@
    "platformOrPublisher": "大誠社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034901826",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034915863",
@@ -61697,21 +61685,9 @@
    "platformOrPublisher": "オーバーラップ",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034915863",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034884000",
-   "mediaType": "manga",
-   "seriesTitle": "この世界の顔面偏差値が高すぎて目が痛い～突然始まる異世界溺愛生活～@COMIC",
-   "displayTitle": "この世界の顔面偏差値が高すぎて目が痛い～突然始まる異世界溺愛生活～@COMIC 1巻",
-   "episodeOrVolume": "1巻",
-   "numericNumber": 1,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "TOブックス",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034884000",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034893141",
@@ -61725,7 +61701,9 @@
    "platformOrPublisher": "徳間書店",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034893141",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034918854",
@@ -61739,7 +61717,9 @@
    "platformOrPublisher": "一二三書房",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918854",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034897658",
@@ -61753,7 +61733,9 @@
    "platformOrPublisher": "創藝社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034897658",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034903954",
@@ -61767,7 +61749,9 @@
    "platformOrPublisher": "リイド社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903954",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034939424",
@@ -61781,21 +61765,9 @@
    "platformOrPublisher": "集英社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034939424",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034938880",
-   "mediaType": "manga",
-   "seriesTitle": "これは二度目で最後の初恋",
-   "displayTitle": "これは二度目で最後の初恋 3巻",
-   "episodeOrVolume": "3巻",
-   "numericNumber": 3,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "MUGENUP",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034938880",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034918658",
@@ -61809,7 +61781,9 @@
    "platformOrPublisher": "ナンバーナイン",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918658",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034928301",
@@ -61823,7 +61797,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928301",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034928307",
@@ -61837,7 +61813,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928307",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034886171",
@@ -61851,7 +61829,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034886171",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034934084",
@@ -61865,21 +61845,9 @@
    "platformOrPublisher": "秋田書店",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934084",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034879085",
-   "mediaType": "manga",
-   "seriesTitle": "サキュバス&ヒットマン",
-   "displayTitle": "サキュバス&ヒットマン 14巻",
-   "episodeOrVolume": "14巻",
-   "numericNumber": 14,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "秋田書店",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034879085",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "kitsu_50519_latest",
@@ -61907,7 +61875,9 @@
    "platformOrPublisher": "スターツ出版",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918644",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034918645",
@@ -61921,7 +61891,9 @@
    "platformOrPublisher": "スターツ出版",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918645",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034936791",
@@ -61935,7 +61907,9 @@
    "platformOrPublisher": "白泉社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034936791",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034919283",
@@ -61949,7 +61923,9 @@
    "platformOrPublisher": "マッグガーデン",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034919283",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034908739",
@@ -61963,7 +61939,9 @@
    "platformOrPublisher": "フレックスコミックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034908739",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034897589",
@@ -61977,7 +61955,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034897589",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034928294",
@@ -61991,7 +61971,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928294",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034918812",
@@ -62005,7 +61987,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918812",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034892998",
@@ -62019,7 +62003,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034892998",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034886167",
@@ -62033,7 +62019,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034886167",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034893009",
@@ -62047,7 +62035,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034893009",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034890957",
@@ -62061,7 +62051,9 @@
    "platformOrPublisher": "秋田書店",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034890957",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034899874",
@@ -62075,7 +62067,9 @@
    "platformOrPublisher": "星海社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034899874",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034890960",
@@ -62089,7 +62083,9 @@
    "platformOrPublisher": "秋田書店",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034890960",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906807",
@@ -62103,7 +62099,9 @@
    "platformOrPublisher": "祥伝社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906807",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034908637",
@@ -62117,7 +62115,9 @@
    "platformOrPublisher": "SBクリエイティブ",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034908637",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034895866",
@@ -62131,7 +62131,9 @@
    "platformOrPublisher": "新書館",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034895866",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034916219",
@@ -62145,7 +62147,9 @@
    "platformOrPublisher": "小学館",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034916219",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034893034",
@@ -62159,7 +62163,9 @@
    "platformOrPublisher": "主婦と生活社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034893034",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034912729",
@@ -62173,7 +62179,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034912729",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910724",
@@ -62187,7 +62195,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910724",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034903877",
@@ -62201,7 +62211,9 @@
    "platformOrPublisher": "アース・スターエンターテイメント",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903877",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034918820",
@@ -62215,7 +62227,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918820",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906555",
@@ -62229,21 +62243,9 @@
    "platformOrPublisher": "竹書房",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906555",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034906618",
-   "mediaType": "manga",
-   "seriesTitle": "異世界で鍛冶神の力を得た俺、女神とスローライフはじめました。",
-   "displayTitle": "異世界で鍛冶神の力を得た俺、女神とスローライフはじめました。 2巻",
-   "episodeOrVolume": "2巻",
-   "numericNumber": 2,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "スクウェア・エニックス",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906618",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034933897",
@@ -62257,7 +62259,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034933897",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034897580",
@@ -62271,7 +62275,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034897580",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034897581",
@@ -62285,7 +62291,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034897581",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034903943",
@@ -62299,7 +62307,9 @@
    "platformOrPublisher": "竹書房",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903943",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034918826",
@@ -62313,7 +62323,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918826",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034903879",
@@ -62327,7 +62339,9 @@
    "platformOrPublisher": "アース・スターエンターテイメント",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903879",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034899879",
@@ -62341,7 +62355,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034899879",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034936761",
@@ -62355,7 +62371,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034936761",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034918821",
@@ -62369,7 +62387,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918821",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034919038",
@@ -62383,7 +62403,9 @@
    "platformOrPublisher": "マッグガーデン",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034919038",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034938881",
@@ -62397,7 +62419,9 @@
    "platformOrPublisher": "MUGENUP",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034938881",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906337",
@@ -62411,7 +62435,9 @@
    "platformOrPublisher": "SBクリエイティブ",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906337",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906601",
@@ -62425,7 +62451,9 @@
    "platformOrPublisher": "スクウェア・エニックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906601",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034919022",
@@ -62439,7 +62467,9 @@
    "platformOrPublisher": "芳文社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034919022",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906606",
@@ -62453,21 +62483,9 @@
    "platformOrPublisher": "スクウェア・エニックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906606",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034939421",
-   "mediaType": "manga",
-   "seriesTitle": "一条華緒は恋を知らない",
-   "displayTitle": "一条華緒は恋を知らない 3巻",
-   "episodeOrVolume": "3巻",
-   "numericNumber": 3,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "集英社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034939421",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034928298",
@@ -62481,7 +62499,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928298",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034893005",
@@ -62495,7 +62515,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034893005",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034918815",
@@ -62509,7 +62531,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918815",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034918663",
@@ -62523,7 +62547,9 @@
    "platformOrPublisher": "ドリコム",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918663",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910764",
@@ -62537,21 +62563,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910764",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034906347",
-   "mediaType": "manga",
-   "seriesTitle": "嘘つき陛下が私に執着する理由",
-   "displayTitle": "嘘つき陛下が私に執着する理由 6巻",
-   "episodeOrVolume": "6巻",
-   "numericNumber": 6,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "KADOKAWA",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906347",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034912997",
@@ -62565,21 +62579,9 @@
    "platformOrPublisher": "小学館",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034912997",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034939456",
-   "mediaType": "manga",
-   "seriesTitle": "影狩りアンコール",
-   "displayTitle": "影狩りアンコール 4巻",
-   "episodeOrVolume": "4巻",
-   "numericNumber": 4,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "リイド社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034939456",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034883907",
@@ -62593,21 +62595,9 @@
    "platformOrPublisher": "マイクロマガジン社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034883907",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034934089",
-   "mediaType": "manga",
-   "seriesTitle": "怨み屋本舗DIABLO",
-   "displayTitle": "怨み屋本舗DIABLO 16巻",
-   "episodeOrVolume": "16巻",
-   "numericNumber": 16,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "集英社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934089",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034915874",
@@ -62621,7 +62611,9 @@
    "platformOrPublisher": "光文社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034915874",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034934119",
@@ -62635,7 +62627,9 @@
    "platformOrPublisher": "集英社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934119",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910604",
@@ -62649,7 +62643,9 @@
    "platformOrPublisher": "アルファポリス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910604",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034890852",
@@ -62663,7 +62659,9 @@
    "platformOrPublisher": "一二三書房",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034890852",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034939451",
@@ -62677,7 +62675,9 @@
    "platformOrPublisher": "小学館",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034939451",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034928296",
@@ -62691,7 +62691,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928296",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034857995",
@@ -62705,7 +62707,9 @@
    "platformOrPublisher": "TOブックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034857995",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034921601",
@@ -62719,7 +62723,9 @@
    "platformOrPublisher": "双葉社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034921601",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034897590",
@@ -62733,7 +62739,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034897590",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906594",
@@ -62747,7 +62755,9 @@
    "platformOrPublisher": "芳文社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906594",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034934028",
@@ -62761,7 +62771,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934028",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034918656",
@@ -62775,7 +62787,9 @@
    "platformOrPublisher": "彗星社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918656",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034884240",
@@ -62789,35 +62803,9 @@
    "platformOrPublisher": "秋水社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034884240",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034918631",
-   "mediaType": "manga",
-   "seriesTitle": "俺だけレベルアップな件外伝",
-   "displayTitle": "俺だけレベルアップな件外伝 1巻",
-   "episodeOrVolume": "1巻",
-   "numericNumber": 1,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "KADOKAWA",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918631",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034934112",
-   "mediaType": "manga",
-   "seriesTitle": "俺だけ不遇スキルの異世界召喚叛逆記",
-   "displayTitle": "俺だけ不遇スキルの異世界召喚叛逆記 18巻",
-   "episodeOrVolume": "18巻",
-   "numericNumber": 18,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "集英社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934112",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034895527",
@@ -62831,21 +62819,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034895527",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034928554",
-   "mediaType": "manga",
-   "seriesTitle": "俺をダメにするユキちゃんせんせー",
-   "displayTitle": "俺をダメにするユキちゃんせんせー 3巻",
-   "episodeOrVolume": "3巻",
-   "numericNumber": 3,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "竹書房",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928554",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034928555",
@@ -62859,7 +62835,9 @@
    "platformOrPublisher": "竹書房",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928555",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034897591",
@@ -62873,21 +62851,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034897591",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034890954",
-   "mediaType": "manga",
-   "seriesTitle": "俺様王太子に拾われた崖っぷち令嬢、お飾り側妃になる…はずが溺愛されてます!?",
-   "displayTitle": "俺様王太子に拾われた崖っぷち令嬢、お飾り側妃になる…はずが溺愛されてます!? 4巻",
-   "episodeOrVolume": "4巻",
-   "numericNumber": 4,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "秋田書店",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034890954",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034884260",
@@ -62901,21 +62867,9 @@
    "platformOrPublisher": "秋水社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034884260",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034904008",
-   "mediaType": "manga",
-   "seriesTitle": "寡黙な将軍閣下様は魔力ゼロの嫁が好きすぎる",
-   "displayTitle": "寡黙な将軍閣下様は魔力ゼロの嫁が好きすぎる 1巻",
-   "episodeOrVolume": "1巻",
-   "numericNumber": 1,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "白泉社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034904008",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034904009",
@@ -62929,21 +62883,9 @@
    "platformOrPublisher": "白泉社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034904009",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034903674",
-   "mediaType": "manga",
-   "seriesTitle": "河童のパキチ",
-   "displayTitle": "河童のパキチ 1巻",
-   "episodeOrVolume": "1巻",
-   "numericNumber": 1,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "KADOKAWA",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903674",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034903675",
@@ -62957,21 +62899,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903675",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034912976",
-   "mediaType": "manga",
-   "seriesTitle": "花城院家の嫁取り",
-   "displayTitle": "花城院家の嫁取り 1巻",
-   "episodeOrVolume": "1巻",
-   "numericNumber": 1,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "小学館",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034912976",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034916215",
@@ -62985,7 +62915,9 @@
    "platformOrPublisher": "小学館",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034916215",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034903971",
@@ -62999,7 +62931,9 @@
    "platformOrPublisher": "集英社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903971",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910772",
@@ -63013,7 +62947,9 @@
    "platformOrPublisher": "新潮社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910772",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034918607",
@@ -63027,21 +62963,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918607",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034910694",
-   "mediaType": "manga",
-   "seriesTitle": "海運王の身代わり花嫁",
-   "displayTitle": "海運王の身代わり花嫁 1巻",
-   "episodeOrVolume": "1巻",
-   "numericNumber": 1,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "ハーパーコリンズ・ジャパン",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910694",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910695",
@@ -63055,7 +62979,9 @@
    "platformOrPublisher": "ハーパーコリンズ・ジャパン",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910695",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034936760",
@@ -63069,21 +62995,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034936760",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034884140",
-   "mediaType": "manga",
-   "seriesTitle": "株式会社神かくし",
-   "displayTitle": "株式会社神かくし 12巻",
-   "episodeOrVolume": "12巻",
-   "numericNumber": 12,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "少年画報社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034884140",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910607",
@@ -63097,21 +63011,9 @@
    "platformOrPublisher": "アルファポリス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910607",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034910608",
-   "mediaType": "manga",
-   "seriesTitle": "勘当貴族なオレのクズギフトが強すぎる!",
-   "displayTitle": "勘当貴族なオレのクズギフトが強すぎる! 4巻",
-   "episodeOrVolume": "4巻",
-   "numericNumber": 4,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "アルファポリス",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910608",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034934116",
@@ -63125,7 +63027,9 @@
    "platformOrPublisher": "集英社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934116",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034901824",
@@ -63139,7 +63043,9 @@
    "platformOrPublisher": "大誠社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034901824",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034919275",
@@ -63153,7 +63059,9 @@
    "platformOrPublisher": "秋田書店",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034919275",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034936643",
@@ -63167,7 +63075,9 @@
    "platformOrPublisher": "viviON viviON THOTH",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034936643",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034918811",
@@ -63181,7 +63091,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918811",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906775",
@@ -63195,7 +63107,9 @@
    "platformOrPublisher": "秋田書店",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906775",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034948033",
@@ -63209,7 +63123,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034948033",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034915860",
@@ -63223,21 +63139,9 @@
    "platformOrPublisher": "Jパブリッシング",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034915860",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034928541",
-   "mediaType": "manga",
-   "seriesTitle": "貴女へささげるサディスティック",
-   "displayTitle": "貴女へささげるサディスティック 2巻",
-   "episodeOrVolume": "2巻",
-   "numericNumber": 2,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "竹書房",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928541",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034928542",
@@ -63251,7 +63155,9 @@
    "platformOrPublisher": "竹書房",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928542",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910749",
@@ -63265,7 +63171,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910749",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034928550",
@@ -63279,7 +63187,9 @@
    "platformOrPublisher": "竹書房",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928550",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034899962",
@@ -63293,7 +63203,9 @@
    "platformOrPublisher": "双葉社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034899962",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034895528",
@@ -63307,7 +63219,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034895528",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034919024",
@@ -63321,7 +63235,9 @@
    "platformOrPublisher": "リイド社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034919024",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034893148",
@@ -63335,7 +63251,9 @@
    "platformOrPublisher": "一迅社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034893148",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034901899",
@@ -63349,7 +63267,9 @@
    "platformOrPublisher": "スターツ出版",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034901899",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034897620",
@@ -63363,7 +63283,9 @@
    "platformOrPublisher": "アルファポリス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034897620",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034886213",
@@ -63377,7 +63299,9 @@
    "platformOrPublisher": "アルファポリス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034886213",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034918824",
@@ -63391,7 +63315,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918824",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034893145",
@@ -63405,7 +63331,9 @@
    "platformOrPublisher": "一迅社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034893145",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034883999",
@@ -63419,7 +63347,9 @@
    "platformOrPublisher": "TOブックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034883999",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034936789",
@@ -63433,7 +63363,9 @@
    "platformOrPublisher": "白泉社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034936789",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910771",
@@ -63447,7 +63379,9 @@
    "platformOrPublisher": "新潮社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910771",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034934097",
@@ -63461,7 +63395,9 @@
    "platformOrPublisher": "集英社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934097",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034928538",
@@ -63475,7 +63411,9 @@
    "platformOrPublisher": "竹書房",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928538",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034934057",
@@ -63489,7 +63427,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934057",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034919037",
@@ -63503,7 +63443,9 @@
    "platformOrPublisher": "マッグガーデン",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034919037",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034878987",
@@ -63517,7 +63459,9 @@
    "platformOrPublisher": "かや書房",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034878987",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034895510",
@@ -63531,7 +63475,9 @@
    "platformOrPublisher": "オーバーラップ",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034895510",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034933895",
@@ -63545,7 +63491,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034933895",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034928295",
@@ -63559,7 +63507,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928295",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034934053",
@@ -63573,7 +63523,9 @@
    "platformOrPublisher": "秋田書店",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934053",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034897592",
@@ -63587,7 +63539,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034897592",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034939387",
@@ -63601,7 +63555,9 @@
    "platformOrPublisher": "小学館",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034939387",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034884250",
@@ -63615,7 +63571,9 @@
    "platformOrPublisher": "一迅社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034884250",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034912947",
@@ -63629,7 +63587,9 @@
    "platformOrPublisher": "マッグガーデン",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034912947",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034916162",
@@ -63643,7 +63603,9 @@
    "platformOrPublisher": "芳文社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034916162",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034886169",
@@ -63657,21 +63619,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034886169",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034934105",
-   "mediaType": "manga",
-   "seriesTitle": "君のことが大大大大大好きな100人の彼女",
-   "displayTitle": "君のことが大大大大大好きな100人の彼女 27巻",
-   "episodeOrVolume": "27巻",
-   "numericNumber": 27,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "集英社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934105",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910725",
@@ -63685,7 +63635,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910725",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034916150",
@@ -63699,21 +63651,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034916150",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034895842",
-   "mediaType": "manga",
-   "seriesTitle": "軍人婿さんと大根嫁さん",
-   "displayTitle": "軍人婿さんと大根嫁さん 10巻",
-   "episodeOrVolume": "10巻",
-   "numericNumber": 10,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "芳文社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034895842",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034936794",
@@ -63727,7 +63667,9 @@
    "platformOrPublisher": "白泉社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034936794",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910766",
@@ -63741,7 +63683,9 @@
    "platformOrPublisher": "新潮社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910766",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034873162",
@@ -63755,7 +63699,9 @@
    "platformOrPublisher": "日本文芸社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034873162",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906350",
@@ -63769,21 +63715,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906350",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034906348",
-   "mediaType": "manga",
-   "seriesTitle": "血契のアナスタシア",
-   "displayTitle": "血契のアナスタシア 3巻",
-   "episodeOrVolume": "3巻",
-   "numericNumber": 3,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "KADOKAWA",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906348",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034895847",
@@ -63797,7 +63731,9 @@
    "platformOrPublisher": "芳文社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034895847",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034916189",
@@ -63811,7 +63747,9 @@
    "platformOrPublisher": "小学館",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034916189",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034903978",
@@ -63825,7 +63763,9 @@
    "platformOrPublisher": "集英社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903978",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906210",
@@ -63839,7 +63779,9 @@
    "platformOrPublisher": "オーバーラップ",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906210",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034928570",
@@ -63853,7 +63795,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928570",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034884248",
@@ -63867,21 +63811,9 @@
    "platformOrPublisher": "一迅社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034884248",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034879090",
-   "mediaType": "manga",
-   "seriesTitle": "公道ウルフ",
-   "displayTitle": "公道ウルフ 21巻",
-   "episodeOrVolume": "21巻",
-   "numericNumber": 21,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "秋田書店",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034879090",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034919025",
@@ -63895,21 +63827,9 @@
    "platformOrPublisher": "リイド社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034919025",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034910775",
-   "mediaType": "manga",
-   "seriesTitle": "江戸前の旬",
-   "displayTitle": "江戸前の旬 134巻",
-   "episodeOrVolume": "134巻",
-   "numericNumber": 134,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "日本文芸社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910775",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034890955",
@@ -63923,7 +63843,9 @@
    "platformOrPublisher": "秋田書店",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034890955",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034879099",
@@ -63937,7 +63859,9 @@
    "platformOrPublisher": "一迅社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034879099",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034903881",
@@ -63951,7 +63875,9 @@
    "platformOrPublisher": "アース・スターエンターテイメント",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903881",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910549",
@@ -63965,7 +63891,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910549",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034943773",
@@ -63979,7 +63907,9 @@
    "platformOrPublisher": "スクウェア・エニックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034943773",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034893144",
@@ -63993,7 +63923,9 @@
    "platformOrPublisher": "一迅社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034893144",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034884239",
@@ -64007,7 +63939,9 @@
    "platformOrPublisher": "秋水社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034884239",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034912732",
@@ -64021,7 +63955,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034912732",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034912999",
@@ -64035,7 +63971,9 @@
    "platformOrPublisher": "小学館",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034912999",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034934045",
@@ -64049,7 +63987,9 @@
    "platformOrPublisher": "秋田書店",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934045",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034908737",
@@ -64063,7 +64003,9 @@
    "platformOrPublisher": "フレックスコミックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034908737",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034893033",
@@ -64077,7 +64019,9 @@
    "platformOrPublisher": "主婦と生活社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034893033",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034948034",
@@ -64091,7 +64035,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034948034",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034893030",
@@ -64105,7 +64051,9 @@
    "platformOrPublisher": "主婦と生活社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034893030",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034884258",
@@ -64119,7 +64067,9 @@
    "platformOrPublisher": "秋水社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034884258",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034883910",
@@ -64133,7 +64083,9 @@
    "platformOrPublisher": "マイクロマガジン社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034883910",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906164",
@@ -64147,7 +64099,9 @@
    "platformOrPublisher": "キルタイムコミュニケーション",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906164",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034884256",
@@ -64161,7 +64115,9 @@
    "platformOrPublisher": "秋水社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034884256",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034916179",
@@ -64175,7 +64131,9 @@
    "platformOrPublisher": "スクウェア・エニックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034916179",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906607",
@@ -64189,7 +64147,9 @@
    "platformOrPublisher": "スクウェア・エニックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906607",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034934037",
@@ -64203,7 +64163,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934037",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034948042",
@@ -64217,7 +64179,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034948042",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034886166",
@@ -64231,7 +64195,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034886166",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034939121",
@@ -64245,7 +64211,9 @@
    "platformOrPublisher": "幻冬舎コミックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034939121",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906536",
@@ -64259,7 +64227,9 @@
    "platformOrPublisher": "スクウェア・エニックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906536",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034916178",
@@ -64273,7 +64243,9 @@
    "platformOrPublisher": "スクウェア・エニックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034916178",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034890976",
@@ -64287,7 +64259,9 @@
    "platformOrPublisher": "一迅社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034890976",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034897514",
@@ -64301,7 +64275,9 @@
    "platformOrPublisher": "キルタイムコミュニケーション",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034897514",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034899876",
@@ -64315,7 +64291,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034899876",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910770",
@@ -64329,7 +64307,9 @@
    "platformOrPublisher": "新潮社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910770",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034893023",
@@ -64343,7 +64323,9 @@
    "platformOrPublisher": "ぶんか社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034893023",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034883908",
@@ -64357,7 +64339,9 @@
    "platformOrPublisher": "マイクロマガジン社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034883908",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034921599",
@@ -64371,7 +64355,9 @@
    "platformOrPublisher": "双葉社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034921599",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034893027",
@@ -64385,21 +64371,9 @@
    "platformOrPublisher": "主婦と生活社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034893027",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034910716",
-   "mediaType": "manga",
-   "seriesTitle": "殺し屋の営業術",
-   "displayTitle": "殺し屋の営業術 1巻",
-   "episodeOrVolume": "1巻",
-   "numericNumber": 1,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "講談社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910716",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906387",
@@ -64413,7 +64387,9 @@
    "platformOrPublisher": "一二三書房",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906387",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910560",
@@ -64427,7 +64403,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910560",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910773",
@@ -64441,7 +64419,9 @@
    "platformOrPublisher": "新潮社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910773",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034884257",
@@ -64455,7 +64435,9 @@
    "platformOrPublisher": "秋水社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034884257",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034934143",
@@ -64469,7 +64451,9 @@
    "platformOrPublisher": "小学館",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934143",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906771",
@@ -64483,7 +64467,9 @@
    "platformOrPublisher": "祥伝社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906771",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910573",
@@ -64497,7 +64483,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910573",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034899882",
@@ -64511,7 +64499,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034899882",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910690",
@@ -64525,7 +64515,9 @@
    "platformOrPublisher": "ハーパーコリンズ・ジャパン",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910690",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034943961",
@@ -64539,7 +64531,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034943961",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034912953",
@@ -64553,7 +64547,9 @@
    "platformOrPublisher": "双葉社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034912953",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034912955",
@@ -64567,7 +64563,9 @@
    "platformOrPublisher": "双葉社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034912955",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034912954",
@@ -64581,7 +64579,9 @@
    "platformOrPublisher": "双葉社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034912954",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034936790",
@@ -64595,7 +64595,9 @@
    "platformOrPublisher": "白泉社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034936790",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034908720",
@@ -64609,7 +64611,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034908720",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034918615",
@@ -64623,7 +64627,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034918615",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034928299",
@@ -64637,7 +64643,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928299",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034936778",
@@ -64651,7 +64659,9 @@
    "platformOrPublisher": "スクウェア・エニックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034936778",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034873150",
@@ -64665,7 +64675,9 @@
    "platformOrPublisher": "竹書房",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034873150",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034899880",
@@ -64679,49 +64691,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034899880",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034893007",
-   "mediaType": "manga",
-   "seriesTitle": "生き残った王女の笑顔の裏には",
-   "displayTitle": "生き残った王女の笑顔の裏には 2巻",
-   "episodeOrVolume": "2巻",
-   "numericNumber": 2,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "KADOKAWA",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034893007",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034939423",
-   "mediaType": "manga",
-   "seriesTitle": "青と春",
-   "displayTitle": "青と春 1巻",
-   "episodeOrVolume": "1巻",
-   "numericNumber": 1,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "集英社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034939423",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034928572",
-   "mediaType": "manga",
-   "seriesTitle": "青のミブロ-新選組編-",
-   "displayTitle": "青のミブロ-新選組編- 12巻",
-   "episodeOrVolume": "12巻",
-   "numericNumber": 12,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "講談社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928572",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034919277",
@@ -64735,7 +64707,9 @@
    "platformOrPublisher": "実業之日本社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034919277",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034912932",
@@ -64749,7 +64723,9 @@
    "platformOrPublisher": "小学館クリエイティブ",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034912932",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034915865",
@@ -64763,7 +64739,9 @@
    "platformOrPublisher": "オーバーラップ",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034915865",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034916037",
@@ -64777,7 +64755,9 @@
    "platformOrPublisher": "フロンティアワークス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034916037",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034893163",
@@ -64791,7 +64771,9 @@
    "platformOrPublisher": "少年画報社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034893163",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034893164",
@@ -64805,7 +64787,9 @@
    "platformOrPublisher": "少年画報社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034893164",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034903977",
@@ -64819,7 +64803,9 @@
    "platformOrPublisher": "集英社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903977",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034908736",
@@ -64833,7 +64819,9 @@
    "platformOrPublisher": "フレックスコミックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034908736",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906592",
@@ -64847,7 +64835,9 @@
    "platformOrPublisher": "芳文社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906592",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034919309",
@@ -64861,7 +64851,9 @@
    "platformOrPublisher": "ヒーローズ",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034919309",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034897584",
@@ -64875,7 +64867,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034897584",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034936793",
@@ -64889,7 +64883,9 @@
    "platformOrPublisher": "白泉社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034936793",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034936776",
@@ -64903,7 +64899,9 @@
    "platformOrPublisher": "スクウェア・エニックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034936776",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910575",
@@ -64917,7 +64915,9 @@
    "platformOrPublisher": "KADOKAWA",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910575",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910748",
@@ -64931,7 +64931,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910748",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034919020",
@@ -64945,7 +64947,9 @@
    "platformOrPublisher": "芳文社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034919020",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034895845",
@@ -64959,7 +64963,9 @@
    "platformOrPublisher": "芳文社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034895845",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034928588",
@@ -64973,7 +64979,9 @@
    "platformOrPublisher": "小学館",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034928588",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034866203",
@@ -64987,7 +64995,9 @@
    "platformOrPublisher": "ぶんか社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034866203",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034936777",
@@ -65001,7 +65011,9 @@
    "platformOrPublisher": "スクウェア・エニックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034936777",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034893198",
@@ -65015,7 +65027,9 @@
    "platformOrPublisher": "小学館",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034893198",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034866204",
@@ -65029,7 +65043,9 @@
    "platformOrPublisher": "ぶんか社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034866204",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034883865",
@@ -65043,7 +65059,9 @@
    "platformOrPublisher": "一迅社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034883865",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034903876",
@@ -65057,7 +65075,9 @@
    "platformOrPublisher": "アース・スターエンターテイメント",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034903876",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034912933",
@@ -65071,7 +65091,9 @@
    "platformOrPublisher": "小学館クリエイティブ",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034912933",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906439",
@@ -65085,7 +65107,9 @@
    "platformOrPublisher": "双葉社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906439",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034897574",
@@ -65099,7 +65123,9 @@
    "platformOrPublisher": "ブシロードワークス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034897574",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034906557",
@@ -65113,7 +65139,9 @@
    "platformOrPublisher": "竹書房",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034906557",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910613",
@@ -65127,7 +65155,9 @@
    "platformOrPublisher": "アルファポリス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910613",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034899964",
@@ -65141,21 +65171,9 @@
    "platformOrPublisher": "双葉社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034899964",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034934101",
-   "mediaType": "manga",
-   "seriesTitle": "裏切られたSランク冒険者の俺は、愛する奴隷の彼女らと共に奴隷だけのハーレムギルドを作る",
-   "displayTitle": "裏切られたSランク冒険者の俺は、愛する奴隷の彼女らと共に奴隷だけのハーレムギルドを作る 15巻",
-   "episodeOrVolume": "15巻",
-   "numericNumber": 15,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "集英社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034934101",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034919285",
@@ -65169,7 +65187,9 @@
    "platformOrPublisher": "マッグガーデン",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034919285",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034916141",
@@ -65183,7 +65203,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034916141",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034910712",
@@ -65197,7 +65219,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034910712",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034916176",
@@ -65211,7 +65235,9 @@
    "platformOrPublisher": "スクウェア・エニックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034916176",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034919267",
@@ -65225,7 +65251,9 @@
    "platformOrPublisher": "秋田書店",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034919267",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034884237",
@@ -65239,7 +65267,9 @@
    "platformOrPublisher": "祥伝社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034884237",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034912946",
@@ -65253,21 +65283,9 @@
    "platformOrPublisher": "マッグガーデン",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034912946",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034912912",
-   "mediaType": "manga",
-   "seriesTitle": "拗らせ御曹司は懐かない",
-   "displayTitle": "拗らせ御曹司は懐かない 1巻",
-   "episodeOrVolume": "1巻",
-   "numericNumber": 1,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "小学館",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034912912",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034901825",
@@ -65281,7 +65299,9 @@
    "platformOrPublisher": "大誠社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034901825",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034908662",
@@ -65295,7 +65315,9 @@
    "platformOrPublisher": "講談社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034908662",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034895506",
@@ -65309,21 +65331,9 @@
    "platformOrPublisher": "オーバーラップ",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034895506",
-   "datePrecision": "month"
-  },
-  {
-   "externalId": "ndl_034919288",
-   "mediaType": "manga",
-   "seriesTitle": "綺麗な君に殺されたい。",
-   "displayTitle": "綺麗な君に殺されたい。 3巻",
-   "episodeOrVolume": "3巻",
-   "numericNumber": 3,
-   "date": "2026-09-30",
-   "time": null,
-   "platformOrPublisher": "一迅社",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034919288",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "ndl_034919289",
@@ -65337,7 +65347,9 @@
    "platformOrPublisher": "一迅社",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034919289",
-   "datePrecision": "month"
+   "datePrecision": "month",
+   "retainUntil": "2027-09-30",
+   "latestMarker": true
   },
   {
    "externalId": "bgm_622288_ep1",
@@ -119206,7 +119218,7 @@
    "externalId": "bgm_544378_ep12",
    "mediaType": "anime",
    "seriesTitle": "Battle Spirits [Re] 絶界の空",
-   "displayTitle": "Battle Spirits [Re] 絶界の空",
+   "displayTitle": "Battle Spirits [Re] 絶界の空 第12話「THE LONG GOODBYE」",
    "episodeOrVolume": "第12話",
    "numericNumber": 12,
    "date": "2026-12-29",
@@ -127509,6 +127521,19 @@
    "platformOrPublisher": "noicomi",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de902037c3-9d8c-492f-afea-d68aba4364b7/"
+  },
+  {
+   "externalId": "bw_dea54e24bd-45bd-40d8-9485-d9755be6ba49",
+   "mediaType": "manga",
+   "seriesTitle": "DUEL（合冊版）",
+   "displayTitle": "DUEL（合冊版）4",
+   "episodeOrVolume": "4巻",
+   "numericNumber": 4,
+   "date": "2027-01-09",
+   "time": null,
+   "platformOrPublisher": "ヤング宣言",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dea54e24bd-45bd-40d8-9485-d9755be6ba49/"
   },
   {
    "externalId": "kitsu_50772_start",
