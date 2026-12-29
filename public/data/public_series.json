@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T08:30:40+09:00",
+ "updatedAt": "2026-12-29T13:59:23+09:00",
  "meta": {
   "ndlFetchedMonths": [
    "2025-12",
@@ -119214,6 +119214,20 @@
    "platformOrPublisher": null,
    "seasonTag": "2026年秋",
    "sourceUrl": "https://bgm.tv/subject/544378"
+  },
+  {
+   "externalId": "kitsu_51158_latest",
+   "mediaType": "anime",
+   "seriesTitle": "Da Li Si Rizhi 3rd Season",
+   "displayTitle": "Da Li Si Rizhi 3rd Season 第16話",
+   "episodeOrVolume": "第16話",
+   "numericNumber": 16,
+   "date": "2026-12-29",
+   "time": null,
+   "platformOrPublisher": "配信",
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://kitsu.io/anime/da-li-si-rizhi-3rd-season",
+   "retainUntil": "2027-07-27"
   },
   {
    "externalId": "bgm_505550_ep12",
