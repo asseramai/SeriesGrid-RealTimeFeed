@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T12:41:50+09:00",
+ "updatedAt": "2026-12-30T20:38:17+09:00",
  "meta": {
   "ndlFetchedMonths": [
    "2025-12",
@@ -127860,6 +127860,19 @@
    "platformOrPublisher": "株式会社jig.jp",
    "seasonTag": "2027年冬",
    "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000069.000070695.html"
+  },
+  {
+   "externalId": "bgm_646586_ep14",
+   "mediaType": "anime",
+   "seriesTitle": "ぷにるんず ぷに４",
+   "displayTitle": "ぷにるんず ぷに４ 第14話「らぶるん オーディションするん♪」",
+   "episodeOrVolume": "第14話",
+   "numericNumber": 14,
+   "date": "2027-01-10",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2026年秋",
+   "sourceUrl": "https://bgm.tv/subject/646586"
   },
   {
    "externalId": "kitsu_51232_start",
