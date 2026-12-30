@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T08:25:11+09:00",
+ "updatedAt": "2026-12-30T12:41:50+09:00",
  "meta": {
   "ndlFetchedMonths": [
    "2025-12",
@@ -119385,17 +119385,18 @@
    "sourceUrl": "https://bookwalker.jp/dedcb310b8-1988-4ae3-bd91-dd671ac2e60f/"
   },
   {
-   "externalId": "bgm_393010_ep13",
+   "externalId": "kitsu_46275_latest",
    "mediaType": "anime",
-   "seriesTitle": "探偵はもう、死んでいる。 Season 2",
-   "displayTitle": "探偵はもう、死んでいる。 Season 2 第13話「それが私の「生きる」」",
+   "seriesTitle": "探偵はもう、死んでいる。Season2",
+   "displayTitle": "探偵はもう、死んでいる。Season2 第13話",
    "episodeOrVolume": "第13話",
    "numericNumber": 13,
    "date": "2026-12-30",
    "time": null,
-   "platformOrPublisher": null,
+   "platformOrPublisher": "TV",
    "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/393010"
+   "sourceUrl": "https://kitsu.io/anime/tantei-wa-mou-shindeiru-season-2",
+   "retainUntil": "2027-07-28"
   },
   {
    "externalId": "bw_ded2ab0227-e616-468d-a047-aed79d103fb9",
