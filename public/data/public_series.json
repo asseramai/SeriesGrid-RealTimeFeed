@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T20:38:17+09:00",
+ "updatedAt": "2026-12-31T08:26:52+09:00",
  "meta": {
   "ndlFetchedMonths": [
    "2025-12",
@@ -29762,22 +29762,6 @@
    "latestMarker": true
   },
   {
-   "externalId": "ndl_034697253",
-   "mediaType": "manga",
-   "seriesTitle": "終の花嫁",
-   "displayTitle": "終の花嫁 3巻",
-   "episodeOrVolume": "3巻",
-   "numericNumber": 3,
-   "date": "2026-05-31",
-   "time": null,
-   "platformOrPublisher": "小学館",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034697253",
-   "datePrecision": "month",
-   "retainUntil": "2027-05-31",
-   "latestMarker": true
-  },
-  {
    "externalId": "ndl_034686914",
    "mediaType": "manga",
    "seriesTitle": "終わりのセラフ",
@@ -34031,22 +34015,6 @@
    "platformOrPublisher": "スクウェア・エニックス",
    "seasonTag": null,
    "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034781068",
-   "datePrecision": "month",
-   "retainUntil": "2027-06-30",
-   "latestMarker": true
-  },
-  {
-   "externalId": "ndl_034753329",
-   "mediaType": "manga",
-   "seriesTitle": "スパダリ王子様の狂い愛",
-   "displayTitle": "スパダリ王子様の狂い愛 1巻",
-   "episodeOrVolume": "1巻",
-   "numericNumber": 1,
-   "date": "2026-06-30",
-   "time": null,
-   "platformOrPublisher": "小学館",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034753329",
    "datePrecision": "month",
    "retainUntil": "2027-06-30",
    "latestMarker": true
@@ -54188,22 +54156,6 @@
    "latestMarker": true
   },
   {
-   "externalId": "ndl_034860493",
-   "mediaType": "manga",
-   "seriesTitle": "偽りの錬金術妃は後宮の闇を解く",
-   "displayTitle": "偽りの錬金術妃は後宮の闇を解く 1巻",
-   "episodeOrVolume": "1巻",
-   "numericNumber": 1,
-   "date": "2026-08-31",
-   "time": null,
-   "platformOrPublisher": "小学館",
-   "seasonTag": null,
-   "sourceUrl": "https://ndlsearch.ndl.go.jp/books/R100000002-I034860493",
-   "datePrecision": "month",
-   "retainUntil": "2027-08-31",
-   "latestMarker": true
-  },
-  {
    "externalId": "ndl_034822410",
    "mediaType": "manga",
    "seriesTitle": "義家族に執着されています",
@@ -65350,136 +65302,6 @@
    "datePrecision": "month",
    "retainUntil": "2027-09-30",
    "latestMarker": true
-  },
-  {
-   "externalId": "bgm_622288_ep1",
-   "mediaType": "anime",
-   "seriesTitle": "FX戦士くるみちゃん",
-   "displayTitle": "FX戦士くるみちゃん 第1話「FXって、なぁに？」",
-   "episodeOrVolume": "第1話",
-   "numericNumber": 1,
-   "date": "2026-10-01",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/622288"
-  },
-  {
-   "externalId": "bgm_704737_ep1",
-   "mediaType": "anime",
-   "seriesTitle": "シルバニアファミリー フレアのカラフル・エブリデイ",
-   "displayTitle": "シルバニアファミリー フレアのカラフル・エブリデイ 第1話「おいでよ！ビスケットクマファミリーのおうち」",
-   "episodeOrVolume": "第1話",
-   "numericNumber": 1,
-   "date": "2026-10-01",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/704737"
-  },
-  {
-   "externalId": "bgm_700127_ep1",
-   "mediaType": "anime",
-   "seriesTitle": "ちょこっとヤバシティ",
-   "displayTitle": "ちょこっとヤバシティ 第1話「ヤバい市長がまじめな街」",
-   "episodeOrVolume": "第1話",
-   "numericNumber": 1,
-   "date": "2026-10-01",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/700127"
-  },
-  {
-   "externalId": "bgm_705980_ep1",
-   "mediaType": "anime",
-   "seriesTitle": "熊出没之神奇宝物2",
-   "displayTitle": "熊出没之神奇宝物2",
-   "episodeOrVolume": "第1話",
-   "numericNumber": 1,
-   "date": "2026-10-01",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/705980"
-  },
-  {
-   "externalId": "bgm_705980_ep2",
-   "mediaType": "anime",
-   "seriesTitle": "熊出没之神奇宝物2",
-   "displayTitle": "熊出没之神奇宝物2",
-   "episodeOrVolume": "第2話",
-   "numericNumber": 2,
-   "date": "2026-10-01",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/705980"
-  },
-  {
-   "externalId": "bgm_705980_ep3",
-   "mediaType": "anime",
-   "seriesTitle": "熊出没之神奇宝物2",
-   "displayTitle": "熊出没之神奇宝物2",
-   "episodeOrVolume": "第3話",
-   "numericNumber": 3,
-   "date": "2026-10-01",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/705980"
-  },
-  {
-   "externalId": "bgm_705980_ep4",
-   "mediaType": "anime",
-   "seriesTitle": "熊出没之神奇宝物2",
-   "displayTitle": "熊出没之神奇宝物2",
-   "episodeOrVolume": "第4話",
-   "numericNumber": 4,
-   "date": "2026-10-01",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/705980"
-  },
-  {
-   "externalId": "bgm_705980_ep5",
-   "mediaType": "anime",
-   "seriesTitle": "熊出没之神奇宝物2",
-   "displayTitle": "熊出没之神奇宝物2",
-   "episodeOrVolume": "第5話",
-   "numericNumber": 5,
-   "date": "2026-10-01",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/705980"
-  },
-  {
-   "externalId": "bgm_705980_ep6",
-   "mediaType": "anime",
-   "seriesTitle": "熊出没之神奇宝物2",
-   "displayTitle": "熊出没之神奇宝物2",
-   "episodeOrVolume": "第6話",
-   "numericNumber": 6,
-   "date": "2026-10-01",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/705980"
-  },
-  {
-   "externalId": "bgm_665390_ep1",
-   "mediaType": "anime",
-   "seriesTitle": "氷の城壁 第2期",
-   "displayTitle": "氷の城壁 第2期 第1話「曇雨天」",
-   "episodeOrVolume": "第1話",
-   "numericNumber": 1,
-   "date": "2026-10-01",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/665390"
   },
   {
    "externalId": "bgm_698981_ep1",
@@ -124677,6 +124499,19 @@
    "sourceUrl": "https://bookwalker.jp/de89476f36-9e07-417e-ba45-58d4d5ad6ae8/"
   },
   {
+   "externalId": "bw_de39878e20-906c-4416-9b78-aafad0d11880",
+   "mediaType": "manga",
+   "seriesTitle": "血と乳と月",
+   "displayTitle": "血と乳と月",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-01-07",
+   "time": null,
+   "platformOrPublisher": "コンパスコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de39878e20-906c-4416-9b78-aafad0d11880/"
+  },
+  {
    "externalId": "bw_de4a46dd0b-ad34-43a5-b97f-d26f7d497a12",
    "mediaType": "manga",
    "seriesTitle": "御門くん、今日もビジュがいいですね",
@@ -124937,6 +124772,19 @@
    "sourceUrl": "https://bookwalker.jp/ded1009345-5025-4608-8b34-175ae7a5d44a/"
   },
   {
+   "externalId": "bw_dea00627f7-3d79-42a2-b0fa-0ed15b68b648",
+   "mediaType": "manga",
+   "seriesTitle": "土喰いとガマの穂",
+   "displayTitle": "土喰いとガマの穂",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-01-07",
+   "time": null,
+   "platformOrPublisher": "コンパスコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dea00627f7-3d79-42a2-b0fa-0ed15b68b648/"
+  },
+  {
    "externalId": "bw_de85948d4b-074e-4496-817c-112655b93ad9",
    "mediaType": "manga",
    "seriesTitle": "桃源暗鬼",
@@ -125195,6 +125043,19 @@
    "platformOrPublisher": "ゼノンコミックス",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/deed4e645e-d7c7-414c-a58b-ebda8b29461f/"
+  },
+  {
+   "externalId": "bw_def8fe2dc9-8fdc-4100-9782-03e98f6c2fb5",
+   "mediaType": "manga",
+   "seriesTitle": "妹なのに氷属性のお義兄様からなぜか溺愛されています（合本版）",
+   "displayTitle": "妹なのに氷属性のお義兄様からなぜか溺愛されています（合本版）3",
+   "episodeOrVolume": "3巻",
+   "numericNumber": 3,
+   "date": "2027-01-07",
+   "time": null,
+   "platformOrPublisher": "エンジェライトコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/def8fe2dc9-8fdc-4100-9782-03e98f6c2fb5/"
   },
   {
    "externalId": "bw_dee86d4d8a-43ab-4020-9a6f-cd1f466d7602",
@@ -125689,6 +125550,19 @@
    "platformOrPublisher": "ザクロマニカ",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/debc5620d5-a7fa-435d-9cb6-363611e2220c/"
+  },
+  {
+   "externalId": "bw_defc948f96-aaa4-4120-bc06-20fac37ebf65",
+   "mediaType": "manga",
+   "seriesTitle": "スパダリ王子様の狂い愛",
+   "displayTitle": "スパダリ王子様の狂い愛（３）",
+   "episodeOrVolume": "3巻",
+   "numericNumber": 3,
+   "date": "2027-01-08",
+   "time": null,
+   "platformOrPublisher": "異世界フラワーコミックス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/defc948f96-aaa4-4120-bc06-20fac37ebf65/"
   },
   {
    "externalId": "bw_de5703c862-f23d-4d6b-94b3-17338ac695aa",
@@ -126406,6 +126280,19 @@
    "sourceUrl": "https://bookwalker.jp/de3ed45578-802a-453a-bbc8-abe7bd803d04/"
   },
   {
+   "externalId": "bw_de8520e7ce-0df5-4db2-88e6-018a0794e824",
+   "mediaType": "manga",
+   "seriesTitle": "偽りの錬金術妃は後宮の闇を解く",
+   "displayTitle": "偽りの錬金術妃は後宮の闇を解く（２）",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2027-01-08",
+   "time": null,
+   "platformOrPublisher": "やわらかスピリッツ女子部",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de8520e7ce-0df5-4db2-88e6-018a0794e824/"
+  },
+  {
    "externalId": "bw_dee7cdb2e8-6e2d-4709-b339-077cc205605e",
    "mediaType": "manga",
    "seriesTitle": "偽聖女の妹にすべてを奪われた私が本当の聖女でした",
@@ -126575,6 +126462,19 @@
    "sourceUrl": "https://bookwalker.jp/de2e264870-7a78-4e2d-958a-3b18d1b6eb88/"
   },
   {
+   "externalId": "bw_de0c5640d4-ab1f-4770-a349-84d3966d757c",
+   "mediaType": "manga",
+   "seriesTitle": "皇弟殿下の薬湯妃～初恋の人との駆け落ち先は後宮でした～",
+   "displayTitle": "皇弟殿下の薬湯妃～初恋の人との駆け落ち先は後宮でした～（４）",
+   "episodeOrVolume": "4巻",
+   "numericNumber": 4,
+   "date": "2027-01-08",
+   "time": null,
+   "platformOrPublisher": "やわらかスピリッツ女子部",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de0c5640d4-ab1f-4770-a349-84d3966d757c/"
+  },
+  {
    "externalId": "bw_de2b869ead-f161-4170-a63f-23a52f116681",
    "mediaType": "manga",
    "seriesTitle": "高見くん、結婚を前提に付き合わないでください。",
@@ -126729,6 +126629,19 @@
    "platformOrPublisher": "恋するソワレ",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/defa585e40-7233-4a76-886d-59d20ab68178/"
+  },
+  {
+   "externalId": "bw_dea7690328-6431-4bf5-85da-a19024ab1d73",
+   "mediaType": "manga",
+   "seriesTitle": "終の花嫁",
+   "displayTitle": "終の花嫁（４）",
+   "episodeOrVolume": "4巻",
+   "numericNumber": 4,
+   "date": "2027-01-08",
+   "time": null,
+   "platformOrPublisher": "フラワーコミックススペシャル",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/dea7690328-6431-4bf5-85da-a19024ab1d73/"
   },
   {
    "externalId": "bw_de510856a3-5be3-4ada-8306-b561e9aa3777",
@@ -126963,6 +126876,19 @@
    "platformOrPublisher": "トレモア・ロマンス",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/defcdf5c8c-71db-4da7-952b-1e6162563ae4/"
+  },
+  {
+   "externalId": "bw_de8262de94-b4ac-4e15-84c5-016175434600",
+   "mediaType": "manga",
+   "seriesTitle": "大阪マダム、後宮妃になる！",
+   "displayTitle": "大阪マダム、後宮妃になる！（１６）",
+   "episodeOrVolume": "16巻",
+   "numericNumber": 16,
+   "date": "2027-01-08",
+   "time": null,
+   "platformOrPublisher": "やわらかスピリッツ女子部",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de8262de94-b4ac-4e15-84c5-016175434600/"
   },
   {
    "externalId": "bw_de57f298e8-b412-41b4-9df0-c1446a01fc82",
@@ -127654,6 +127580,19 @@
    "sourceUrl": "https://bookwalker.jp/deeed56a28-3b11-4221-a7a1-38f5ab09b0c1/"
   },
   {
+   "externalId": "kitsu_51227_start",
+   "mediaType": "anime",
+   "seriesTitle": "ムルシエラゴ",
+   "displayTitle": "ムルシエラゴ",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-01-09",
+   "time": null,
+   "platformOrPublisher": "TV",
+   "seasonTag": "2027年冬",
+   "sourceUrl": "https://kitsu.io/anime/murcielago"
+  },
+  {
    "externalId": "bw_de62f87294-b652-4601-8779-1db1d802ff05",
    "mediaType": "manga",
    "seriesTitle": "陰キャオブザデッド",
@@ -127704,6 +127643,19 @@
    "platformOrPublisher": "コミックアザルド",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de1eeba7f0-c3a7-46ea-9ab8-4246abf3163b/"
+  },
+  {
+   "externalId": "kitsu_51071_start",
+   "mediaType": "anime",
+   "seriesTitle": "猫と竜 第2期",
+   "displayTitle": "猫と竜 第2期",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-01-09",
+   "time": null,
+   "platformOrPublisher": "TV",
+   "seasonTag": "2027年冬",
+   "sourceUrl": "https://kitsu.io/anime/neko-to-ryuu-2nd-season"
   },
   {
    "externalId": "bgm_899_ep1226",
@@ -138730,19 +138682,6 @@
    "sourceUrl": "https://kitsu.io/anime/futsutsuka-na-akujo-de-wa-gozaimasu-ga-suuguu-chouso-torikae-den-part-2"
   },
   {
-   "externalId": "kitsu_51227_start",
-   "mediaType": "anime",
-   "seriesTitle": "ムルシエラゴ",
-   "displayTitle": "ムルシエラゴ",
-   "episodeOrVolume": null,
-   "numericNumber": null,
-   "date": null,
-   "time": null,
-   "platformOrPublisher": "TV",
-   "seasonTag": "2027年",
-   "sourceUrl": "https://kitsu.io/anime/murcielago"
-  },
-  {
    "externalId": "kitsu_50644_start",
    "mediaType": "anime",
    "seriesTitle": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ",
@@ -139040,19 +138979,6 @@
    "platformOrPublisher": "ABEMA",
    "seasonTag": "2027年冬",
    "sourceUrl": "https://prtimes.jp/main/html/rd/p/000004489.000064643.html"
-  },
-  {
-   "externalId": "kitsu_51071_start",
-   "mediaType": "anime",
-   "seriesTitle": "猫と竜 第2期",
-   "displayTitle": "猫と竜 第2期",
-   "episodeOrVolume": null,
-   "numericNumber": null,
-   "date": null,
-   "time": null,
-   "platformOrPublisher": "TV",
-   "seasonTag": "2027年冬",
-   "sourceUrl": "https://kitsu.io/anime/neko-to-ryuu-2nd-season"
   },
   {
    "externalId": "prtimes_000003001.000031422",
