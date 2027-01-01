@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T20:47:17+09:00",
+ "updatedAt": "2027-01-02T08:32:23+09:00",
  "meta": {
   "ndlFetchedMonths": [
    "2026-01",
@@ -61125,266 +61125,6 @@
    "retainUntil": "2027-04-30"
   },
   {
-   "externalId": "bgm_586255_ep1",
-   "mediaType": "anime",
-   "seriesTitle": "#ゾンビさがしてます",
-   "displayTitle": "#ゾンビさがしてます 第1話「お父さんさがしてます」",
-   "episodeOrVolume": "第1話",
-   "numericNumber": 1,
-   "date": "2026-10-03",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/586255"
-  },
-  {
-   "externalId": "bgm_654678_ep1",
-   "mediaType": "anime",
-   "seriesTitle": "おしりたんてい 第11シリーズ",
-   "displayTitle": "おしりたんてい 第11シリーズ",
-   "episodeOrVolume": "第1話",
-   "numericNumber": 1,
-   "date": "2026-10-03",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/654678"
-  },
-  {
-   "externalId": "bgm_617273_ep1",
-   "mediaType": "anime",
-   "seriesTitle": "ケロロ軍曹☆",
-   "displayTitle": "ケロロ軍曹☆ 第1話「ケロロのドリームランド」",
-   "episodeOrVolume": "第1話",
-   "numericNumber": 1,
-   "date": "2026-10-03",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/617273"
-  },
-  {
-   "externalId": "bgm_637206_ep1",
-   "mediaType": "anime",
-   "seriesTitle": "しろたん",
-   "displayTitle": "しろたん 第1話「しろたんの音」",
-   "episodeOrVolume": "第1話",
-   "numericNumber": 1,
-   "date": "2026-10-03",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/637206"
-  },
-  {
-   "externalId": "bgm_694622_ep1",
-   "mediaType": "anime",
-   "seriesTitle": "ねずみくんのチョッキ 第2期",
-   "displayTitle": "ねずみくんのチョッキ 第2期 第1話「とりかえっこ！ねずみくんのチョッキ」",
-   "episodeOrVolume": "第1話",
-   "numericNumber": 1,
-   "date": "2026-10-03",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/694622"
-  },
-  {
-   "externalId": "bgm_636512_ep1",
-   "mediaType": "anime",
-   "seriesTitle": "バーテックスフォース",
-   "displayTitle": "バーテックスフォース 第1話「エンジン始動」",
-   "episodeOrVolume": "第1話",
-   "numericNumber": 1,
-   "date": "2026-10-03",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/636512"
-  },
-  {
-   "externalId": "bgm_567896_ep1",
-   "mediaType": "anime",
-   "seriesTitle": "ブラッククローバー 2nd Season",
-   "displayTitle": "ブラッククローバー 2nd Season 第1話「開戦」",
-   "episodeOrVolume": "第1話",
-   "numericNumber": 1,
-   "date": "2026-10-03",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/567896"
-  },
-  {
-   "externalId": "bgm_701565_ep1",
-   "mediaType": "anime",
-   "seriesTitle": "ふんばるず",
-   "displayTitle": "ふんばるず 第1話「イケメンがやってきた」",
-   "episodeOrVolume": "第1話",
-   "numericNumber": 1,
-   "date": "2026-10-03",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/701565"
-  },
-  {
-   "externalId": "bgm_456078_ep1",
-   "mediaType": "anime",
-   "seriesTitle": "マジカル★エクスプローラー",
-   "displayTitle": "マジカル★エクスプローラー 第1話「エロゲの友人キャラに転生したけど、ゲーム知識使って自由に生きる」",
-   "episodeOrVolume": "第1話",
-   "numericNumber": 1,
-   "date": "2026-10-03",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/456078"
-  },
-  {
-   "externalId": "bgm_657084_ep1",
-   "mediaType": "anime",
-   "seriesTitle": "マロニエ王国の七人の騎士",
-   "displayTitle": "マロニエ王国の七人の騎士 第1話「七人の騎士」",
-   "episodeOrVolume": "第1話",
-   "numericNumber": 1,
-   "date": "2026-10-03",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/657084"
-  },
-  {
-   "externalId": "bgm_637802_ep1",
-   "mediaType": "anime",
-   "seriesTitle": "らんま1/2 第3期",
-   "displayTitle": "らんま1/2 第3期 第1話「修行DEディナー」",
-   "episodeOrVolume": "第1話",
-   "numericNumber": 1,
-   "date": "2026-10-03",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/637802"
-  },
-  {
-   "externalId": "bgm_705980_ep9",
-   "mediaType": "anime",
-   "seriesTitle": "熊出没之神奇宝物2",
-   "displayTitle": "熊出没之神奇宝物2",
-   "episodeOrVolume": "第9話",
-   "numericNumber": 9,
-   "date": "2026-10-03",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/705980"
-  },
-  {
-   "externalId": "bgm_705980_ep10",
-   "mediaType": "anime",
-   "seriesTitle": "熊出没之神奇宝物2",
-   "displayTitle": "熊出没之神奇宝物2",
-   "episodeOrVolume": "第10話",
-   "numericNumber": 10,
-   "date": "2026-10-03",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/705980"
-  },
-  {
-   "externalId": "bgm_541538_ep1",
-   "mediaType": "anime",
-   "seriesTitle": "幻想水滸伝",
-   "displayTitle": "幻想水滸伝 第1話「故郷」",
-   "episodeOrVolume": "第1話",
-   "numericNumber": 1,
-   "date": "2026-10-03",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/541538"
-  },
-  {
-   "externalId": "bgm_554779_ep1",
-   "mediaType": "anime",
-   "seriesTitle": "生徒会にも穴はある！",
-   "displayTitle": "生徒会にも穴はある！ 第1話「オスガキにも穴はあるんだよな…／かいちょーは梅くんに貰われました」",
-   "episodeOrVolume": "第1話",
-   "numericNumber": 1,
-   "date": "2026-10-03",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/554779"
-  },
-  {
-   "externalId": "bgm_606716_ep1",
-   "mediaType": "anime",
-   "seriesTitle": "貸した魔力は（リボ払い）で強制徴収",
-   "displayTitle": "貸した魔力は（リボ払い）で強制徴収 第1話「追放」",
-   "episodeOrVolume": "第1話",
-   "numericNumber": 1,
-   "date": "2026-10-03",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/606716"
-  },
-  {
-   "externalId": "bgm_507820_ep1",
-   "mediaType": "anime",
-   "seriesTitle": "大王饶命 第三季",
-   "displayTitle": "大王饶命 第三季",
-   "episodeOrVolume": "第1話",
-   "numericNumber": 1,
-   "date": "2026-10-03",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/507820"
-  },
-  {
-   "externalId": "bgm_507820_ep2",
-   "mediaType": "anime",
-   "seriesTitle": "大王饶命 第三季",
-   "displayTitle": "大王饶命 第三季",
-   "episodeOrVolume": "第2話",
-   "numericNumber": 2,
-   "date": "2026-10-03",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/507820"
-  },
-  {
-   "externalId": "bgm_507820_ep3",
-   "mediaType": "anime",
-   "seriesTitle": "大王饶命 第三季",
-   "displayTitle": "大王饶命 第三季",
-   "episodeOrVolume": "第3話",
-   "numericNumber": 3,
-   "date": "2026-10-03",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/507820"
-  },
-  {
-   "externalId": "bgm_542007_ep1",
-   "mediaType": "anime",
-   "seriesTitle": "転生した大聖女は、聖女であることをひた隠す",
-   "displayTitle": "転生した大聖女は、聖女であることをひた隠す 第1話「大聖女の目覚め」",
-   "episodeOrVolume": "第1話",
-   "numericNumber": 1,
-   "date": "2026-10-03",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/542007"
-  },
-  {
    "externalId": "kitsu_48293_latest",
    "mediaType": "anime",
    "seriesTitle": "本好きの下剋上 司書になるためには手段を選んでいられません 第4期",
@@ -61397,32 +61137,6 @@
    "seasonTag": "2026年春",
    "sourceUrl": "https://kitsu.io/anime/honzuki-no-gekokujou-shisho-ni-naru-tame-ni-wa-shudan-wo-erandeiraremasen-4th-season",
    "retainUntil": "2027-05-01"
-  },
-  {
-   "externalId": "bgm_899_ep1215",
-   "mediaType": "anime",
-   "seriesTitle": "名探偵コナン",
-   "displayTitle": "名探偵コナン 第1215話「茜色の千秋楽（前楽）」",
-   "episodeOrVolume": "第1215話",
-   "numericNumber": 1215,
-   "date": "2026-10-03",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "1996年冬",
-   "sourceUrl": "https://bgm.tv/subject/899"
-  },
-  {
-   "externalId": "bgm_616808_ep1",
-   "mediaType": "anime",
-   "seriesTitle": "野生のラスボスが現れた！第2期",
-   "displayTitle": "野生のラスボスが現れた！第2期 第1話「機動王都ブルートガングが現れた！」",
-   "episodeOrVolume": "第1話",
-   "numericNumber": 1,
-   "date": "2026-10-03",
-   "time": null,
-   "platformOrPublisher": null,
-   "seasonTag": "2026年秋",
-   "sourceUrl": "https://bgm.tv/subject/616808"
   },
   {
    "externalId": "bgm_636023_ep1",
@@ -115899,19 +115613,6 @@
    "sourceUrl": "https://bookwalker.jp/dea3656de5-1f6a-4195-bb8e-2569cbf33d00/"
   },
   {
-   "externalId": "kitsu_49432_start",
-   "mediaType": "anime",
-   "seriesTitle": "ラーメン赤猫 第2期",
-   "displayTitle": "ラーメン赤猫 第2期",
-   "episodeOrVolume": null,
-   "numericNumber": null,
-   "date": "2027-01-01",
-   "time": null,
-   "platformOrPublisher": "TV",
-   "seasonTag": "2027年",
-   "sourceUrl": "https://kitsu.io/anime/ramen-aka-neko-2nd-season"
-  },
-  {
    "externalId": "bw_de17bc5e55-6231-4ba5-82b1-03f8d73cbd09",
    "mediaType": "manga",
    "seriesTitle": "リスタート ～転生ゲーマーの無双リベンジ～（フルカラー）",
@@ -121463,6 +121164,19 @@
    "sourceUrl": "https://bookwalker.jp/de5703c862-f23d-4d6b-94b3-17338ac695aa/"
   },
   {
+   "externalId": "bgm_478555_ep2",
+   "mediaType": "anime",
+   "seriesTitle": "ゾンビのあふれた世界で俺だけが襲われない",
+   "displayTitle": "ゾンビのあふれた世界で俺だけが襲われない",
+   "episodeOrVolume": "第2話",
+   "numericNumber": 2,
+   "date": "2027-01-08",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2027年冬",
+   "sourceUrl": "https://bgm.tv/subject/478555"
+  },
+  {
    "externalId": "bw_deaafec5b1-59b4-4616-b6c5-8ee881e19f45",
    "mediaType": "manga",
    "seriesTitle": "つがいの嫁入り ～異形の巫女は朱雀の当主に愛される～",
@@ -123764,6 +123478,19 @@
    "sourceUrl": "https://bgm.tv/subject/658909"
   },
   {
+   "externalId": "kitsu_50754_start",
+   "mediaType": "anime",
+   "seriesTitle": "電撃デイジー",
+   "displayTitle": "電撃デイジー",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-01-09",
+   "time": null,
+   "platformOrPublisher": "TV",
+   "seasonTag": "2027年冬",
+   "sourceUrl": "https://kitsu.io/anime/dengeki-daisy"
+  },
+  {
    "externalId": "bw_de1eeba7f0-c3a7-46ea-9ab8-4246abf3163b",
    "mediaType": "manga",
    "seriesTitle": "猫と竜 アニメ化記念特別編 ～クロバネと王子～",
@@ -124100,6 +123827,19 @@
    "platformOrPublisher": null,
    "seasonTag": "2027年冬",
    "sourceUrl": "https://bgm.tv/subject/529756"
+  },
+  {
+   "externalId": "kitsu_49432_start",
+   "mediaType": "anime",
+   "seriesTitle": "ラーメン赤猫 第2期",
+   "displayTitle": "ラーメン赤猫 第2期",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-01-10",
+   "time": null,
+   "platformOrPublisher": "TV",
+   "seasonTag": "2027年冬",
+   "sourceUrl": "https://kitsu.io/anime/ramen-aka-neko-2nd-season"
   },
   {
    "externalId": "kitsu_50212_start",
@@ -124596,6 +124336,19 @@
    "sourceUrl": "https://bookwalker.jp/dede5a888b-b563-4a90-bad9-069fc3df1ad8/"
   },
   {
+   "externalId": "bw_de988d6e9b-f248-4169-9df3-3b67610a3920",
+   "mediaType": "manga",
+   "seriesTitle": "オオカミ課長のキスは甘い～冷徹上司の裏の顔～（合冊版）",
+   "displayTitle": "オオカミ課長のキスは甘い～冷徹上司の裏の顔～（合冊版）9",
+   "episodeOrVolume": "9巻",
+   "numericNumber": 9,
+   "date": "2027-01-12",
+   "time": null,
+   "platformOrPublisher": "素敵なロマンス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de988d6e9b-f248-4169-9df3-3b67610a3920/"
+  },
+  {
    "externalId": "bw_de9e079e24-ddf5-4723-8214-72f60c1c0d03",
    "mediaType": "manga",
    "seriesTitle": "おじさまと猫",
@@ -124828,6 +124581,19 @@
    "platformOrPublisher": "まんがタイムきらら",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/dece23f064-db8a-4a68-8838-040ffe18343a/"
+  },
+  {
+   "externalId": "bw_de8af6db91-8eb5-4418-bd52-7d355f320ffa",
+   "mediaType": "manga",
+   "seriesTitle": "ミドフォーの恋は、欲情と執着で出来ている（電子単行本版）",
+   "displayTitle": "ミドフォーの恋は、欲情と執着で出来ている（電子単行本版）2",
+   "episodeOrVolume": "2巻",
+   "numericNumber": 2,
+   "date": "2027-01-12",
+   "time": null,
+   "platformOrPublisher": "素敵なロマンス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de8af6db91-8eb5-4418-bd52-7d355f320ffa/"
   },
   {
    "externalId": "bw_de6fa9d76a-5c61-4f75-922e-6858ff1199ad",
@@ -125101,6 +124867,19 @@
    "platformOrPublisher": null,
    "seasonTag": "2027年冬",
    "sourceUrl": "https://bgm.tv/subject/453310"
+  },
+  {
+   "externalId": "bw_de23354e2f-6862-48ae-ac46-9739cb9c3d1d",
+   "mediaType": "manga",
+   "seriesTitle": "腹黒上司にハメられて罠婚（合冊版）",
+   "displayTitle": "腹黒上司にハメられて罠婚（合冊版）17",
+   "episodeOrVolume": "17巻",
+   "numericNumber": 17,
+   "date": "2027-01-12",
+   "time": null,
+   "platformOrPublisher": "素敵なロマンス",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/de23354e2f-6862-48ae-ac46-9739cb9c3d1d/"
   },
   {
    "externalId": "bw_de58a83474-65f9-4417-8bb2-3b8cb49d1cf5",
@@ -132006,6 +131785,19 @@
    "sourceUrl": "https://bookwalker.jp/deb5246d87-3b5e-4606-80fb-f8be3dec8063/"
   },
   {
+   "externalId": "bw_debbb0b850-f912-41bb-a32e-4c1cf533139c",
+   "mediaType": "manga",
+   "seriesTitle": "私の知らないあなたの素顔 ～花言葉は秘密を導くメッセージ～",
+   "displayTitle": "私の知らないあなたの素顔 ～花言葉は秘密を導くメッセージ～（5）",
+   "episodeOrVolume": "5巻",
+   "numericNumber": 5,
+   "date": "2027-02-02",
+   "time": null,
+   "platformOrPublisher": "コナレ",
+   "seasonTag": null,
+   "sourceUrl": "https://bookwalker.jp/debbb0b850-f912-41bb-a32e-4c1cf533139c/"
+  },
+  {
    "externalId": "bw_dea50db5e6-c5fd-4408-b68f-1a991afa2452",
    "mediaType": "manga",
    "seriesTitle": "サザエさん",
@@ -132108,6 +131900,19 @@
    "platformOrPublisher": "恋するソワレ",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de04b11efd-f25b-4bd1-ac39-71d8a6af09b2/"
+  },
+  {
+   "externalId": "bgm_699479_ep2",
+   "mediaType": "anime",
+   "seriesTitle": "あたしンちNEXT 新エピソード",
+   "displayTitle": "あたしンちNEXT 新エピソード",
+   "episodeOrVolume": "第2話",
+   "numericNumber": 2,
+   "date": "2027-02-05",
+   "time": null,
+   "platformOrPublisher": null,
+   "seasonTag": "2027年冬",
+   "sourceUrl": "https://bgm.tv/subject/699479"
   },
   {
    "externalId": "bw_dec269bbcb-4374-4ca6-8dc6-d88c24c465d1",
