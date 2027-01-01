@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T12:51:53+09:00",
+ "updatedAt": "2027-01-01T20:47:17+09:00",
  "meta": {
   "ndlFetchedMonths": [
    "2026-01",
@@ -115525,7 +115525,7 @@
    "externalId": "bgm_699479_ep1",
    "mediaType": "anime",
    "seriesTitle": "あたしンちNEXT 新エピソード",
-   "displayTitle": "あたしンちNEXT 新エピソード",
+   "displayTitle": "あたしンちNEXT 新エピソード 第1話「初詣．みんなの願い」",
    "episodeOrVolume": "第1話",
    "numericNumber": 1,
    "date": "2027-01-01",
@@ -117228,7 +117228,7 @@
    "externalId": "bgm_643349_ep1",
    "mediaType": "anime",
    "seriesTitle": "アラフォー賢者の異世界生活日記",
-   "displayTitle": "アラフォー賢者の異世界生活日記",
+   "displayTitle": "アラフォー賢者の異世界生活日記 第1話「おっさん、異世界に転生す」",
    "episodeOrVolume": "第1話",
    "numericNumber": 1,
    "date": "2027-01-04",
@@ -118736,7 +118736,7 @@
    "externalId": "bgm_663533_ep1",
    "mediaType": "anime",
    "seriesTitle": "鍋に弾丸を受けながら",
-   "displayTitle": "鍋に弾丸を受けながら",
+   "displayTitle": "鍋に弾丸を受けながら 第1話「マフィアの拷問焼き／イタリアン・ビーフ」",
    "episodeOrVolume": "第1話",
    "numericNumber": 1,
    "date": "2027-01-05",
@@ -121206,7 +121206,7 @@
    "externalId": "bgm_627283_ep1",
    "mediaType": "anime",
    "seriesTitle": "おデブ悪女に転生したら、なぜかラスボス王子様に執着されています",
-   "displayTitle": "おデブ悪女に転生したら、なぜかラスボス王子様に執着されています",
+   "displayTitle": "おデブ悪女に転生したら、なぜかラスボス王子様に執着されています 第1話「今世は幸せになりたい」",
    "episodeOrVolume": "第1話",
    "numericNumber": 1,
    "date": "2027-01-08",
@@ -121344,6 +121344,19 @@
    "platformOrPublisher": "角川コミックス・エース",
    "seasonTag": null,
    "sourceUrl": "https://bookwalker.jp/de41d95a5b-d7a8-47d2-858b-e69aa59e1848/"
+  },
+  {
+   "externalId": "kitsu_856_next_2027-01-08",
+   "mediaType": "anime",
+   "seriesTitle": "クレヨンしんちゃん",
+   "displayTitle": "クレヨンしんちゃん",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-01-08",
+   "time": "19:30",
+   "platformOrPublisher": "TV",
+   "seasonTag": "2027年冬",
+   "sourceUrl": "https://kitsu.io/anime/crayon-shin-chan"
   },
   {
    "externalId": "bw_decb373418-e548-487f-a52e-f631e7941a41",
