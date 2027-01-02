@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T12:42:33+09:00",
+ "updatedAt": "2027-01-02T20:35:13+09:00",
  "meta": {
   "ndlFetchedMonths": [
    "2026-01",
@@ -123520,7 +123520,7 @@
    "externalId": "bgm_703539_ep1",
    "mediaType": "anime",
    "seriesTitle": "猫と竜 第2期",
-   "displayTitle": "猫と竜 第2期",
+   "displayTitle": "猫と竜 第2期 第1話「森の生き物と湖畔に暮らす猫」",
    "episodeOrVolume": "第1話",
    "numericNumber": 1,
    "date": "2027-01-09",
@@ -123541,6 +123541,19 @@
    "platformOrPublisher": null,
    "seasonTag": "1996年冬",
    "sourceUrl": "https://bgm.tv/subject/899"
+  },
+  {
+   "externalId": "kitsu_210_next_2027-01-09",
+   "mediaType": "anime",
+   "seriesTitle": "名探偵コナン",
+   "displayTitle": "名探偵コナン",
+   "episodeOrVolume": null,
+   "numericNumber": null,
+   "date": "2027-01-09",
+   "time": "18:00",
+   "platformOrPublisher": "TV",
+   "seasonTag": "2027年冬",
+   "sourceUrl": "https://kitsu.io/anime/detective-conan"
   },
   {
    "externalId": "kitsu_51207_start",
